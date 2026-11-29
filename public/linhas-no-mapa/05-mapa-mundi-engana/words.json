@@ -1,0 +1,498 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Esse mapa que você aprendeu na escola está mentindo pra você.\nEle parece normal. Mas o jeito de desenhar o mundo no plano muda tudo.\nNele, a Groenlândia parece gigante, quase do tamanho da África.\nMas no tamanho real, a África é muito maior. A diferença é chocante.\nIsso acontece porque transformar um planeta redondo em mapa plano sempre distorce algo.\nNão é necessariamente um erro. É uma escolha: toda projeção distorce tamanho, forma ou distância.\nO problema é que isso molda como a gente enxerga o mundo.\nNo mapa, tamanho é uma escolha. No mundo real, não.",
+  "words": [
+    {
+      "text": "Esse",
+      "offset": 0.103,
+      "duration": 0.329
+    },
+    {
+      "text": "mapa",
+      "offset": 0.445,
+      "duration": 0.316
+    },
+    {
+      "text": "que",
+      "offset": 0.774,
+      "duration": 0.118
+    },
+    {
+      "text": "você",
+      "offset": 0.905,
+      "duration": 0.25
+    },
+    {
+      "text": "aprendeu",
+      "offset": 1.168,
+      "duration": 0.5
+    },
+    {
+      "text": "na",
+      "offset": 1.682,
+      "duration": 0.079
+    },
+    {
+      "text": "escola",
+      "offset": 1.774,
+      "duration": 0.434
+    },
+    {
+      "text": "está",
+      "offset": 2.221,
+      "duration": 0.211
+    },
+    {
+      "text": "mentindo",
+      "offset": 2.445,
+      "duration": 0.526
+    },
+    {
+      "text": "pra",
+      "offset": 2.984,
+      "duration": 0.171
+    },
+    {
+      "text": "você",
+      "offset": 3.168,
+      "duration": 0.421
+    },
+    {
+      "text": "Ele",
+      "offset": 4.5,
+      "duration": 0.237
+    },
+    {
+      "text": "parece",
+      "offset": 4.75,
+      "duration": 0.487
+    },
+    {
+      "text": "normal",
+      "offset": 5.25,
+      "duration": 0.513
+    },
+    {
+      "text": "Mas",
+      "offset": 6.671,
+      "duration": 0.224
+    },
+    {
+      "text": "o",
+      "offset": 6.908,
+      "duration": 0.158
+    },
+    {
+      "text": "jeito",
+      "offset": 7.079,
+      "duration": 0.395
+    },
+    {
+      "text": "de",
+      "offset": 7.487,
+      "duration": 0.092
+    },
+    {
+      "text": "desenhar",
+      "offset": 7.592,
+      "duration": 0.447
+    },
+    {
+      "text": "o",
+      "offset": 8.053,
+      "duration": 0.053
+    },
+    {
+      "text": "mundo",
+      "offset": 8.118,
+      "duration": 0.368
+    },
+    {
+      "text": "no",
+      "offset": 8.5,
+      "duration": 0.118
+    },
+    {
+      "text": "plano",
+      "offset": 8.632,
+      "duration": 0.342
+    },
+    {
+      "text": "muda",
+      "offset": 8.987,
+      "duration": 0.342
+    },
+    {
+      "text": "tudo",
+      "offset": 9.342,
+      "duration": 0.382
+    },
+    {
+      "text": "Nele",
+      "offset": 10.632,
+      "duration": 0.447
+    },
+    {
+      "text": "a",
+      "offset": 11.289,
+      "duration": 0.079
+    },
+    {
+      "text": "Groenlândia",
+      "offset": 11.382,
+      "duration": 0.618
+    },
+    {
+      "text": "parece",
+      "offset": 12.013,
+      "duration": 0.408
+    },
+    {
+      "text": "gigante",
+      "offset": 12.434,
+      "duration": 0.579
+    },
+    {
+      "text": "quase",
+      "offset": 13.263,
+      "duration": 0.368
+    },
+    {
+      "text": "do",
+      "offset": 13.645,
+      "duration": 0.105
+    },
+    {
+      "text": "tamanho",
+      "offset": 13.763,
+      "duration": 0.461
+    },
+    {
+      "text": "da",
+      "offset": 14.237,
+      "duration": 0.118
+    },
+    {
+      "text": "África",
+      "offset": 14.368,
+      "duration": 0.526
+    },
+    {
+      "text": "Mas",
+      "offset": 15.803,
+      "duration": 0.303
+    },
+    {
+      "text": "no",
+      "offset": 16.118,
+      "duration": 0.118
+    },
+    {
+      "text": "tamanho",
+      "offset": 16.25,
+      "duration": 0.382
+    },
+    {
+      "text": "real",
+      "offset": 16.645,
+      "duration": 0.408
+    },
+    {
+      "text": "a",
+      "offset": 17.171,
+      "duration": 0.066
+    },
+    {
+      "text": "África",
+      "offset": 17.25,
+      "duration": 0.461
+    },
+    {
+      "text": "é",
+      "offset": 17.724,
+      "duration": 0.026
+    },
+    {
+      "text": "muito",
+      "offset": 17.763,
+      "duration": 0.434
+    },
+    {
+      "text": "maior",
+      "offset": 18.211,
+      "duration": 0.368
+    },
+    {
+      "text": "A",
+      "offset": 19.487,
+      "duration": 0.118
+    },
+    {
+      "text": "diferença",
+      "offset": 19.618,
+      "duration": 0.645
+    },
+    {
+      "text": "é",
+      "offset": 20.276,
+      "duration": 0.079
+    },
+    {
+      "text": "chocante",
+      "offset": 20.368,
+      "duration": 0.658
+    },
+    {
+      "text": "Isso",
+      "offset": 21.934,
+      "duration": 0.263
+    },
+    {
+      "text": "acontece",
+      "offset": 22.211,
+      "duration": 0.632
+    },
+    {
+      "text": "porque",
+      "offset": 22.855,
+      "duration": 0.329
+    },
+    {
+      "text": "transformar",
+      "offset": 23.197,
+      "duration": 0.553
+    },
+    {
+      "text": "um",
+      "offset": 23.763,
+      "duration": 0.066
+    },
+    {
+      "text": "planeta",
+      "offset": 23.842,
+      "duration": 0.434
+    },
+    {
+      "text": "redondo",
+      "offset": 24.289,
+      "duration": 0.447
+    },
+    {
+      "text": "em",
+      "offset": 24.75,
+      "duration": 0.105
+    },
+    {
+      "text": "mapa",
+      "offset": 24.868,
+      "duration": 0.329
+    },
+    {
+      "text": "plano",
+      "offset": 25.211,
+      "duration": 0.395
+    },
+    {
+      "text": "sempre",
+      "offset": 25.618,
+      "duration": 0.421
+    },
+    {
+      "text": "distorce",
+      "offset": 26.053,
+      "duration": 0.618
+    },
+    {
+      "text": "algo",
+      "offset": 26.684,
+      "duration": 0.342
+    },
+    {
+      "text": "Não",
+      "offset": 27.934,
+      "duration": 0.316
+    },
+    {
+      "text": "é",
+      "offset": 28.263,
+      "duration": 0.079
+    },
+    {
+      "text": "necessariamente",
+      "offset": 28.355,
+      "duration": 0.934
+    },
+    {
+      "text": "um",
+      "offset": 29.303,
+      "duration": 0.171
+    },
+    {
+      "text": "erro",
+      "offset": 29.487,
+      "duration": 0.289
+    },
+    {
+      "text": "É",
+      "offset": 30.684,
+      "duration": 0.118
+    },
+    {
+      "text": "uma",
+      "offset": 30.816,
+      "duration": 0.145
+    },
+    {
+      "text": "escolha",
+      "offset": 30.974,
+      "duration": 0.487
+    },
+    {
+      "text": "toda",
+      "offset": 31.697,
+      "duration": 0.329
+    },
+    {
+      "text": "projeção",
+      "offset": 32.039,
+      "duration": 0.487
+    },
+    {
+      "text": "distorce",
+      "offset": 32.539,
+      "duration": 0.566
+    },
+    {
+      "text": "tamanho",
+      "offset": 33.118,
+      "duration": 0.474
+    },
+    {
+      "text": "forma",
+      "offset": 33.895,
+      "duration": 0.434
+    },
+    {
+      "text": "ou",
+      "offset": 34.342,
+      "duration": 0.132
+    },
+    {
+      "text": "distância",
+      "offset": 34.487,
+      "duration": 0.645
+    },
+    {
+      "text": "O",
+      "offset": 36.039,
+      "duration": 0.118
+    },
+    {
+      "text": "problema",
+      "offset": 36.171,
+      "duration": 0.539
+    },
+    {
+      "text": "é",
+      "offset": 36.724,
+      "duration": 0.039
+    },
+    {
+      "text": "que",
+      "offset": 36.776,
+      "duration": 0.197
+    },
+    {
+      "text": "isso",
+      "offset": 36.987,
+      "duration": 0.237
+    },
+    {
+      "text": "molda",
+      "offset": 37.237,
+      "duration": 0.329
+    },
+    {
+      "text": "como",
+      "offset": 37.579,
+      "duration": 0.237
+    },
+    {
+      "text": "a",
+      "offset": 37.829,
+      "duration": 0.039
+    },
+    {
+      "text": "gente",
+      "offset": 37.882,
+      "duration": 0.329
+    },
+    {
+      "text": "enxerga",
+      "offset": 38.224,
+      "duration": 0.395
+    },
+    {
+      "text": "o",
+      "offset": 38.632,
+      "duration": 0.026
+    },
+    {
+      "text": "mundo",
+      "offset": 38.671,
+      "duration": 0.368
+    },
+    {
+      "text": "No",
+      "offset": 39.947,
+      "duration": 0.171
+    },
+    {
+      "text": "mapa",
+      "offset": 40.132,
+      "duration": 0.395
+    },
+    {
+      "text": "tamanho",
+      "offset": 40.763,
+      "duration": 0.513
+    },
+    {
+      "text": "é",
+      "offset": 41.289,
+      "duration": 0.105
+    },
+    {
+      "text": "uma",
+      "offset": 41.408,
+      "duration": 0.132
+    },
+    {
+      "text": "escolha",
+      "offset": 41.553,
+      "duration": 0.553
+    },
+    {
+      "text": "No",
+      "offset": 43.013,
+      "duration": 0.171
+    },
+    {
+      "text": "mundo",
+      "offset": 43.197,
+      "duration": 0.395
+    },
+    {
+      "text": "real",
+      "offset": 43.605,
+      "duration": 0.421
+    },
+    {
+      "text": "não",
+      "offset": 44.237,
+      "duration": 0.355
+    }
+  ]
+}

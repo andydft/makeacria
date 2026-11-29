@@ -81,6 +81,14 @@ import { LinhasNoMapa03FusoHorarioBrasil, LNM03_FPS, LNM03_FRAMES } from "./vide
 import { LinhasNoMapa03FusoHorarioBrasilAmbiente, LNM03A_FPS, LNM03A_FRAMES } from "./videos/linhasNoMapa03FusoHorarioBrasil/LinhasNoMapa03FusoHorarioBrasilAmbiente";
 import { LinhasNoMapa04RiosFronteira, LNM04_FPS, LNM04_FRAMES } from "./videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteira";
 import { LinhasNoMapa04RiosFronteiraAmbiente, LNM04A_FPS, LNM04A_FRAMES } from "./videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteiraAmbiente";
+import { LinhasNoMapa05MapaMundiEngana, LNM05_FPS, LNM05_FRAMES } from "./videos/linhasNoMapa05MapaMundiEngana/LinhasNoMapa05MapaMundiEngana";
+import { LinhasNoMapa05MapaMundiEnganaAmbiente, LNM05A_FPS, LNM05A_FRAMES } from "./videos/linhasNoMapa05MapaMundiEngana/LinhasNoMapa05MapaMundiEnganaAmbiente";
+import { LinhasNoMapa06PaisesSemSaidaMar, LNM06_FPS, LNM06_FRAMES } from "./videos/linhasNoMapa06PaisesSemSaidaMar/LinhasNoMapa06PaisesSemSaidaMar";
+import { LinhasNoMapa06PaisesSemSaidaMarAmbiente, LNM06A_FPS, LNM06A_FRAMES } from "./videos/linhasNoMapa06PaisesSemSaidaMar/LinhasNoMapa06PaisesSemSaidaMarAmbiente";
+import { LinhasNoMapa07ChileComprido, LNM07_FPS, LNM07_FRAMES } from "./videos/linhasNoMapa07ChileComprido/LinhasNoMapa07ChileComprido";
+import { LinhasNoMapa07ChileCompridoAmbiente, LNM07A_FPS, LNM07A_FRAMES } from "./videos/linhasNoMapa07ChileComprido/LinhasNoMapa07ChileCompridoAmbiente";
+import { LinhasNoMapa08PaisesMultiplasCapitais, LNM08_FPS, LNM08_FRAMES } from "./videos/linhasNoMapa08PaisesMultiplasCapitais/LinhasNoMapa08PaisesMultiplasCapitais";
+import { LinhasNoMapa08PaisesMultiplasCapitaisAmbiente, LNM08A_FPS, LNM08A_FRAMES } from "./videos/linhasNoMapa08PaisesMultiplasCapitais/LinhasNoMapa08PaisesMultiplasCapitaisAmbiente";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -242,6 +250,70 @@ export const RemotionRoot: React.FC = () => {
         component={LinhasNoMapa04RiosFronteiraAmbiente}
         fps={LNM04A_FPS}
         durationInFrames={LNM04A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa05MapaMundiEnganaShort"
+        component={LinhasNoMapa05MapaMundiEngana}
+        fps={LNM05_FPS}
+        durationInFrames={LNM05_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa05MapaMundiEnganaAmbienteShort"
+        component={LinhasNoMapa05MapaMundiEnganaAmbiente}
+        fps={LNM05A_FPS}
+        durationInFrames={LNM05A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa06PaisesSemSaidaMarShort"
+        component={LinhasNoMapa06PaisesSemSaidaMar}
+        fps={LNM06_FPS}
+        durationInFrames={LNM06_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa06PaisesSemSaidaMarAmbienteShort"
+        component={LinhasNoMapa06PaisesSemSaidaMarAmbiente}
+        fps={LNM06A_FPS}
+        durationInFrames={LNM06A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa07ChileCompridoShort"
+        component={LinhasNoMapa07ChileComprido}
+        fps={LNM07_FPS}
+        durationInFrames={LNM07_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa07ChileCompridoAmbienteShort"
+        component={LinhasNoMapa07ChileCompridoAmbiente}
+        fps={LNM07A_FPS}
+        durationInFrames={LNM07A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa08PaisesMultiplasCapitaisShort"
+        component={LinhasNoMapa08PaisesMultiplasCapitais}
+        fps={LNM08_FPS}
+        durationInFrames={LNM08_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa08PaisesMultiplasCapitaisAmbienteShort"
+        component={LinhasNoMapa08PaisesMultiplasCapitaisAmbiente}
+        fps={LNM08A_FPS}
+        durationInFrames={LNM08A_FRAMES}
         width={1080}
         height={1920}
       />

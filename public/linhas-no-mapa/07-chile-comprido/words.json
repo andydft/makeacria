@@ -1,0 +1,443 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que o Chile parece uma fita esticada no mapa?\nOlha o formato: comprido de norte a sul e bem estreito.\nDe um lado, o Oceano Pacífico. Do outro, a Cordilheira dos Andes.\nIsso cria um país com paisagens e climas muito diferentes ao longo do território.\nA natureza fechou os lados com barreiras fortes.\nCom pouco espaço para leste e oeste, o território cresceu ao longo.\nSer tão comprido muda viagens, clima e a vida das pessoas.\nA natureza desenhou as bordas antes de qualquer fronteira.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.211
+    },
+    {
+      "text": "que",
+      "offset": 0.326,
+      "duration": 0.171
+    },
+    {
+      "text": "o",
+      "offset": 0.511,
+      "duration": 0.053
+    },
+    {
+      "text": "Chile",
+      "offset": 0.576,
+      "duration": 0.329
+    },
+    {
+      "text": "parece",
+      "offset": 0.918,
+      "duration": 0.461
+    },
+    {
+      "text": "uma",
+      "offset": 1.392,
+      "duration": 0.158
+    },
+    {
+      "text": "fita",
+      "offset": 1.563,
+      "duration": 0.276
+    },
+    {
+      "text": "esticada",
+      "offset": 1.853,
+      "duration": 0.513
+    },
+    {
+      "text": "no",
+      "offset": 2.379,
+      "duration": 0.105
+    },
+    {
+      "text": "mapa",
+      "offset": 2.497,
+      "duration": 0.395
+    },
+    {
+      "text": "Olha",
+      "offset": 3.803,
+      "duration": 0.276
+    },
+    {
+      "text": "o",
+      "offset": 4.092,
+      "duration": 0.013
+    },
+    {
+      "text": "formato",
+      "offset": 4.118,
+      "duration": 0.592
+    },
+    {
+      "text": "comprido",
+      "offset": 5.039,
+      "duration": 0.539
+    },
+    {
+      "text": "de",
+      "offset": 5.592,
+      "duration": 0.105
+    },
+    {
+      "text": "norte",
+      "offset": 5.711,
+      "duration": 0.382
+    },
+    {
+      "text": "a",
+      "offset": 6.105,
+      "duration": 0.053
+    },
+    {
+      "text": "sul",
+      "offset": 6.171,
+      "duration": 0.329
+    },
+    {
+      "text": "e",
+      "offset": 6.513,
+      "duration": 0.053
+    },
+    {
+      "text": "bem",
+      "offset": 6.579,
+      "duration": 0.25
+    },
+    {
+      "text": "estreito",
+      "offset": 6.842,
+      "duration": 0.526
+    },
+    {
+      "text": "De",
+      "offset": 8.276,
+      "duration": 0.171
+    },
+    {
+      "text": "um",
+      "offset": 8.461,
+      "duration": 0.145
+    },
+    {
+      "text": "lado",
+      "offset": 8.618,
+      "duration": 0.382
+    },
+    {
+      "text": "o",
+      "offset": 9.263,
+      "duration": 0.066
+    },
+    {
+      "text": "Oceano",
+      "offset": 9.342,
+      "duration": 0.513
+    },
+    {
+      "text": "Pacífico",
+      "offset": 9.868,
+      "duration": 0.684
+    },
+    {
+      "text": "Do",
+      "offset": 11.461,
+      "duration": 0.211
+    },
+    {
+      "text": "outro",
+      "offset": 11.684,
+      "duration": 0.382
+    },
+    {
+      "text": "a",
+      "offset": 12.316,
+      "duration": 0.092
+    },
+    {
+      "text": "Cordilheira",
+      "offset": 12.421,
+      "duration": 0.697
+    },
+    {
+      "text": "dos",
+      "offset": 13.132,
+      "duration": 0.118
+    },
+    {
+      "text": "Andes",
+      "offset": 13.263,
+      "duration": 0.579
+    },
+    {
+      "text": "Isso",
+      "offset": 14.75,
+      "duration": 0.342
+    },
+    {
+      "text": "cria",
+      "offset": 15.105,
+      "duration": 0.263
+    },
+    {
+      "text": "um",
+      "offset": 15.382,
+      "duration": 0.066
+    },
+    {
+      "text": "país",
+      "offset": 15.461,
+      "duration": 0.382
+    },
+    {
+      "text": "com",
+      "offset": 15.855,
+      "duration": 0.158
+    },
+    {
+      "text": "paisagens",
+      "offset": 16.026,
+      "duration": 0.592
+    },
+    {
+      "text": "e",
+      "offset": 16.632,
+      "duration": 0.132
+    },
+    {
+      "text": "climas",
+      "offset": 16.776,
+      "duration": 0.434
+    },
+    {
+      "text": "muito",
+      "offset": 17.224,
+      "duration": 0.434
+    },
+    {
+      "text": "diferentes",
+      "offset": 17.671,
+      "duration": 0.579
+    },
+    {
+      "text": "ao",
+      "offset": 18.263,
+      "duration": 0.158
+    },
+    {
+      "text": "longo",
+      "offset": 18.434,
+      "duration": 0.382
+    },
+    {
+      "text": "do",
+      "offset": 18.829,
+      "duration": 0.092
+    },
+    {
+      "text": "território",
+      "offset": 18.934,
+      "duration": 0.592
+    },
+    {
+      "text": "A",
+      "offset": 20.434,
+      "duration": 0.092
+    },
+    {
+      "text": "natureza",
+      "offset": 20.539,
+      "duration": 0.566
+    },
+    {
+      "text": "fechou",
+      "offset": 21.118,
+      "duration": 0.316
+    },
+    {
+      "text": "os",
+      "offset": 21.447,
+      "duration": 0.118
+    },
+    {
+      "text": "lados",
+      "offset": 21.579,
+      "duration": 0.434
+    },
+    {
+      "text": "com",
+      "offset": 22.026,
+      "duration": 0.132
+    },
+    {
+      "text": "barreiras",
+      "offset": 22.171,
+      "duration": 0.5
+    },
+    {
+      "text": "fortes",
+      "offset": 22.684,
+      "duration": 0.605
+    },
+    {
+      "text": "Com",
+      "offset": 24.197,
+      "duration": 0.237
+    },
+    {
+      "text": "pouco",
+      "offset": 24.447,
+      "duration": 0.289
+    },
+    {
+      "text": "espaço",
+      "offset": 24.75,
+      "duration": 0.447
+    },
+    {
+      "text": "para",
+      "offset": 25.211,
+      "duration": 0.184
+    },
+    {
+      "text": "leste",
+      "offset": 25.408,
+      "duration": 0.395
+    },
+    {
+      "text": "e",
+      "offset": 25.816,
+      "duration": 0.026
+    },
+    {
+      "text": "oeste",
+      "offset": 25.855,
+      "duration": 0.539
+    },
+    {
+      "text": "o",
+      "offset": 26.671,
+      "duration": 0.092
+    },
+    {
+      "text": "território",
+      "offset": 26.776,
+      "duration": 0.579
+    },
+    {
+      "text": "cresceu",
+      "offset": 27.368,
+      "duration": 0.487
+    },
+    {
+      "text": "ao",
+      "offset": 27.868,
+      "duration": 0.092
+    },
+    {
+      "text": "longo",
+      "offset": 27.974,
+      "duration": 0.382
+    },
+    {
+      "text": "Ser",
+      "offset": 29.263,
+      "duration": 0.329
+    },
+    {
+      "text": "tão",
+      "offset": 29.605,
+      "duration": 0.25
+    },
+    {
+      "text": "comprido",
+      "offset": 29.868,
+      "duration": 0.474
+    },
+    {
+      "text": "muda",
+      "offset": 30.355,
+      "duration": 0.303
+    },
+    {
+      "text": "viagens",
+      "offset": 30.671,
+      "duration": 0.632
+    },
+    {
+      "text": "clima",
+      "offset": 31.513,
+      "duration": 0.382
+    },
+    {
+      "text": "e",
+      "offset": 31.908,
+      "duration": 0.079
+    },
+    {
+      "text": "a",
+      "offset": 32.0,
+      "duration": 0.118
+    },
+    {
+      "text": "vida",
+      "offset": 32.132,
+      "duration": 0.289
+    },
+    {
+      "text": "das",
+      "offset": 32.434,
+      "duration": 0.184
+    },
+    {
+      "text": "pessoas",
+      "offset": 32.632,
+      "duration": 0.684
+    },
+    {
+      "text": "A",
+      "offset": 34.224,
+      "duration": 0.092
+    },
+    {
+      "text": "natureza",
+      "offset": 34.329,
+      "duration": 0.566
+    },
+    {
+      "text": "desenhou",
+      "offset": 34.908,
+      "duration": 0.461
+    },
+    {
+      "text": "as",
+      "offset": 35.382,
+      "duration": 0.132
+    },
+    {
+      "text": "bordas",
+      "offset": 35.526,
+      "duration": 0.421
+    },
+    {
+      "text": "antes",
+      "offset": 35.961,
+      "duration": 0.447
+    },
+    {
+      "text": "de",
+      "offset": 36.421,
+      "duration": 0.105
+    },
+    {
+      "text": "qualquer",
+      "offset": 36.539,
+      "duration": 0.421
+    },
+    {
+      "text": "fronteira",
+      "offset": 36.974,
+      "duration": 0.618
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Como um país inteiro fica preso sem nenhuma saída para o mar?\nIsso é um país sem litoral: cercado por terra por todos os lados.\nPara chegar ao mar, ele precisa passar pelo território de outros países.\nNão é um caso raro. Existe em várias partes do mundo.\nPor isso, acordos e rotas com vizinhos viram parte da vida do país.\nIsso pode significar mais custo, mais burocracia e mais dependência.\nQuando a geografia fecha a porta, a negociação abre o caminho.\nSem mar no mapa, mas com muita dependência na vida real.",
+  "words": [
+    {
+      "text": "Como",
+      "offset": 0.103,
+      "duration": 0.303
+    },
+    {
+      "text": "um",
+      "offset": 0.418,
+      "duration": 0.079
+    },
+    {
+      "text": "país",
+      "offset": 0.511,
+      "duration": 0.316
+    },
+    {
+      "text": "inteiro",
+      "offset": 0.839,
+      "duration": 0.5
+    },
+    {
+      "text": "fica",
+      "offset": 1.353,
+      "duration": 0.303
+    },
+    {
+      "text": "preso",
+      "offset": 1.668,
+      "duration": 0.368
+    },
+    {
+      "text": "sem",
+      "offset": 2.05,
+      "duration": 0.224
+    },
+    {
+      "text": "nenhuma",
+      "offset": 2.287,
+      "duration": 0.395
+    },
+    {
+      "text": "saída",
+      "offset": 2.695,
+      "duration": 0.5
+    },
+    {
+      "text": "para",
+      "offset": 3.208,
+      "duration": 0.145
+    },
+    {
+      "text": "o",
+      "offset": 3.366,
+      "duration": 0.026
+    },
+    {
+      "text": "mar",
+      "offset": 3.405,
+      "duration": 0.237
+    },
+    {
+      "text": "Isso",
+      "offset": 4.553,
+      "duration": 0.342
+    },
+    {
+      "text": "é",
+      "offset": 4.908,
+      "duration": 0.053
+    },
+    {
+      "text": "um",
+      "offset": 4.974,
+      "duration": 0.105
+    },
+    {
+      "text": "país",
+      "offset": 5.092,
+      "duration": 0.368
+    },
+    {
+      "text": "sem",
+      "offset": 5.474,
+      "duration": 0.145
+    },
+    {
+      "text": "litoral",
+      "offset": 5.632,
+      "duration": 0.487
+    },
+    {
+      "text": "cercado",
+      "offset": 6.447,
+      "duration": 0.553
+    },
+    {
+      "text": "por",
+      "offset": 7.013,
+      "duration": 0.184
+    },
+    {
+      "text": "terra",
+      "offset": 7.211,
+      "duration": 0.355
+    },
+    {
+      "text": "por",
+      "offset": 7.579,
+      "duration": 0.197
+    },
+    {
+      "text": "todos",
+      "offset": 7.789,
+      "duration": 0.342
+    },
+    {
+      "text": "os",
+      "offset": 8.145,
+      "duration": 0.184
+    },
+    {
+      "text": "lados",
+      "offset": 8.342,
+      "duration": 0.539
+    },
+    {
+      "text": "Para",
+      "offset": 9.789,
+      "duration": 0.197
+    },
+    {
+      "text": "chegar",
+      "offset": 10.0,
+      "duration": 0.368
+    },
+    {
+      "text": "ao",
+      "offset": 10.382,
+      "duration": 0.105
+    },
+    {
+      "text": "mar",
+      "offset": 10.5,
+      "duration": 0.289
+    },
+    {
+      "text": "ele",
+      "offset": 11.026,
+      "duration": 0.132
+    },
+    {
+      "text": "precisa",
+      "offset": 11.171,
+      "duration": 0.421
+    },
+    {
+      "text": "passar",
+      "offset": 11.605,
+      "duration": 0.421
+    },
+    {
+      "text": "pelo",
+      "offset": 12.039,
+      "duration": 0.224
+    },
+    {
+      "text": "território",
+      "offset": 12.276,
+      "duration": 0.539
+    },
+    {
+      "text": "de",
+      "offset": 12.829,
+      "duration": 0.171
+    },
+    {
+      "text": "outros",
+      "offset": 13.013,
+      "duration": 0.329
+    },
+    {
+      "text": "países",
+      "offset": 13.355,
+      "duration": 0.684
+    },
+    {
+      "text": "Não",
+      "offset": 14.947,
+      "duration": 0.329
+    },
+    {
+      "text": "é",
+      "offset": 15.289,
+      "duration": 0.079
+    },
+    {
+      "text": "um",
+      "offset": 15.382,
+      "duration": 0.145
+    },
+    {
+      "text": "caso",
+      "offset": 15.539,
+      "duration": 0.368
+    },
+    {
+      "text": "raro",
+      "offset": 15.921,
+      "duration": 0.368
+    },
+    {
+      "text": "Existe",
+      "offset": 17.197,
+      "duration": 0.513
+    },
+    {
+      "text": "em",
+      "offset": 17.724,
+      "duration": 0.092
+    },
+    {
+      "text": "várias",
+      "offset": 17.829,
+      "duration": 0.421
+    },
+    {
+      "text": "partes",
+      "offset": 18.263,
+      "duration": 0.434
+    },
+    {
+      "text": "do",
+      "offset": 18.711,
+      "duration": 0.105
+    },
+    {
+      "text": "mundo",
+      "offset": 18.829,
+      "duration": 0.395
+    },
+    {
+      "text": "Por",
+      "offset": 20.132,
+      "duration": 0.197
+    },
+    {
+      "text": "isso",
+      "offset": 20.342,
+      "duration": 0.342
+    },
+    {
+      "text": "acordos",
+      "offset": 20.987,
+      "duration": 0.5
+    },
+    {
+      "text": "e",
+      "offset": 21.5,
+      "duration": 0.118
+    },
+    {
+      "text": "rotas",
+      "offset": 21.632,
+      "duration": 0.461
+    },
+    {
+      "text": "com",
+      "offset": 22.105,
+      "duration": 0.132
+    },
+    {
+      "text": "vizinhos",
+      "offset": 22.25,
+      "duration": 0.487
+    },
+    {
+      "text": "viram",
+      "offset": 22.75,
+      "duration": 0.289
+    },
+    {
+      "text": "parte",
+      "offset": 23.053,
+      "duration": 0.368
+    },
+    {
+      "text": "da",
+      "offset": 23.434,
+      "duration": 0.118
+    },
+    {
+      "text": "vida",
+      "offset": 23.566,
+      "duration": 0.263
+    },
+    {
+      "text": "do",
+      "offset": 23.842,
+      "duration": 0.105
+    },
+    {
+      "text": "país",
+      "offset": 23.961,
+      "duration": 0.539
+    },
+    {
+      "text": "Isso",
+      "offset": 25.408,
+      "duration": 0.303
+    },
+    {
+      "text": "pode",
+      "offset": 25.724,
+      "duration": 0.263
+    },
+    {
+      "text": "significar",
+      "offset": 26.0,
+      "duration": 0.658
+    },
+    {
+      "text": "mais",
+      "offset": 26.671,
+      "duration": 0.224
+    },
+    {
+      "text": "custo",
+      "offset": 26.908,
+      "duration": 0.408
+    },
+    {
+      "text": "mais",
+      "offset": 27.618,
+      "duration": 0.224
+    },
+    {
+      "text": "burocracia",
+      "offset": 27.855,
+      "duration": 0.737
+    },
+    {
+      "text": "e",
+      "offset": 28.605,
+      "duration": 0.039
+    },
+    {
+      "text": "mais",
+      "offset": 28.658,
+      "duration": 0.289
+    },
+    {
+      "text": "dependência",
+      "offset": 28.961,
+      "duration": 0.711
+    },
+    {
+      "text": "Quando",
+      "offset": 30.579,
+      "duration": 0.263
+    },
+    {
+      "text": "a",
+      "offset": 30.855,
+      "duration": 0.053
+    },
+    {
+      "text": "geografia",
+      "offset": 30.921,
+      "duration": 0.592
+    },
+    {
+      "text": "fecha",
+      "offset": 31.526,
+      "duration": 0.303
+    },
+    {
+      "text": "a",
+      "offset": 31.842,
+      "duration": 0.039
+    },
+    {
+      "text": "porta",
+      "offset": 31.895,
+      "duration": 0.474
+    },
+    {
+      "text": "a",
+      "offset": 32.592,
+      "duration": 0.053
+    },
+    {
+      "text": "negociação",
+      "offset": 32.658,
+      "duration": 0.75
+    },
+    {
+      "text": "abre",
+      "offset": 33.421,
+      "duration": 0.224
+    },
+    {
+      "text": "o",
+      "offset": 33.658,
+      "duration": 0.026
+    },
+    {
+      "text": "caminho",
+      "offset": 33.697,
+      "duration": 0.487
+    },
+    {
+      "text": "Sem",
+      "offset": 35.092,
+      "duration": 0.329
+    },
+    {
+      "text": "mar",
+      "offset": 35.434,
+      "duration": 0.25
+    },
+    {
+      "text": "no",
+      "offset": 35.697,
+      "duration": 0.105
+    },
+    {
+      "text": "mapa",
+      "offset": 35.816,
+      "duration": 0.355
+    },
+    {
+      "text": "mas",
+      "offset": 36.513,
+      "duration": 0.197
+    },
+    {
+      "text": "com",
+      "offset": 36.724,
+      "duration": 0.197
+    },
+    {
+      "text": "muita",
+      "offset": 36.934,
+      "duration": 0.368
+    },
+    {
+      "text": "dependência",
+      "offset": 37.316,
+      "duration": 0.711
+    },
+    {
+      "text": "na",
+      "offset": 38.039,
+      "duration": 0.145
+    },
+    {
+      "text": "vida",
+      "offset": 38.197,
+      "duration": 0.276
+    },
+    {
+      "text": "real.",
+      "offset": 38.487,
+      "duration": 0.408
+    }
+  ]
+}

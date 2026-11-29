@@ -1,0 +1,418 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Como um país pode ter duas, ou até três capitais?\nNormalmente, a gente espera que uma cidade só concentre tudo.\nMas alguns países dividem funções: política, administrativa e judicial.\nIsso cria mais de um endereço importante de poder.\nÀs vezes é história. Às vezes é acordo para equilibrar regiões.\nUma cidade pode abrigar o governo, outra a justiça, outra a administração.\nParece estranho, mas tem lógica no contexto de cada país.\nÀs vezes, até o poder precisa de mais de um endereço.",
+  "words": [
+    {
+      "text": "Como",
+      "offset": 0.103,
+      "duration": 0.303
+    },
+    {
+      "text": "um",
+      "offset": 0.418,
+      "duration": 0.092
+    },
+    {
+      "text": "país",
+      "offset": 0.524,
+      "duration": 0.382
+    },
+    {
+      "text": "pode",
+      "offset": 0.918,
+      "duration": 0.303
+    },
+    {
+      "text": "ter",
+      "offset": 1.234,
+      "duration": 0.184
+    },
+    {
+      "text": "duas",
+      "offset": 1.432,
+      "duration": 0.461
+    },
+    {
+      "text": "ou",
+      "offset": 2.182,
+      "duration": 0.171
+    },
+    {
+      "text": "até",
+      "offset": 2.366,
+      "duration": 0.263
+    },
+    {
+      "text": "três",
+      "offset": 2.642,
+      "duration": 0.316
+    },
+    {
+      "text": "capitais",
+      "offset": 2.971,
+      "duration": 0.724
+    },
+    {
+      "text": "Normalmente",
+      "offset": 4.605,
+      "duration": 0.882
+    },
+    {
+      "text": "a",
+      "offset": 5.592,
+      "duration": 0.079
+    },
+    {
+      "text": "gente",
+      "offset": 5.684,
+      "duration": 0.25
+    },
+    {
+      "text": "espera",
+      "offset": 5.947,
+      "duration": 0.355
+    },
+    {
+      "text": "que",
+      "offset": 6.316,
+      "duration": 0.105
+    },
+    {
+      "text": "uma",
+      "offset": 6.434,
+      "duration": 0.145
+    },
+    {
+      "text": "cidade",
+      "offset": 6.592,
+      "duration": 0.487
+    },
+    {
+      "text": "só",
+      "offset": 7.092,
+      "duration": 0.25
+    },
+    {
+      "text": "concentre",
+      "offset": 7.355,
+      "duration": 0.553
+    },
+    {
+      "text": "tudo",
+      "offset": 7.921,
+      "duration": 0.342
+    },
+    {
+      "text": "Mas",
+      "offset": 9.171,
+      "duration": 0.197
+    },
+    {
+      "text": "alguns",
+      "offset": 9.382,
+      "duration": 0.421
+    },
+    {
+      "text": "países",
+      "offset": 9.816,
+      "duration": 0.5
+    },
+    {
+      "text": "dividem",
+      "offset": 10.329,
+      "duration": 0.408
+    },
+    {
+      "text": "funções",
+      "offset": 10.75,
+      "duration": 0.658
+    },
+    {
+      "text": "política",
+      "offset": 11.724,
+      "duration": 0.579
+    },
+    {
+      "text": "administrativa",
+      "offset": 12.513,
+      "duration": 0.947
+    },
+    {
+      "text": "e",
+      "offset": 13.474,
+      "duration": 0.039
+    },
+    {
+      "text": "judicial",
+      "offset": 13.526,
+      "duration": 0.711
+    },
+    {
+      "text": "Isso",
+      "offset": 15.145,
+      "duration": 0.355
+    },
+    {
+      "text": "cria",
+      "offset": 15.513,
+      "duration": 0.303
+    },
+    {
+      "text": "mais",
+      "offset": 15.829,
+      "duration": 0.329
+    },
+    {
+      "text": "de",
+      "offset": 16.171,
+      "duration": 0.079
+    },
+    {
+      "text": "um",
+      "offset": 16.263,
+      "duration": 0.066
+    },
+    {
+      "text": "endereço",
+      "offset": 16.342,
+      "duration": 0.474
+    },
+    {
+      "text": "importante",
+      "offset": 16.829,
+      "duration": 0.671
+    },
+    {
+      "text": "de",
+      "offset": 17.513,
+      "duration": 0.092
+    },
+    {
+      "text": "poder",
+      "offset": 17.618,
+      "duration": 0.395
+    },
+    {
+      "text": "Às",
+      "offset": 18.921,
+      "duration": 0.289
+    },
+    {
+      "text": "vezes",
+      "offset": 19.224,
+      "duration": 0.368
+    },
+    {
+      "text": "é",
+      "offset": 19.605,
+      "duration": 0.132
+    },
+    {
+      "text": "história",
+      "offset": 19.75,
+      "duration": 0.539
+    },
+    {
+      "text": "Às",
+      "offset": 21.197,
+      "duration": 0.276
+    },
+    {
+      "text": "vezes",
+      "offset": 21.487,
+      "duration": 0.342
+    },
+    {
+      "text": "é",
+      "offset": 21.842,
+      "duration": 0.145
+    },
+    {
+      "text": "acordo",
+      "offset": 22.0,
+      "duration": 0.474
+    },
+    {
+      "text": "para",
+      "offset": 22.487,
+      "duration": 0.171
+    },
+    {
+      "text": "equilibrar",
+      "offset": 22.671,
+      "duration": 0.526
+    },
+    {
+      "text": "regiões",
+      "offset": 23.211,
+      "duration": 0.724
+    },
+    {
+      "text": "Uma",
+      "offset": 24.842,
+      "duration": 0.224
+    },
+    {
+      "text": "cidade",
+      "offset": 25.079,
+      "duration": 0.513
+    },
+    {
+      "text": "pode",
+      "offset": 25.605,
+      "duration": 0.237
+    },
+    {
+      "text": "abrigar",
+      "offset": 25.855,
+      "duration": 0.395
+    },
+    {
+      "text": "o",
+      "offset": 26.263,
+      "duration": 0.039
+    },
+    {
+      "text": "governo",
+      "offset": 26.316,
+      "duration": 0.513
+    },
+    {
+      "text": "outra",
+      "offset": 27.145,
+      "duration": 0.289
+    },
+    {
+      "text": "a",
+      "offset": 27.447,
+      "duration": 0.026
+    },
+    {
+      "text": "justiça",
+      "offset": 27.487,
+      "duration": 0.579
+    },
+    {
+      "text": "outra",
+      "offset": 28.355,
+      "duration": 0.316
+    },
+    {
+      "text": "a",
+      "offset": 28.684,
+      "duration": 0.026
+    },
+    {
+      "text": "administração",
+      "offset": 28.724,
+      "duration": 0.947
+    },
+    {
+      "text": "Parece",
+      "offset": 30.579,
+      "duration": 0.447
+    },
+    {
+      "text": "estranho",
+      "offset": 31.039,
+      "duration": 0.461
+    },
+    {
+      "text": "mas",
+      "offset": 31.803,
+      "duration": 0.211
+    },
+    {
+      "text": "tem",
+      "offset": 32.026,
+      "duration": 0.197
+    },
+    {
+      "text": "lógica",
+      "offset": 32.237,
+      "duration": 0.408
+    },
+    {
+      "text": "no",
+      "offset": 32.658,
+      "duration": 0.092
+    },
+    {
+      "text": "contexto",
+      "offset": 32.763,
+      "duration": 0.592
+    },
+    {
+      "text": "de",
+      "offset": 33.368,
+      "duration": 0.132
+    },
+    {
+      "text": "cada",
+      "offset": 33.513,
+      "duration": 0.316
+    },
+    {
+      "text": "país",
+      "offset": 33.842,
+      "duration": 0.513
+    },
+    {
+      "text": "Às",
+      "offset": 35.263,
+      "duration": 0.276
+    },
+    {
+      "text": "vezes",
+      "offset": 35.553,
+      "duration": 0.461
+    },
+    {
+      "text": "até",
+      "offset": 36.289,
+      "duration": 0.237
+    },
+    {
+      "text": "o",
+      "offset": 36.539,
+      "duration": 0.053
+    },
+    {
+      "text": "poder",
+      "offset": 36.605,
+      "duration": 0.329
+    },
+    {
+      "text": "precisa",
+      "offset": 36.947,
+      "duration": 0.461
+    },
+    {
+      "text": "de",
+      "offset": 37.421,
+      "duration": 0.105
+    },
+    {
+      "text": "mais",
+      "offset": 37.539,
+      "duration": 0.329
+    },
+    {
+      "text": "de",
+      "offset": 37.882,
+      "duration": 0.092
+    },
+    {
+      "text": "um",
+      "offset": 37.987,
+      "duration": 0.105
+    },
+    {
+      "text": "endereço",
+      "offset": 38.105,
+      "duration": 0.592
+    }
+  ]
+}
