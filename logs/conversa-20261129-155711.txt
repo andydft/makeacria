@@ -25,3 +25,9 @@ Branch: master
 ## Pendencias
 - Revisar qualidade visual/timing/legendas dos 4 videos com o usuario.
 - Atualizar D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt com status Linhas no Mapa.
+
+10. Usuario pediu para salvar instrucoes de inicio do Agente 1 em D:\Projetos\COMO_INICIAR_AGENTE_1_OPENCODE.txt.
+11. Usuario perguntou sobre subir videos com hashtag/copy; assistente explicou requisitos de preparacao e upload automatico.
+12. Usuario perguntou nome do canal; assistente consultou D:\Projetos\linhas-no-mapa\referencias\CANAL_PTBR_REFERENCIA.md. Recomendacao: Linhas no Mapa (@linhasnomapa.br). Usuario pediu bio; assistente forneceu bios. Usuario pediu bio Facebook.
+13. Usuario perguntou frequencia de postagem; assistente respondeu. Usuario compartilhou guia Meta/Facebook Reels para nicho curiosidades; assistente salvou em D:\memoria\FACEBOOK-REELS-FREQUENCIA-CURIOSIDADES.txt e referenciou na memoria.
+14. Usuario definiu: Agente 1 (Gerente/A1) sera o agente dedicado do canal/projeto Linhas no Mapa. Memoria atualizada.
