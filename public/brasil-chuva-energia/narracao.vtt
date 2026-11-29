@@ -1,0 +1,148 @@
+1
+00:00:00,100 --> 00:00:11,600
+speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="pt-BR"
+
+2
+00:00:11,550 --> 00:00:14,987
+voice name="pt-BR-AntonioNeural"
+
+3
+00:00:14,987 --> 00:00:19,487
+prosody rate="-5%" pitch="-2%"
+
+4
+00:00:19,487 --> 00:00:20,675
+p>
+
+5
+00:00:20,675 --> 00:00:29,187
+s>Você já reparou que, quando falta chuva, <emphasis level="moderate">a conta de luz pode subir?</emphasis></s>
+
+6
+00:00:29,187 --> 00:00:32,687
+break time="250ms"
+
+7
+00:00:32,687 --> 00:00:38,250
+s>Parece estranho… mas no Brasil, isso faz muito sentido.</s>
+
+8
+00:00:38,250 --> 00:00:39,437
+p>
+
+9
+00:00:39,437 --> 00:00:42,975
+break time="350ms"
+
+10
+00:00:42,975 --> 00:00:44,162
+p>
+
+11
+00:00:44,162 --> 00:00:51,325
+s>Muita da energia do país vem das <emphasis level="moderate">hidrelétricas</emphasis>.</s>
+
+12
+00:00:51,325 --> 00:00:54,362
+break time="200ms"
+
+13
+00:00:54,362 --> 00:01:05,350
+s>Funciona assim: a água fica no reservatório, desce com força, gira a turbina… e <emphasis level="moderate">vira eletricidade</emphasis>.</s>
+
+14
+00:01:05,350 --> 00:01:06,537
+p>
+
+15
+00:01:06,537 --> 00:01:10,075
+break time="350ms"
+
+16
+00:01:10,075 --> 00:01:11,262
+p>
+
+17
+00:01:11,262 --> 00:01:16,075
+s>Quando chove pouco, o nível dos reservatórios cai.</s>
+
+18
+00:01:16,075 --> 00:01:19,112
+break time="200ms"
+
+19
+00:01:19,112 --> 00:01:23,450
+s>E gerar energia fica mais difícil.</s>
+
+20
+00:01:23,450 --> 00:01:26,950
+break time="250ms"
+
+21
+00:01:26,950 --> 00:01:35,587
+s>Aí o sistema precisa ligar outras fontes, que costumam ser <emphasis level="strong">mais caras</emphasis>.</s>
+
+22
+00:01:35,587 --> 00:01:36,775
+p>
+
+23
+00:01:36,775 --> 00:01:40,312
+break time="350ms"
+
+24
+00:01:40,312 --> 00:01:41,500
+p>
+
+25
+00:01:41,500 --> 00:01:51,375
+s>É aí que entra a <emphasis level="moderate">bandeira tarifária</emphasis>: quando fica mais caro gerar, isso pode aparecer na sua conta.</s>
+
+26
+00:01:51,375 --> 00:01:52,562
+p>
+
+27
+00:01:52,562 --> 00:01:56,100
+break time="350ms"
+
+28
+00:01:56,100 --> 00:01:57,287
+p>
+
+29
+00:01:57,287 --> 00:02:01,837
+s>Por isso, no Brasil, chuva não é só clima.</s>
+
+30
+00:02:01,837 --> 00:02:04,875
+break time="200ms"
+
+31
+00:02:04,875 --> 00:02:14,475
+s>Também mexe com <emphasis level="moderate">energia</emphasis> e <emphasis level="moderate">planejamento</emphasis>.</s>
+
+32
+00:02:14,475 --> 00:02:17,637
+break time="300ms"
+
+33
+00:02:17,637 --> 00:02:27,350
+s>A saída é ter uma matriz mais diversificada: <emphasis level="moderate">água, sol e vento</emphasis>… trabalhando juntos.</s>
+
+34
+00:02:27,350 --> 00:02:28,537
+p>
+
+35
+00:02:28,537 --> 00:02:30,087
+prosody>
+
+36
+00:02:30,087 --> 00:02:31,500
+voice>
+
+37
+00:02:31,500 --> 00:02:33,000
+speak>
+

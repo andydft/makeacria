@@ -1,0 +1,518 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Existe um país inteiro cercado por outro país. Como isso é possível?\nIsso tem nome: enclave. Um território totalmente cercado por outro país.\nO caso mais famoso é Lesoto, um país inteiro dentro da África do Sul.\nNa Europa, Vaticano e San Marino ficam cercados pela Itália.\nIsso não aconteceu por acaso. Foi história, guerra, acordo e fronteira mudando com o tempo.\nEntão é só uma curiosidade de mapa? Não. Quem vive ali depende do vizinho para comércio, estrada e até saída.\nUma linha no mapa pode decidir a vida de muita gente.\nNo mapa, parece simples. Na vida real, nunca é.",
+  "words": [
+    {
+      "text": "Existe",
+      "offset": 0.103,
+      "duration": 0.539
+    },
+    {
+      "text": "um",
+      "offset": 0.655,
+      "duration": 0.079
+    },
+    {
+      "text": "país",
+      "offset": 0.747,
+      "duration": 0.289
+    },
+    {
+      "text": "inteiro",
+      "offset": 1.05,
+      "duration": 0.474
+    },
+    {
+      "text": "cercado",
+      "offset": 1.537,
+      "duration": 0.605
+    },
+    {
+      "text": "por",
+      "offset": 2.155,
+      "duration": 0.171
+    },
+    {
+      "text": "outro",
+      "offset": 2.339,
+      "duration": 0.289
+    },
+    {
+      "text": "país",
+      "offset": 2.642,
+      "duration": 0.5
+    },
+    {
+      "text": "Como",
+      "offset": 4.053,
+      "duration": 0.447
+    },
+    {
+      "text": "isso",
+      "offset": 4.513,
+      "duration": 0.276
+    },
+    {
+      "text": "é",
+      "offset": 4.803,
+      "duration": 0.026
+    },
+    {
+      "text": "possível",
+      "offset": 4.842,
+      "duration": 0.737
+    },
+    {
+      "text": "Isso",
+      "offset": 6.487,
+      "duration": 0.368
+    },
+    {
+      "text": "tem",
+      "offset": 6.868,
+      "duration": 0.171
+    },
+    {
+      "text": "nome",
+      "offset": 7.053,
+      "duration": 0.434
+    },
+    {
+      "text": "enclave",
+      "offset": 7.684,
+      "duration": 0.605
+    },
+    {
+      "text": "Um",
+      "offset": 9.197,
+      "duration": 0.197
+    },
+    {
+      "text": "território",
+      "offset": 9.408,
+      "duration": 0.553
+    },
+    {
+      "text": "totalmente",
+      "offset": 9.974,
+      "duration": 0.645
+    },
+    {
+      "text": "cercado",
+      "offset": 10.632,
+      "duration": 0.579
+    },
+    {
+      "text": "por",
+      "offset": 11.224,
+      "duration": 0.171
+    },
+    {
+      "text": "outro",
+      "offset": 11.408,
+      "duration": 0.289
+    },
+    {
+      "text": "país",
+      "offset": 11.711,
+      "duration": 0.526
+    },
+    {
+      "text": "O",
+      "offset": 13.145,
+      "duration": 0.171
+    },
+    {
+      "text": "caso",
+      "offset": 13.329,
+      "duration": 0.368
+    },
+    {
+      "text": "mais",
+      "offset": 13.711,
+      "duration": 0.211
+    },
+    {
+      "text": "famoso",
+      "offset": 13.934,
+      "duration": 0.513
+    },
+    {
+      "text": "é",
+      "offset": 14.461,
+      "duration": 0.026
+    },
+    {
+      "text": "Lesoto",
+      "offset": 14.5,
+      "duration": 0.566
+    },
+    {
+      "text": "um",
+      "offset": 15.355,
+      "duration": 0.145
+    },
+    {
+      "text": "país",
+      "offset": 15.513,
+      "duration": 0.303
+    },
+    {
+      "text": "inteiro",
+      "offset": 15.829,
+      "duration": 0.526
+    },
+    {
+      "text": "dentro",
+      "offset": 16.368,
+      "duration": 0.368
+    },
+    {
+      "text": "da",
+      "offset": 16.75,
+      "duration": 0.092
+    },
+    {
+      "text": "África",
+      "offset": 16.855,
+      "duration": 0.474
+    },
+    {
+      "text": "do",
+      "offset": 17.342,
+      "duration": 0.105
+    },
+    {
+      "text": "Sul",
+      "offset": 17.461,
+      "duration": 0.316
+    },
+    {
+      "text": "Na",
+      "offset": 18.684,
+      "duration": 0.171
+    },
+    {
+      "text": "Europa",
+      "offset": 18.868,
+      "duration": 0.513
+    },
+    {
+      "text": "Vaticano",
+      "offset": 19.671,
+      "duration": 0.645
+    },
+    {
+      "text": "e",
+      "offset": 20.329,
+      "duration": 0.053
+    },
+    {
+      "text": "San",
+      "offset": 20.395,
+      "duration": 0.171
+    },
+    {
+      "text": "Marino",
+      "offset": 20.579,
+      "duration": 0.395
+    },
+    {
+      "text": "ficam",
+      "offset": 20.987,
+      "duration": 0.303
+    },
+    {
+      "text": "cercados",
+      "offset": 21.303,
+      "duration": 0.605
+    },
+    {
+      "text": "pela",
+      "offset": 21.921,
+      "duration": 0.197
+    },
+    {
+      "text": "Itália",
+      "offset": 22.132,
+      "duration": 0.434
+    },
+    {
+      "text": "Isso",
+      "offset": 23.474,
+      "duration": 0.329
+    },
+    {
+      "text": "não",
+      "offset": 23.816,
+      "duration": 0.184
+    },
+    {
+      "text": "aconteceu",
+      "offset": 24.013,
+      "duration": 0.579
+    },
+    {
+      "text": "por",
+      "offset": 24.605,
+      "duration": 0.132
+    },
+    {
+      "text": "acaso",
+      "offset": 24.75,
+      "duration": 0.487
+    },
+    {
+      "text": "Foi",
+      "offset": 26.145,
+      "duration": 0.224
+    },
+    {
+      "text": "história",
+      "offset": 26.382,
+      "duration": 0.487
+    },
+    {
+      "text": "guerra",
+      "offset": 27.105,
+      "duration": 0.395
+    },
+    {
+      "text": "acordo",
+      "offset": 27.671,
+      "duration": 0.474
+    },
+    {
+      "text": "e",
+      "offset": 28.158,
+      "duration": 0.026
+    },
+    {
+      "text": "fronteira",
+      "offset": 28.197,
+      "duration": 0.5
+    },
+    {
+      "text": "mudando",
+      "offset": 28.711,
+      "duration": 0.461
+    },
+    {
+      "text": "com",
+      "offset": 29.184,
+      "duration": 0.171
+    },
+    {
+      "text": "o",
+      "offset": 29.368,
+      "duration": 0.053
+    },
+    {
+      "text": "tempo",
+      "offset": 29.434,
+      "duration": 0.395
+    },
+    {
+      "text": "Então",
+      "offset": 30.737,
+      "duration": 0.487
+    },
+    {
+      "text": "é",
+      "offset": 31.237,
+      "duration": 0.053
+    },
+    {
+      "text": "só",
+      "offset": 31.303,
+      "duration": 0.197
+    },
+    {
+      "text": "uma",
+      "offset": 31.513,
+      "duration": 0.184
+    },
+    {
+      "text": "curiosidade",
+      "offset": 31.711,
+      "duration": 0.75
+    },
+    {
+      "text": "de",
+      "offset": 32.474,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 32.579,
+      "duration": 0.408
+    },
+    {
+      "text": "Não",
+      "offset": 33.895,
+      "duration": 0.408
+    },
+    {
+      "text": "Quem",
+      "offset": 35.211,
+      "duration": 0.289
+    },
+    {
+      "text": "vive",
+      "offset": 35.513,
+      "duration": 0.289
+    },
+    {
+      "text": "ali",
+      "offset": 35.816,
+      "duration": 0.237
+    },
+    {
+      "text": "depende",
+      "offset": 36.066,
+      "duration": 0.461
+    },
+    {
+      "text": "do",
+      "offset": 36.539,
+      "duration": 0.105
+    },
+    {
+      "text": "vizinho",
+      "offset": 36.658,
+      "duration": 0.474
+    },
+    {
+      "text": "para",
+      "offset": 37.145,
+      "duration": 0.197
+    },
+    {
+      "text": "comércio",
+      "offset": 37.355,
+      "duration": 0.605
+    },
+    {
+      "text": "estrada",
+      "offset": 38.263,
+      "duration": 0.487
+    },
+    {
+      "text": "e",
+      "offset": 38.763,
+      "duration": 0.118
+    },
+    {
+      "text": "até",
+      "offset": 38.895,
+      "duration": 0.25
+    },
+    {
+      "text": "saída",
+      "offset": 39.158,
+      "duration": 0.566
+    },
+    {
+      "text": "Uma",
+      "offset": 40.632,
+      "duration": 0.224
+    },
+    {
+      "text": "linha",
+      "offset": 40.868,
+      "duration": 0.289
+    },
+    {
+      "text": "no",
+      "offset": 41.171,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 41.276,
+      "duration": 0.342
+    },
+    {
+      "text": "pode",
+      "offset": 41.632,
+      "duration": 0.237
+    },
+    {
+      "text": "decidir",
+      "offset": 41.882,
+      "duration": 0.447
+    },
+    {
+      "text": "a",
+      "offset": 42.342,
+      "duration": 0.079
+    },
+    {
+      "text": "vida",
+      "offset": 42.434,
+      "duration": 0.303
+    },
+    {
+      "text": "de",
+      "offset": 42.75,
+      "duration": 0.118
+    },
+    {
+      "text": "muita",
+      "offset": 42.882,
+      "duration": 0.434
+    },
+    {
+      "text": "gente",
+      "offset": 43.329,
+      "duration": 0.434
+    },
+    {
+      "text": "No",
+      "offset": 44.671,
+      "duration": 0.158
+    },
+    {
+      "text": "mapa",
+      "offset": 44.842,
+      "duration": 0.395
+    },
+    {
+      "text": "parece",
+      "offset": 45.461,
+      "duration": 0.474
+    },
+    {
+      "text": "simples",
+      "offset": 45.947,
+      "duration": 0.632
+    },
+    {
+      "text": "Na",
+      "offset": 47.487,
+      "duration": 0.211
+    },
+    {
+      "text": "vida",
+      "offset": 47.711,
+      "duration": 0.303
+    },
+    {
+      "text": "real",
+      "offset": 48.026,
+      "duration": 0.408
+    },
+    {
+      "text": "nunca",
+      "offset": 48.684,
+      "duration": 0.421
+    },
+    {
+      "text": "é",
+      "offset": 49.118,
+      "duration": 0.25
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+<linearGradient id="grad-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <style>
+
+  .outline { stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-thin { stroke: #111827; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-heavy { stroke: #111827; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+  .caption-main {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FFFFFF;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-accent {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FACC15;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-alert {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #EF4444;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.72); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideLeftIn {
+    from { opacity: 0; transform: translateX(-110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideRightIn {
+    from { opacity: 0; transform: translateX(110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideUpIn {
+    from { opacity: 0; transform: translateY(70px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseScale {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.09); }
+  }
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes spinLoop {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 48; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes rainFall {
+    0% { transform: translateY(-90px); opacity: 0; }
+    15% { opacity: 0.9; }
+    85% { opacity: 0.9; }
+    100% { transform: translateY(160px); opacity: 0; }
+  }
+  @keyframes smokeRise {
+    0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.92; }
+    50% { transform: translate(10px, -16px) scale(1.06); opacity: 0.72; }
+  }
+  @keyframes waterDrop {
+    0% { transform: translateY(0px) scaleY(1); }
+    100% { transform: translateY(56px) scaleY(0.78); }
+  }
+  @keyframes waterRise {
+    0% { transform: translateY(48px) scaleY(0.82); }
+    100% { transform: translateY(0px) scaleY(1); }
+  }
+  @keyframes needleDrop {
+    0% { transform: rotate(-65deg); }
+    100% { transform: rotate(52deg); }
+  }
+  @keyframes needleRecover {
+    0% { transform: rotate(52deg); }
+    100% { transform: rotate(-56deg); }
+  }
+  @keyframes orbPulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.88); }
+    50% { opacity: 1; transform: scale(1.22); }
+  }
+
+
+  </style>
+  <g id="bg">
+<rect width="1080" height="1920" fill="url(#grad-blue)"/>
+    <circle cx="540" cy="760" r="560" fill="#3B82F6" opacity="0.16"/>
+    <circle cx="540" cy="760" r="360" fill="#FFFFFF" opacity="0.06"/>
+    <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+      <line x1="0" y1="240" x2="1080" y2="240"/>
+      <line x1="0" y1="480" x2="1080" y2="480"/>
+      <line x1="0" y1="720" x2="1080" y2="720"/>
+      <line x1="0" y1="960" x2="1080" y2="960"/>
+      <line x1="0" y1="1200" x2="1080" y2="1200"/>
+      <line x1="0" y1="1440" x2="1080" y2="1440"/>
+      <line x1="270" y1="0" x2="270" y2="1920"/>
+      <line x1="540" y1="0" x2="540" y2="1920"/>
+      <line x1="810" y1="0" x2="810" y2="1920"/>
+    </g>
+  </g>
+  <g id="scene">
+    <g id="scene02-map" transform="translate(150, 310) scale(1.3)">
+      <g style="transform-origin: 300px 320px; animation: popIn 0.6s ease-out both;">
+        <g>
+<g id="brazil-map">
+    <!-- Sombra suave de mapa flutuante -->
+    <path d="M188,66 L264,54 L318,98 L374,92 L456,144 L544,196 L560,256 L516,326 L488,408 L428,464 L356,506 L332,576 L292,604 L258,568 L272,510 L238,452 L222,388 L174,348 L104,316 L60,268 L76,204 L126,158 L142,102 Z"
+          fill="#111827" opacity="0.28" transform="translate(10,14)"/>
+    <!-- Borda branca grossa estilo referência TikTok -->
+    <path d="M188,66 L264,54 L318,98 L374,92 L456,144 L544,196 L560,256 L516,326 L488,408 L428,464 L356,506 L332,576 L292,604 L258,568 L272,510 L238,452 L222,388 L174,348 L104,316 L60,268 L76,204 L126,158 L142,102 Z"
+          fill="#FFFFFF" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Corpo principal -->
+    <path id="brazil-land" d="M188,66 L264,54 L318,98 L374,92 L456,144 L544,196 L560,256 L516,326 L488,408 L428,464 L356,506 L332,576 L292,604 L258,568 L272,510 L238,452 L222,388 L174,348 L104,316 L60,268 L76,204 L126,158 L142,102 Z"
+          fill="#22C55E" class="outline"/>
+    <!-- Sombreamento em 2 tons (Sudeste/Leste/Sul) -->
+    <path d="M356,162 L456,144 L544,196 L560,256 L516,326 L488,408 L428,464 L356,506 L332,576 L292,604 L268,576 L310,516 L360,440 L414,352 L428,256 Z"
+          fill="#16A34A" opacity="0.65"/>
+    <!-- Divisões estilizadas de grandes regiões / rios -->
+    <path d="M294,106 Q298,210 264,296 T278,448" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="10 10" opacity="0.55" stroke-linecap="round"/>
+    <path d="M126,220 Q240,214 380,258 T516,250" stroke="#3B82F6" stroke-width="6" opacity="0.65" stroke-linecap="round"/>
+    <!-- Pontos de cidades/carga -->
+    <circle cx="430" cy="396" r="14" fill="#FACC15" class="outline-thin"/>
+    <circle cx="482" cy="240" r="12" fill="#FACC15" class="outline-thin"/>
+    <circle cx="310" cy="526" r="11" fill="#FACC15" class="outline-thin"/>
+    <circle cx="212" cy="204" r="11" fill="#3B82F6" class="outline-thin"/>
+  </g>
+</g>
+      </g>
+    </g>
+    <!-- Gota de chuva destaque sobre o Brasil -->
+    <g id="rain-drop-hero" transform="translate(540, 620)">
+      <g style="transform-origin: 0px 0px; animation: pulseScale 1.2s ease-in-out infinite;">
+        <path d="M0,-120 C0,-120 -78,4 -78,52 C-78,96 -43,130 0,130 C43,130 78,96 78,52 C78,4 0,-120 0,-120 Z"
+              fill="#3B82F6" stroke="#111827" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M-24,20 C-36,42 -34,74 -16,92" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+      </g>
+    </g>
+  </g>
+  <g id="fx">
+    <g id="fx-map-rings" stroke="#3B82F6" stroke-width="6" opacity="0.6" style="transform-origin: 540px 660px; animation: pulseScale 1.5s ease-in-out infinite;">
+      <circle cx="540" cy="660" r="155"/>
+      <circle cx="540" cy="660" r="215" opacity="0.45"/>
+    </g>
+  </g>
+  <g id="text">
+    <g id="caption-group" style="animation: slideUpIn 0.45s ease-out both;">
+      <text x="540" y="1450" text-anchor="middle" font-size="78" class="caption-accent">NO BRASIL,</text>
+      <text x="540" y="1548" text-anchor="middle" font-size="74" class="caption-main">ISSO FAZ SENTIDO</text>
+    </g>
+  </g>
+</svg>

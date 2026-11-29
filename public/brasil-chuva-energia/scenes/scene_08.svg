@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+<linearGradient id="grad-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <style>
+
+  .outline { stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-thin { stroke: #111827; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-heavy { stroke: #111827; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+  .caption-main {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FFFFFF;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-accent {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FACC15;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-alert {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #EF4444;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.72); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideLeftIn {
+    from { opacity: 0; transform: translateX(-110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideRightIn {
+    from { opacity: 0; transform: translateX(110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideUpIn {
+    from { opacity: 0; transform: translateY(70px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseScale {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.09); }
+  }
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes spinLoop {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 48; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes rainFall {
+    0% { transform: translateY(-90px); opacity: 0; }
+    15% { opacity: 0.9; }
+    85% { opacity: 0.9; }
+    100% { transform: translateY(160px); opacity: 0; }
+  }
+  @keyframes smokeRise {
+    0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.92; }
+    50% { transform: translate(10px, -16px) scale(1.06); opacity: 0.72; }
+  }
+  @keyframes waterDrop {
+    0% { transform: translateY(0px) scaleY(1); }
+    100% { transform: translateY(56px) scaleY(0.78); }
+  }
+  @keyframes waterRise {
+    0% { transform: translateY(48px) scaleY(0.82); }
+    100% { transform: translateY(0px) scaleY(1); }
+  }
+  @keyframes needleDrop {
+    0% { transform: rotate(-65deg); }
+    100% { transform: rotate(52deg); }
+  }
+  @keyframes needleRecover {
+    0% { transform: rotate(52deg); }
+    100% { transform: rotate(-56deg); }
+  }
+  @keyframes orbPulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.88); }
+    50% { opacity: 1; transform: scale(1.22); }
+  }
+
+
+  #reservoir-water { transform-origin: 220px 320px; animation: waterRise 1.6s ease-out forwards; }
+  </style>
+  <g id="bg">
+<rect width="1080" height="1920" fill="url(#grad-blue)"/>
+    <circle cx="540" cy="760" r="560" fill="#3B82F6" opacity="0.16"/>
+    <circle cx="540" cy="760" r="360" fill="#FFFFFF" opacity="0.06"/>
+    <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+      <line x1="0" y1="240" x2="1080" y2="240"/>
+      <line x1="0" y1="480" x2="1080" y2="480"/>
+      <line x1="0" y1="720" x2="1080" y2="720"/>
+      <line x1="0" y1="960" x2="1080" y2="960"/>
+      <line x1="0" y1="1200" x2="1080" y2="1200"/>
+      <line x1="0" y1="1440" x2="1080" y2="1440"/>
+      <line x1="270" y1="0" x2="270" y2="1920"/>
+      <line x1="540" y1="0" x2="540" y2="1920"/>
+      <line x1="810" y1="0" x2="810" y2="1920"/>
+    </g>
+  </g>
+  <g id="scene">
+    <!-- Nuvem de chuva no topo -->
+    <g id="scene08-raincloud" transform="translate(275, 130) scale(1.35)">
+      <g style="animation: floatSlow 2.2s ease-in-out infinite;">
+        <g>
+<g id="rain-cloud">
+    <path d="M96,196 C58,196 34,168 36,134 C38,102 64,80 94,80 C104,40 142,16 184,22 C220,28 246,52 254,80 C292,76 330,102 332,140 C334,172 308,196 274,196 Z"
+          fill="#FFFFFF" class="outline"/>
+    <path d="M54,168 C70,184 90,188 116,188 L274,188 C302,188 322,172 326,148 C314,164 294,170 268,170 L102,170 C82,170 66,164 54,168 Z"
+          fill="#CBD5E1"/>
+    <!-- Rosto feliz -->
+    <circle cx="146" cy="122" r="7" fill="#111827"/>
+    <circle cx="220" cy="122" r="7" fill="#111827"/>
+    <path d="M166,140 Q183,156 200,140" class="outline-thin"/>
+    <!-- Gotas grandes cartoon -->
+    <g id="cloud-drops">
+      <path d="M104,222 C104,222 86,252 86,266 C86,276 94,284 104,284 C114,284 122,276 122,266 C122,252 104,222 104,222 Z" fill="#3B82F6" class="outline-thin"/>
+      <path d="M184,236 C184,236 164,270 164,286 C164,298 173,306 184,306 C195,306 204,298 204,286 C204,270 184,236 184,236 Z" fill="#3B82F6" class="outline-thin"/>
+      <path d="M266,222 C266,222 248,252 248,266 C248,276 256,284 266,284 C276,284 284,276 284,266 C284,252 266,222 266,222 Z" fill="#3B82F6" class="outline-thin"/>
+    </g>
+  </g>
+</g>
+      </g>
+    </g>
+    <!-- Reservatório cheio recuperando -->
+    <g id="scene08-reservoir" transform="translate(105, 530) scale(0.86)">
+      <g>
+<g id="reservoir-full">
+    <!-- Base rochosa / margem -->
+    <rect x="34" y="66" width="492" height="274" rx="28" fill="#1E3A8A" class="outline"/>
+    <!-- Água cheia -->
+    <g id="reservoir-water">
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118 L406,328 L46,328 Z" fill="#3B82F6"/>
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118 L406,144 L46,144 Z" fill="#60A5FA" opacity="0.65"/>
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+      <!-- Linhas de corrente -->
+      <path d="M96,196 L186,196 M226,238 L334,238 M120,278 L210,278" stroke="#FFFFFF" stroke-width="5" opacity="0.45" stroke-linecap="round"/>
+    </g>
+    <!-- Paredão da barragem à direita -->
+    <path d="M390,74 L446,74 L496,332 L390,332 Z" fill="#CBD5E1" class="outline"/>
+    <path d="M428,74 L446,74 L496,332 L456,332 Z" fill="#9CA3AF"/>
+    <!-- Régua de nível alto -->
+    <rect x="66" y="98" width="28" height="206" rx="10" fill="#FFFFFF" class="outline-thin"/>
+    <rect x="72" y="110" width="16" height="182" rx="6" fill="#22C55E"/>
+    <circle cx="80" cy="116" r="14" fill="#22C55E" class="outline-thin"/>
+  </g>
+</g>
+    </g>
+    <!-- Linha levando energia para a cidade acesa -->
+    <g id="scene08-line" transform="translate(560, 740) rotate(68) scale(0.55)">
+      <g>
+<g id="energy-line">
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#111827" stroke-width="24" stroke-linecap="round"/>
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#4B5563" stroke-width="12" stroke-linecap="round"/>
+    <!-- Orbes de energia brilhantes -->
+    <g id="energy-orbs">
+      <circle cx="96" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="96" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="232" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="232" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="368" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="368" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="504" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="504" cy="60" r="9" fill="#FFFFFF"/>
+    </g>
+  </g>
+</g>
+    </g>
+    <!-- Cidade acesa iluminando -->
+    <g id="scene08-city" transform="translate(495, 860) scale(1.16)">
+      <g style="animation: popIn 0.6s 0.25s ease-out both;">
+        <g>
+<g id="city-lit">
+    <ellipse cx="230" cy="296" rx="194" ry="40" fill="#16A34A" class="outline"/>
+    <ellipse cx="230" cy="284" rx="180" ry="30" fill="#22C55E"/>
+    <!-- Prédio esquerda -->
+    <rect x="86" y="138" width="84" height="148" rx="6" fill="#3B82F6" class="outline"/>
+    <rect x="102" y="158" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="134" y="158" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="102" y="198" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="134" y="198" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="102" y="238" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="134" y="238" width="18" height="24" rx="3" fill="#FACC15" class="outline-thin"/>
+    <!-- Prédio direita -->
+    <rect x="292" y="152" width="82" height="134" rx="6" fill="#1E3A8A" class="outline"/>
+    <rect x="308" y="172" width="18" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="340" y="172" width="18" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="308" y="210" width="18" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="340" y="210" width="18" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    <!-- Torre central -->
+    <line x1="230" y1="34" x2="230" y2="70" class="outline"/>
+    <rect x="194" y="70" width="72" height="34" rx="4" fill="#60A5FA" class="outline"/>
+    <rect x="174" y="100" width="112" height="190" rx="8" fill="#1D4ED8" class="outline"/>
+    <rect x="242" y="100" width="44" height="190" rx="4" fill="#1E3A8A" class="outline"/>
+    <rect x="192" y="122" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="226" y="122" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="192" y="166" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="226" y="166" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="192" y="210" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+    <rect x="226" y="210" width="22" height="28" rx="3" fill="#FACC15" class="outline-thin"/>
+  </g>
+</g>
+      </g>
+    </g>
+  </g>
+  <g id="fx">
+    <g id="fx-rain-loop" style="animation: rainFall 1.35s linear infinite;">
+      <g>
+<g id="rain-particles" opacity="0.85">
+    <g stroke="#60A5FA" stroke-width="8" stroke-linecap="round">
+      <line x1="120" y1="120" x2="104" y2="176"/>
+      <line x1="260" y1="260" x2="244" y2="316"/>
+      <line x1="420" y1="160" x2="404" y2="216"/>
+      <line x1="640" y1="220" x2="624" y2="276"/>
+      <line x1="820" y1="130" x2="804" y2="186"/>
+      <line x1="960" y1="300" x2="944" y2="356"/>
+      <line x1="170" y1="540" x2="154" y2="596"/>
+      <line x1="350" y1="680" x2="334" y2="736"/>
+      <line x1="560" y1="520" x2="544" y2="576"/>
+      <line x1="760" y1="660" x2="744" y2="716"/>
+      <line x1="930" y1="590" x2="914" y2="646"/>
+      <line x1="140" y1="980" x2="124" y2="1036"/>
+      <line x1="380" y1="1080" x2="364" y2="1136"/>
+      <line x1="680" y1="1020" x2="664" y2="1076"/>
+      <line x1="900" y1="1120" x2="884" y2="1176"/>
+    </g>
+    <g fill="#3B82F6" stroke="#111827" stroke-width="3">
+      <path d="M210,390 C210,390 196,414 196,424 C196,432 202,438 210,438 C218,438 224,432 224,424 C224,414 210,390 210,390 Z"/>
+      <path d="M510,350 C510,350 496,374 496,384 C496,392 502,398 510,398 C518,398 524,392 524,384 C524,374 510,350 510,350 Z"/>
+      <path d="M840,420 C840,420 826,444 826,454 C826,462 832,468 840,468 C848,468 854,462 854,454 C854,444 840,420 840,420 Z"/>
+      <path d="M310,840 C310,840 296,864 296,874 C296,882 302,888 310,888 C318,888 324,882 324,874 C324,864 310,840 310,840 Z"/>
+      <path d="M720,860 C720,860 706,884 706,894 C706,902 712,908 720,908 C728,908 734,902 734,894 C734,884 720,860 720,860 Z"/>
+    </g>
+  </g>
+</g>
+    </g>
+  </g>
+  <g id="text">
+    <g id="caption-group" style="animation: slideUpIn 0.45s ease-out both;">
+      <text x="540" y="1450" text-anchor="middle" font-size="76" class="caption-accent">CHUVA TAMBÉM</text>
+      <text x="540" y="1548" text-anchor="middle" font-size="82" class="caption-main">É ENERGIA</text>
+    </g>
+  </g>
+</svg>

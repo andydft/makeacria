@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="55%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#172554"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity=".25"/></filter>
+  </defs>
+  <style>
+    .outline{stroke:#111827;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+    .label{font-family:'Montserrat','Arial Black','Segoe UI',sans-serif;font-weight:900;fill:#FFFFFF;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle}
+    .accent{font-family:'Montserrat','Arial Black','Segoe UI',sans-serif;font-weight:900;fill:#FACC15;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle}
+    .small{font-family:'Montserrat','Arial Black','Segoe UI',sans-serif;font-weight:800;fill:#FFFFFF;stroke:#111827;stroke-width:10;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}} @keyframes slideUp{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes pop{0%{opacity:0;transform:scale(.7)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}} @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  </style>
+  <g id="bg"><rect width="1080" height="1920" fill="url(#bg)"/><g opacity=".08" stroke="#fff" stroke-width="3"><path d="M0 320H1080M0 640H1080M0 960H1080M0 1280H1080M0 1600H1080"/></g></g>
+  <g id="scene">
+    <!-- Africa simplified -->
+    <g transform="translate(120,360)" filter="url(#shadow)" style="animation:fadeIn .8s both">
+      <path class="outline" fill="#3B82F6" d="M430 40l90 30 70 90-10 80 60 80-20 90 40 120-60 110-100 40-80 110-90 20-80-70-30-110 20-90-70-100 10-120 80-80 70-100 100-60z"/>
+      <!-- South Africa region -->
+      <path class="outline" fill="#22C55E" d="M420 610l140-20 110 60 30 110-80 120-130 40-120-60-30-110 80-140z"/>
+      <!-- Lesotho -->
+      <g style="transform-origin:560px 720px;animation:pulse 2s ease-in-out infinite">
+        <path class="outline" fill="#FACC15" d="M510 670l70-25 60 35 10 70-55 60-85 10-45-60z"/>
+      </g>
+      <g style="animation:pop .6s .5s both;transform-origin:560px 720px">
+        <rect x="610" y="600" width="210" height="72" rx="18" fill="#111827"/>
+        <text x="715" y="648" font-family="Montserrat,Arial Black,sans-serif" font-size="34" font-weight="900" fill="#FACC15" text-anchor="middle">LESOTO</text>
+        <path d="M610 636l-45 40" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <g style="animation:pop .6s .7s both;transform-origin:680px 840px">
+        <rect x="560" y="860" width="290" height="72" rx="18" fill="#111827"/>
+        <text x="705" y="908" font-family="Montserrat,Arial Black,sans-serif" font-size="30" font-weight="900" fill="#22C55E" text-anchor="middle">ÁFRICA DO SUL</text>
+      </g>
+    </g>
+  </g>
+  <g id="fx"></g>
+  <g id="text">
+    <g style="animation:slideUp .7s .15s ease-out both">
+      <text class="accent" x="540" y="1500" font-size="68">LESOTO: DENTRO DA</text>
+      <text class="label" x="540" y="1590" font-size="68">ÁFRICA DO SUL</text>
+    </g>
+  </g>
+</svg>

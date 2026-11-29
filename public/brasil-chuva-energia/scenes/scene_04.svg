@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+<linearGradient id="grad-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <style>
+
+  .outline { stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-thin { stroke: #111827; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-heavy { stroke: #111827; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+  .caption-main {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FFFFFF;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-accent {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FACC15;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-alert {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #EF4444;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.72); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideLeftIn {
+    from { opacity: 0; transform: translateX(-110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideRightIn {
+    from { opacity: 0; transform: translateX(110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideUpIn {
+    from { opacity: 0; transform: translateY(70px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseScale {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.09); }
+  }
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes spinLoop {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 48; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes rainFall {
+    0% { transform: translateY(-90px); opacity: 0; }
+    15% { opacity: 0.9; }
+    85% { opacity: 0.9; }
+    100% { transform: translateY(160px); opacity: 0; }
+  }
+  @keyframes smokeRise {
+    0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.92; }
+    50% { transform: translate(10px, -16px) scale(1.06); opacity: 0.72; }
+  }
+  @keyframes waterDrop {
+    0% { transform: translateY(0px) scaleY(1); }
+    100% { transform: translateY(56px) scaleY(0.78); }
+  }
+  @keyframes waterRise {
+    0% { transform: translateY(48px) scaleY(0.82); }
+    100% { transform: translateY(0px) scaleY(1); }
+  }
+  @keyframes needleDrop {
+    0% { transform: rotate(-65deg); }
+    100% { transform: rotate(52deg); }
+  }
+  @keyframes needleRecover {
+    0% { transform: rotate(52deg); }
+    100% { transform: rotate(-56deg); }
+  }
+  @keyframes orbPulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.88); }
+    50% { opacity: 1; transform: scale(1.22); }
+  }
+
+  #turbine-blades { transform-origin: 160px 160px; animation: spinLoop 1.8s linear infinite; }
+  </style>
+  <g id="bg">
+<rect width="1080" height="1920" fill="url(#grad-blue)"/>
+    <circle cx="540" cy="760" r="560" fill="#3B82F6" opacity="0.16"/>
+    <circle cx="540" cy="760" r="360" fill="#FFFFFF" opacity="0.06"/>
+    <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+      <line x1="0" y1="240" x2="1080" y2="240"/>
+      <line x1="0" y1="480" x2="1080" y2="480"/>
+      <line x1="0" y1="720" x2="1080" y2="720"/>
+      <line x1="0" y1="960" x2="1080" y2="960"/>
+      <line x1="0" y1="1200" x2="1080" y2="1200"/>
+      <line x1="0" y1="1440" x2="1080" y2="1440"/>
+      <line x1="270" y1="0" x2="270" y2="1920"/>
+      <line x1="540" y1="0" x2="540" y2="1920"/>
+      <line x1="810" y1="0" x2="810" y2="1920"/>
+    </g>
+  </g>
+  <g id="scene">
+    <!-- Conectores entre as 3 etapas -->
+    <g id="step-connector-1" transform="translate(540, 520) rotate(90) scale(0.38)">
+      <g>
+<g id="energy-line-c1">
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#111827" stroke-width="24" stroke-linecap="round"/>
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#4B5563" stroke-width="12" stroke-linecap="round"/>
+    <!-- Orbes de energia brilhantes -->
+    <g id="energy-orbs-c1">
+      <circle cx="96" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="96" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="232" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="232" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="368" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="368" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="504" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="504" cy="60" r="9" fill="#FFFFFF"/>
+    </g>
+  </g>
+</g>
+    </g>
+    <g id="step-connector-2" transform="translate(540, 895) rotate(90) scale(0.38)">
+      <g>
+<g id="energy-line-c2">
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#111827" stroke-width="24" stroke-linecap="round"/>
+    <line x1="24" y1="60" x2="576" y2="60" stroke="#4B5563" stroke-width="12" stroke-linecap="round"/>
+    <!-- Orbes de energia brilhantes -->
+    <g id="energy-orbs-c2">
+      <circle cx="96" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="96" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="232" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="232" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="368" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="368" cy="60" r="9" fill="#FFFFFF"/>
+      <circle cx="504" cy="60" r="18" fill="#FACC15" opacity="0.38"/>
+      <circle cx="504" cy="60" r="9" fill="#FFFFFF"/>
+    </g>
+  </g>
+</g>
+    </g>
+    <!-- Etapa 1: Reservatório -->
+    <g id="step-reservoir" transform="translate(275, 190) scale(0.95)">
+      <g style="animation: popIn 0.45s 0.0s ease-out both;">
+        <g>
+<g id="reservoir-full">
+    <!-- Base rochosa / margem -->
+    <rect x="34" y="66" width="492" height="274" rx="28" fill="#1E3A8A" class="outline"/>
+    <!-- Água cheia -->
+    <g id="reservoir-water">
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118 L406,328 L46,328 Z" fill="#3B82F6"/>
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118 L406,144 L46,144 Z" fill="#60A5FA" opacity="0.65"/>
+      <path d="M46,118 Q106,102 166,118 T286,118 T406,118" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+      <!-- Linhas de corrente -->
+      <path d="M96,196 L186,196 M226,238 L334,238 M120,278 L210,278" stroke="#FFFFFF" stroke-width="5" opacity="0.45" stroke-linecap="round"/>
+    </g>
+    <!-- Paredão da barragem à direita -->
+    <path d="M390,74 L446,74 L496,332 L390,332 Z" fill="#CBD5E1" class="outline"/>
+    <path d="M428,74 L446,74 L496,332 L456,332 Z" fill="#9CA3AF"/>
+    <!-- Régua de nível alto -->
+    <rect x="66" y="98" width="28" height="206" rx="10" fill="#FFFFFF" class="outline-thin"/>
+    <rect x="72" y="110" width="16" height="182" rx="6" fill="#22C55E"/>
+    <circle cx="80" cy="116" r="14" fill="#22C55E" class="outline-thin"/>
+  </g>
+</g>
+      </g>
+    </g>
+    <!-- Etapa 2: Turbina -->
+    <g id="step-turbine" transform="translate(388, 595) scale(0.95)">
+      <g style="animation: popIn 0.45s 0.45s ease-out both;">
+        <g>
+<g id="turbine">
+    <!-- Carcaça circular -->
+    <circle cx="160" cy="160" r="126" fill="#CBD5E1" class="outline"/>
+    <circle cx="160" cy="160" r="102" fill="#1E3A8A" class="outline"/>
+    <!-- Pás rotativas centradas em 160,160 -->
+    <g id="turbine-blades">
+      <path d="M160,160 C148,118 164,74 196,68 C214,88 200,132 160,160 Z" fill="#3B82F6" class="outline-thin"/>
+      <path d="M160,160 C202,148 246,164 252,196 C232,214 188,200 160,160 Z" fill="#60A5FA" class="outline-thin"/>
+      <path d="M160,160 C172,202 156,246 124,252 C106,232 120,188 160,160 Z" fill="#3B82F6" class="outline-thin"/>
+      <path d="M160,160 C118,172 74,156 68,124 C88,106 132,120 160,160 Z" fill="#60A5FA" class="outline-thin"/>
+    </g>
+    <!-- Cubo central -->
+    <circle cx="160" cy="160" r="28" fill="#FACC15" class="outline"/>
+    <circle cx="160" cy="160" r="11" fill="#FFFFFF"/>
+  </g>
+</g>
+      </g>
+    </g>
+    <!-- Etapa 3: Casa acesa -->
+    <g id="step-houses" transform="translate(298, 990) scale(1.1)">
+      <g style="animation: popIn 0.45s 0.9s ease-out both;">
+        <g>
+<g id="houses-lit">
+    <ellipse cx="220" cy="252" rx="188" ry="42" fill="#16A34A" class="outline"/>
+    <ellipse cx="220" cy="242" rx="174" ry="32" fill="#22C55E"/>
+    <!-- Arbustos laterais -->
+    <circle cx="64" cy="222" r="24" fill="#16A34A" class="outline-thin"/>
+    <circle cx="376" cy="222" r="24" fill="#16A34A" class="outline-thin"/>
+    <!-- Casinha fundo esquerda (telhado vermelho) -->
+    <g transform="translate(86,98)">
+      <rect x="14" y="40" width="84" height="62" rx="4" fill="#FEF3C7" class="outline-thin"/>
+      <polygon points="4,44 56,6 108,44" fill="#EF4444" class="outline-thin"/>
+      <rect x="28" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+      <rect x="62" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    </g>
+    <!-- Casinha fundo direita (telhado azul) -->
+    <g transform="translate(226,96)">
+      <rect x="14" y="40" width="84" height="62" rx="4" fill="#FEF3C7" class="outline-thin"/>
+      <polygon points="4,44 56,6 108,44" fill="#3B82F6" class="outline-thin"/>
+      <rect x="28" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+      <rect x="62" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    </g>
+    <!-- Casinha frente esquerda (telhado amarelo/laranja) -->
+    <g transform="translate(96,150)">
+      <rect x="14" y="40" width="90" height="64" rx="4" fill="#FFFFFF" class="outline-thin"/>
+      <polygon points="4,44 59,6 114,44" fill="#FACC15" class="outline-thin"/>
+      <rect x="28" y="58" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+      <rect x="64" y="58" width="22" height="36" rx="3" fill="#92400E" class="outline-thin"/>
+    </g>
+    <!-- Casinha frente direita (telhado vermelho) -->
+    <g transform="translate(224,154)">
+      <rect x="14" y="40" width="90" height="62" rx="4" fill="#FFFFFF" class="outline-thin"/>
+      <polygon points="4,44 59,6 114,44" fill="#EF4444" class="outline-thin"/>
+      <rect x="26" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+      <rect x="64" y="56" width="20" height="22" rx="3" fill="#FACC15" class="outline-thin"/>
+    </g>
+  </g>
+</g>
+      </g>
+    </g>
+  </g>
+  <g id="fx">
+    <!-- Badges numerados 1, 2, 3 -->
+    <g id="step-badges">
+      <circle cx="190" cy="360" r="40" fill="#3B82F6" class="outline"/>
+      <text x="190" y="376" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">1</text>
+      <circle cx="190" cy="745" r="40" fill="#FACC15" class="outline"/>
+      <text x="190" y="761" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#111827">2</text>
+      <circle cx="190" cy="1135" r="40" fill="#22C55E" class="outline"/>
+      <text x="190" y="1151" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">3</text>
+    </g>
+  </g>
+  <g id="text">
+    <g id="caption-group" style="animation: slideUpIn 0.45s ease-out both;">
+      <text x="540" y="1465" text-anchor="middle" font-size="64" class="caption-accent">ÁGUA → TURBINA → LUZ</text>
+    </g>
+  </g>
+</svg>

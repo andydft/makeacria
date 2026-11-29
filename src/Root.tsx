@@ -72,6 +72,8 @@ import { LpDjJoeHahnOrigin, LPDJ_FRAMES, LPDJ_FPS } from "./videos/lpDjJoeHahnOr
 import { LpNewDivideBillion, LP_NEW_DIVIDE_FRAMES, LP_NEW_DIVIDE_FPS } from "./videos/lpNewDivideBillion/LpNewDivideBillion";
 import { LpInTheEndRefrain, LP_ITE_FRAMES, LP_ITE_FPS } from "./videos/lpInTheEndRefrain/LpInTheEndRefrain";
 import { GameplayFarmStory, GFS_FRAMES, GFS_FPS } from "./videos/gameplayFarmStory/GameplayFarmStory";
+import { BrasilChuvaEnergia, BCE_FPS, BCE_FRAMES } from "./videos/brasilChuvaEnergia/BrasilChuvaEnergia";
+import { LinhasNoMapa01PaisDentroDeOutro, LNM01_FPS, LNM01_FRAMES } from "./videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutro";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -161,6 +163,22 @@ export const RemotionRoot: React.FC = () => {
         component={GameplayFarmStory}
         fps={GFS_FPS}
         durationInFrames={GFS_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BrasilChuvaEnergiaShort"
+        component={BrasilChuvaEnergia}
+        fps={BCE_FPS}
+        durationInFrames={BCE_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa01PaisDentroDeOutroShort"
+        component={LinhasNoMapa01PaisDentroDeOutro}
+        fps={LNM01_FPS}
+        durationInFrames={LNM01_FRAMES}
         width={1080}
         height={1920}
       />

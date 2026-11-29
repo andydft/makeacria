@@ -1,0 +1,37 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="pt-BR">
+  <voice name="pt-BR-AntonioNeural">
+    <prosody rate="-5%" pitch="-2%">
+      <p>
+        <s>Você já reparou que, quando falta chuva, <emphasis level="moderate">a conta de luz pode subir?</emphasis></s>
+        <break time="250ms"/>
+        <s>Parece estranho… mas no Brasil, isso faz muito sentido.</s>
+      </p>
+      <break time="350ms"/>
+      <p>
+        <s>Muita da energia do país vem das <emphasis level="moderate">hidrelétricas</emphasis>.</s>
+        <break time="200ms"/>
+        <s>Funciona assim: a água fica no reservatório, desce com força, gira a turbina… e <emphasis level="moderate">vira eletricidade</emphasis>.</s>
+      </p>
+      <break time="350ms"/>
+      <p>
+        <s>Quando chove pouco, o nível dos reservatórios cai.</s>
+        <break time="200ms"/>
+        <s>E gerar energia fica mais difícil.</s>
+        <break time="250ms"/>
+        <s>Aí o sistema precisa ligar outras fontes, que costumam ser <emphasis level="strong">mais caras</emphasis>.</s>
+      </p>
+      <break time="350ms"/>
+      <p>
+        <s>É aí que entra a <emphasis level="moderate">bandeira tarifária</emphasis>: quando fica mais caro gerar, isso pode aparecer na sua conta.</s>
+      </p>
+      <break time="350ms"/>
+      <p>
+        <s>Por isso, no Brasil, chuva não é só clima.</s>
+        <break time="200ms"/>
+        <s>Também mexe com <emphasis level="moderate">energia</emphasis> e <emphasis level="moderate">planejamento</emphasis>.</s>
+        <break time="300ms"/>
+        <s>A saída é ter uma matriz mais diversificada: <emphasis level="moderate">água, sol e vento</emphasis>… trabalhando juntos.</s>
+      </p>
+    </prosody>
+  </voice>
+</speak>

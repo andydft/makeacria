@@ -1,0 +1,74 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="50%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <style>
+    .outline{stroke:#111827;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+    .thin{stroke:#111827;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    .label{font-family:'Montserrat','Arial Black','Segoe UI',sans-serif;font-weight:900;fill:#FFFFFF;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle}
+    .accent{font-family:'Montserrat','Arial Black','Segoe UI',sans-serif;font-weight:900;fill:#FACC15;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes slideUp{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes pop{0%{opacity:0;transform:scale(.7)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  </style>
+  <g id="bg">
+    <rect width="1080" height="1920" fill="url(#bg)"/>
+    <rect width="1080" height="1920" fill="url(#glow)"/>
+    <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+      <path d="M0 320H1080M0 640H1080M0 960H1080M0 1280H1080M0 1600H1080"/>
+      <path d="M216 0V1920M432 0V1920M648 0V1920M864 0V1920"/>
+    </g>
+  </g>
+  <g id="scene">
+    <!-- Stylized world map silhouette -->
+    <g transform="translate(90,430)" filter="url(#shadow)" style="animation:fadeIn .8s ease-out both">
+      <path class="outline" fill="#1D4ED8" d="M70 210l90-50 80 20 40-40 110 30 60-30 70 40 110-20 80 50-30 70 50 60-40 80-90 10-40 60-120-20-70 30-90-30-70 40-90-50-30-80 40-70-40-60z"/>
+      <path class="outline" fill="#2563EB" d="M470 320l70-30 60 20 40 60-20 70-80 40-70-30-20-70z"/>
+      <path class="outline" fill="#1D4ED8" d="M640 520l120-40 110 30 50 90-60 120-130 40-120-60-20-100z"/>
+      <!-- Outer country -->
+      <g style="transform-origin:760px 610px;animation:pulse 2.2s ease-in-out infinite">
+        <path fill="#22C55E" stroke="#111827" stroke-width="8" d="M700 560l90-30 80 40 20 90-50 80-100 20-80-50z"/>
+        <!-- Enclave -->
+        <path fill="#FACC15" stroke="#111827" stroke-width="7" d="M745 600l45-15 40 25-15 45-50 10-30-30z"/>
+      </g>
+      <!-- Magnifier -->
+      <g style="transform-origin:820px 520px;animation:float 3s ease-in-out infinite">
+        <circle cx="820" cy="520" r="78" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-width="14"/>
+        <circle cx="820" cy="520" r="78" fill="none" stroke="#111827" stroke-width="8"/>
+        <path d="M878 578l70 70" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round"/>
+        <path d="M878 578l70 70" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+      </g>
+      <!-- Callout lines -->
+      <path d="M790 620C860 650 900 690 930 740" stroke="#FACC15" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/>
+    </g>
+    <!-- Red question marker -->
+    <g style="transform-origin:540px 360px;animation:pop .7s .2s cubic-bezier(.2,.8,.2,1) both">
+      <circle cx="540" cy="360" r="54" fill="#EF4444" class="outline"/>
+      <text x="540" y="382" text-anchor="middle" font-family="Montserrat,Arial Black,sans-serif" font-size="72" font-weight="900" fill="#FFFFFF">?</text>
+    </g>
+  </g>
+  <g id="fx">
+    <g opacity="0.18" fill="#FFFFFF">
+      <circle cx="120" cy="260" r="6"/><circle cx="980" cy="300" r="5"/><circle cx="920" cy="1540" r="7"/><circle cx="160" cy="1500" r="5"/>
+    </g>
+  </g>
+  <g id="text">
+    <g style="animation:slideUp .7s .15s ease-out both">
+      <text class="accent" x="540" y="1500" font-size="72">UM PAÍS INTEIRO</text>
+      <text class="label" x="540" y="1590" font-size="72">DENTRO DE OUTRO?</text>
+    </g>
+  </g>
+</svg>

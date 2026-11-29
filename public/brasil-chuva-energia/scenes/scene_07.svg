@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs>
+<linearGradient id="grad-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <style>
+
+  .outline { stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-thin { stroke: #111827; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+  .outline-heavy { stroke: #111827; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+  .caption-main {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FFFFFF;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-accent {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #FACC15;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  .caption-alert {
+    font-family: 'Montserrat', 'Arial Black', 'Segoe UI', sans-serif;
+    font-weight: 900;
+    fill: #EF4444;
+    stroke: #111827;
+    stroke-width: 18;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    paint-order: stroke fill;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.72); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideLeftIn {
+    from { opacity: 0; transform: translateX(-110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideRightIn {
+    from { opacity: 0; transform: translateX(110px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes slideUpIn {
+    from { opacity: 0; transform: translateY(70px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseScale {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.09); }
+  }
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes spinLoop {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 48; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes rainFall {
+    0% { transform: translateY(-90px); opacity: 0; }
+    15% { opacity: 0.9; }
+    85% { opacity: 0.9; }
+    100% { transform: translateY(160px); opacity: 0; }
+  }
+  @keyframes smokeRise {
+    0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.92; }
+    50% { transform: translate(10px, -16px) scale(1.06); opacity: 0.72; }
+  }
+  @keyframes waterDrop {
+    0% { transform: translateY(0px) scaleY(1); }
+    100% { transform: translateY(56px) scaleY(0.78); }
+  }
+  @keyframes waterRise {
+    0% { transform: translateY(48px) scaleY(0.82); }
+    100% { transform: translateY(0px) scaleY(1); }
+  }
+  @keyframes needleDrop {
+    0% { transform: rotate(-65deg); }
+    100% { transform: rotate(52deg); }
+  }
+  @keyframes needleRecover {
+    0% { transform: rotate(52deg); }
+    100% { transform: rotate(-56deg); }
+  }
+  @keyframes orbPulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.88); }
+    50% { opacity: 1; transform: scale(1.22); }
+  }
+
+
+  #bill-amount { transform-origin: 190px 330px; animation: pulseScale 0.95s ease-in-out infinite; }
+  </style>
+  <g id="bg">
+<rect width="1080" height="1920" fill="url(#grad-blue)"/>
+    <circle cx="540" cy="760" r="560" fill="#3B82F6" opacity="0.16"/>
+    <circle cx="540" cy="760" r="360" fill="#FFFFFF" opacity="0.06"/>
+    <g opacity="0.08" stroke="#FFFFFF" stroke-width="3">
+      <line x1="0" y1="240" x2="1080" y2="240"/>
+      <line x1="0" y1="480" x2="1080" y2="480"/>
+      <line x1="0" y1="720" x2="1080" y2="720"/>
+      <line x1="0" y1="960" x2="1080" y2="960"/>
+      <line x1="0" y1="1200" x2="1080" y2="1200"/>
+      <line x1="0" y1="1440" x2="1080" y2="1440"/>
+      <line x1="270" y1="0" x2="270" y2="1920"/>
+      <line x1="540" y1="0" x2="540" y2="1920"/>
+      <line x1="810" y1="0" x2="810" y2="1920"/>
+    </g>
+  </g>
+  <g id="scene">
+    <!-- Divisão superior vermelha suave para destacar custo -->
+    <rect x="0" y="0" width="1080" height="580" fill="#EF4444" opacity="0.22"/>
+    <line x1="0" y1="580" x2="1080" y2="580" stroke="#FFFFFF" stroke-width="10"/>
+    <!-- Bandeiras tarifárias no topo -->
+    <g id="scene07-flags" transform="translate(90, 175) scale(1.5)">
+      <g>
+<g id="tariff-flags">
+    <!-- Bandeira Verde -->
+    <g id="flag-green" transform="translate(56, 36)">
+      <line x1="22" y1="24" x2="22" y2="246" class="outline-heavy"/>
+      <circle cx="22" cy="20" r="12" fill="#CBD5E1" class="outline-thin"/>
+      <path d="M26,38 Q76,20 128,42 L128,124 Q76,102 26,120 Z" fill="#22C55E" class="outline"/>
+      <path d="M26,96 Q76,78 128,100 L128,124 Q76,102 26,120 Z" fill="#16A34A"/>
+    </g>
+    <!-- Bandeira Amarela -->
+    <g id="flag-yellow" transform="translate(234, 36)">
+      <line x1="22" y1="24" x2="22" y2="246" class="outline-heavy"/>
+      <circle cx="22" cy="20" r="12" fill="#CBD5E1" class="outline-thin"/>
+      <path d="M26,38 Q76,20 128,42 L128,124 Q76,102 26,120 Z" fill="#FACC15" class="outline"/>
+      <path d="M26,96 Q76,78 128,100 L128,124 Q76,102 26,120 Z" fill="#EAB308"/>
+    </g>
+    <!-- Bandeira Vermelha -->
+    <g id="flag-red" transform="translate(412, 36)">
+      <line x1="22" y1="24" x2="22" y2="246" class="outline-heavy"/>
+      <circle cx="22" cy="20" r="12" fill="#CBD5E1" class="outline-thin"/>
+      <path d="M26,38 Q76,20 128,42 L128,124 Q76,102 26,120 Z" fill="#EF4444" class="outline"/>
+      <path d="M26,96 Q76,78 128,100 L128,124 Q76,102 26,120 Z" fill="#DC2626"/>
+    </g>
+  </g>
+</g>
+    </g>
+    <!-- Seta conectando bandeira vermelha à conta -->
+    <path d="M770,565 C770,690 660,720 620,760" stroke="#FACC15" stroke-width="16" stroke-linecap="round" stroke-dasharray="18 14" style="animation: flowDash 0.8s linear infinite;"/>
+    <!-- Conta de luz no centro/inferior -->
+    <g id="scene07-bill" transform="translate(290, 690) scale(1.32)">
+      <g style="animation: popIn 0.5s 0.2s ease-out both;">
+        <g>
+<g id="electric-bill">
+    <rect x="52" y="42" width="276" height="378" rx="22" fill="#111827" opacity="0.22" transform="translate(10,12)"/>
+    <!-- Papel da conta -->
+    <path d="M52,42 L268,42 L328,102 L328,398 C328,410 318,420 306,420 L74,420 C62,420 52,410 52,398 Z"
+          fill="#FFFFFF" class="outline"/>
+    <!-- Dobra canto superior direito -->
+    <path d="M268,42 L268,102 L328,102 Z" fill="#CBD5E1" class="outline"/>
+    <!-- Faixa azul superior -->
+    <rect x="74" y="70" width="174" height="62" rx="12" fill="#1E3A8A" class="outline-thin"/>
+    <path d="M110,82 L94,106 L108,106 L100,124 L124,98 L110,98 Z" fill="#FACC15" class="outline-thin"/>
+    <text x="136" y="110" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="24" fill="#FFFFFF">LUZ</text>
+    <!-- Linhas de consumo -->
+    <rect x="76" y="160" width="224" height="18" rx="9" fill="#CBD5E1"/>
+    <rect x="76" y="196" width="168" height="18" rx="9" fill="#CBD5E1"/>
+    <rect x="76" y="232" width="196" height="18" rx="9" fill="#CBD5E1"/>
+    <!-- Box de valor animável -->
+    <g id="bill-amount">
+      <rect x="74" y="282" width="232" height="96" rx="16" fill="#EF4444" class="outline"/>
+      <text x="116" y="346" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="52" fill="#FFFFFF" stroke="#111827" stroke-width="6" paint-order="stroke fill">R$</text>
+      <!-- Seta subindo -->
+      <path d="M244,356 L244,306 M224,326 L244,304 L264,326" stroke="#FACC15" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</g>
+      </g>
+    </g>
+  </g>
+  <g id="fx">
+    <!-- Destaque pulsante na bandeira vermelha -->
+    <circle id="tariff-flag" cx="775" cy="340" r="145" stroke="#FACC15" stroke-width="10" stroke-dasharray="18 14" opacity="0.85" style="transform-origin: 775px 340px; animation: pulseScale 1.0s ease-in-out infinite;"/>
+  </g>
+  <g id="text">
+    <g id="caption-group" style="animation: slideUpIn 0.45s ease-out both;">
+      <text x="540" y="1450" text-anchor="middle" font-size="70" class="caption-accent">BANDEIRA TARIFÁRIA</text>
+      <text x="540" y="1548" text-anchor="middle" font-size="80" class="caption-main">NA CONTA</text>
+    </g>
+  </g>
+</svg>
