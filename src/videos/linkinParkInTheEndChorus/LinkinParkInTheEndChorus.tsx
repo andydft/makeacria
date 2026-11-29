@@ -7,8 +7,9 @@ export const LPITE_FRAMES = Math.ceil(LPITE_DUR * LPITE_FPS);
 
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 
-const SegText: React.FC<{ text: string; a: number; b: number; color?: string; size?: number; top?: string }> = ({
+const SegText: React.FC<{ text: string; pt?: string; a: number; b: number; color?: string; size?: number; top?: string }> = ({
   text,
+  pt,
   a,
   b,
   color = "#fff",
@@ -33,17 +34,39 @@ const SegText: React.FC<{ text: string; a: number; b: number; color?: string; si
         textAlign: "center",
         fontFamily: '"Montserrat","Arial Black",sans-serif',
         fontWeight: 900,
-        fontSize: size,
         lineHeight: 1.05,
-        color,
-        whiteSpace: "pre-line",
-        textShadow:
-          "0 4px 0 rgba(0,0,0,.7),0 10px 30px rgba(0,0,0,.8),3px 3px 0 #000,-3px -3px 0 #000,3px -3px 0 #000,-3px 3px 0 #000",
         opacity: enter * exit,
         transform: `translateY(${y}px) scale(${scale})`,
       }}
     >
-      {text}
+      <div
+        style={{
+          fontSize: size,
+          color,
+          whiteSpace: "pre-line",
+          textShadow:
+            "0 4px 0 rgba(0,0,0,.7),0 10px 30px rgba(0,0,0,.8),3px 3px 0 #000,-3px -3px 0 #000,3px -3px 0 #000,-3px 3px 0 #000",
+        }}
+      >
+        {text}
+      </div>
+      {pt ? (
+        <div
+          style={{
+            marginTop: 12,
+            fontSize: Math.round(size * 0.46),
+            color: "#ffffff",
+            whiteSpace: "pre-line",
+            fontWeight: 800,
+            letterSpacing: 0.5,
+            textShadow:
+              "0 3px 0 rgba(0,0,0,.75),0 8px 20px rgba(0,0,0,.8),2px 2px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000",
+            opacity: 0.95,
+          }}
+        >
+          {pt}
+        </div>
+      ) : null}
     </div>
   );
 };
@@ -155,19 +178,19 @@ export const LinkinParkInTheEndChorus: React.FC = () => {
       <Char src="linkin-park-direcao-seria/chester-cantando-frente.svg" altSrc="linkin-park-direcao-seria/chester-frente-esperando.svg" x={560} y={800} w={420} h={680} a={52} b={58} pulse />
 
       {/* Lyrics */}
-      <SegText text={"ONE THING...\nI DON'T KNOW WHY"} a={0.5} b={5.5} color="#7dd3fc" size={58} />
-      <SegText text={"IT DOESN'T EVEN MATTER\nHOW HARD YOU TRY"} a={5.6} b={11.5} color="#7dd3fc" size={52} />
-      <SegText text={"KEEP THAT IN MIND"} a={11.6} b={15.5} color="#7dd3fc" size={62} />
-      <SegText text={"I DESIGNED THIS RHYME\nTO REMIND MYSELF"} a={15.6} b={22.0} color="#7dd3fc" size={50} />
-      <SegText text={"HOW I TRIED SO HARD"} a={22.1} b={26.8} color="#7dd3fc" size={58} />
+      <SegText text={"ONE THING...\nI DON'T KNOW WHY"} pt={"UMA COISA...\nEU NÃO SEI POR QUÊ"} a={0.5} b={5.5} color="#7dd3fc" size={58} />
+      <SegText text={"IT DOESN'T EVEN MATTER\nHOW HARD YOU TRY"} pt={"NEM IMPORTA\nO QUANTO VOCÊ TENTE"} a={5.6} b={11.5} color="#7dd3fc" size={52} />
+      <SegText text={"KEEP THAT IN MIND"} pt={"TENHA ISSO EM MENTE"} a={11.6} b={15.5} color="#7dd3fc" size={62} />
+      <SegText text={"I DESIGNED THIS RHYME\nTO REMIND MYSELF"} pt={"EU FIZ ESSA RIMA\nPARA ME LEMBRAR"} a={15.6} b={22.0} color="#7dd3fc" size={50} />
+      <SegText text={"HOW I TRIED SO HARD"} pt={"DO QUANTO EU ME ESFORCEI"} a={22.1} b={26.8} color="#7dd3fc" size={58} />
 
-      <SegText text={"IN THE END"} a={27.2} b={31.8} color="#ffd36b" size={88} top="7%" />
-      <SegText text={"IT DOESN'T EVEN MATTER"} a={32.2} b={35.8} color="#7dd3fc" size={56} />
+      <SegText text={"IN THE END"} pt={"NO FIM"} a={27.2} b={31.8} color="#ffd36b" size={88} top="7%" />
+      <SegText text={"IT DOESN'T EVEN MATTER"} pt={"NEM IMPORTA"} a={32.2} b={35.8} color="#7dd3fc" size={56} />
 
-      <SegText text={"I TRIED SO HARD\nAND GOT SO FAR"} a={36.2} b={42.5} color="#ffd36b" size={60} />
-      <SegText text={"BUT IN THE END\nIT DOESN'T EVEN MATTER"} a={42.6} b={49.5} color="#ffd36b" size={56} />
-      <SegText text={"I HAD TO FALL\nTO LOSE IT ALL"} a={49.6} b={54.0} color="#ffd36b" size={62} />
-      <SegText text={"BUT IN THE END\nIT DOESN'T EVEN MATTER"} a={54.1} b={57.8} color="#ffd36b" size={56} />
+      <SegText text={"I TRIED SO HARD\nAND GOT SO FAR"} pt={"EU TENTEI TANTO\nE CHEGUEI TÃO LONGE"} a={36.2} b={42.5} color="#ffd36b" size={60} />
+      <SegText text={"BUT IN THE END\nIT DOESN'T EVEN MATTER"} pt={"MAS NO FIM\nNEM IMPORTA"} a={42.6} b={49.5} color="#ffd36b" size={56} />
+      <SegText text={"I HAD TO FALL\nTO LOSE IT ALL"} pt={"EU TIVE QUE CAIR\nPARA PERDER TUDO"} a={49.6} b={54.0} color="#ffd36b" size={62} />
+      <SegText text={"BUT IN THE END\nIT DOESN'T EVEN MATTER"} pt={"MAS NO FIM\nNEM IMPORTA"} a={54.1} b={57.8} color="#ffd36b" size={56} />
 
       <Audio src={staticFile("linkin-park-in-the-end/chorus.mp3")} />
     </AbsoluteFill>

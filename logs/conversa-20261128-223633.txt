@@ -96,3 +96,4 @@ px remotion still LinkinParkInTheEndChorusShort out/lpite-check.png --frame=900 
     - Criado diretorio: D:\memoria
     - Criado e aberto: D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt
     - Contem preferencias, setup repo, status In The End, setup Paulinho/Kick, logs e regras de ouro.
+16. Usuario pediu legenda em portugues abaixo da legenda original no In The End Chorus. Atualizado src/videos/linkinParkInTheEndChorus/LinkinParkInTheEndChorus.tsx com prop pt e traducoes.
