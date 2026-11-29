@@ -1,0 +1,52 @@
+{
+  "project": "Chester 3D Chibi Demo",
+  "type": "Remotion + Three.js / React Three Fiber",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 15,
+    "duration_frames": 450
+  },
+  "composition": {
+    "id": "Chester3dChibiDemo",
+    "file": "src/videos/chester3dChibiDemo/Chester3dChibiDemo.tsx"
+  },
+  "approach": {
+    "blender": false,
+    "external_model": false,
+    "mixamo": false,
+    "method": "Procedural low-poly chibi built with Three.js primitives (sphere, capsule, box, cylinder)"
+  },
+  "scene": {
+    "background": "#120E1F",
+    "fog": "#120E1F",
+    "stage": "Circular platform + back wall",
+    "lights": [
+      { "type": "point", "color": "#7B6CFF", "animated": true },
+      { "type": "point", "color": "#FF5C8A", "animated": true },
+      { "type": "point", "color": "#5ED3FF", "animated": false },
+      { "type": "ambient", "color": "#C8C0FF", "intensity": 0.35 }
+    ],
+    "camera": {
+      "fov": 34,
+      "animated": true,
+      "lookAt": [0, 1.4, 0]
+    }
+  },
+  "character": {
+    "style": "Low-poly chibi singer",
+    "parts": ["legs", "shoes", "body", "arms", "hands", "neck", "head", "hair", "eyes", "mouth", "microphone"],
+    "animations": [
+      "body bob",
+      "body sway",
+      "head nod",
+      "arm swing",
+      "mouth open/close (singing)"
+    ]
+  },
+  "output": {
+    "mp4": "D:\\cartoon-short-assets\\videos\\chester-3d-chibi-demo\\chester-3d-chibi-demo.mp4",
+    "audio": "none"
+  }
+}

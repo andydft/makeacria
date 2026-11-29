@@ -1,0 +1,730 @@
+{
+  "language": "pt-BR",
+  "duration": 65.0,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 6.948,
+      "text": "Antes dos palcos gigantes, o Linkin Park ainda estava se formando — e faltava alguém para dar o peso dos samples e dos scratches."
+    },
+    {
+      "start": 7.743,
+      "end": 14.641,
+      "text": "Joe Hahn estudava arte e design na Califórnia e acabou cruzando o caminho de Mike Shinoda na Pasadena ArtCenter College of Design."
+    },
+    {
+      "start": 15.44,
+      "end": 22.234,
+      "text": "A química veio rápido: além da música, Joe tinha olhar visual — algo que mais tarde também apareceu nos videoclipes da banda."
+    },
+    {
+      "start": 23.032,
+      "end": 30.752,
+      "text": "Ele entrou na fase Xero, que depois viraria Hybrid Theory e então Linkin Park, ajudando a montar o som que misturava rock, rap e eletrônica."
+    },
+    {
+      "start": 31.551,
+      "end": 36.62,
+      "text": "Os scratches e samples do DJ viraram parte da assinatura do grupo, dando textura e clima às faixas."
+    },
+    {
+      "start": 37.419,
+      "end": 46.875,
+      "text": "Do estúdio improvisado aos palcos do mundo, Joe Hahn mostrou que o DJ também era peça-chave da banda. Se curtiu, segue o canal para mais histórias do Linkin Park."
+    }
+  ],
+  "words": [
+    {
+      "word": "Antes",
+      "start": 0.096,
+      "end": 0.42
+    },
+    {
+      "word": "dos",
+      "start": 0.432,
+      "end": 0.606
+    },
+    {
+      "word": "palcos",
+      "start": 0.617,
+      "end": 0.93
+    },
+    {
+      "word": "gigantes",
+      "start": 0.941,
+      "end": 1.497
+    },
+    {
+      "word": "o",
+      "start": 1.821,
+      "end": 1.867
+    },
+    {
+      "word": "Linkin",
+      "start": 1.879,
+      "end": 2.226
+    },
+    {
+      "word": "Park",
+      "start": 2.237,
+      "end": 2.585
+    },
+    {
+      "word": "ainda",
+      "start": 2.596,
+      "end": 2.747
+    },
+    {
+      "word": "estava",
+      "start": 2.758,
+      "end": 3.048
+    },
+    {
+      "word": "se",
+      "start": 3.059,
+      "end": 3.152
+    },
+    {
+      "word": "formando",
+      "start": 3.163,
+      "end": 3.684
+    },
+    {
+      "word": "e",
+      "start": 4.008,
+      "end": 4.078
+    },
+    {
+      "word": "faltava",
+      "start": 4.089,
+      "end": 4.471
+    },
+    {
+      "word": "alguém",
+      "start": 4.483,
+      "end": 4.737
+    },
+    {
+      "word": "para",
+      "start": 4.749,
+      "end": 4.946
+    },
+    {
+      "word": "dar",
+      "start": 4.957,
+      "end": 5.131
+    },
+    {
+      "word": "o",
+      "start": 5.143,
+      "end": 5.189
+    },
+    {
+      "word": "peso",
+      "start": 5.2,
+      "end": 5.467
+    },
+    {
+      "word": "dos",
+      "start": 5.478,
+      "end": 5.687
+    },
+    {
+      "word": "samples",
+      "start": 5.698,
+      "end": 6.045
+    },
+    {
+      "word": "e",
+      "start": 6.057,
+      "end": 6.161
+    },
+    {
+      "word": "dos",
+      "start": 6.173,
+      "end": 6.358
+    },
+    {
+      "word": "scratches",
+      "start": 6.369,
+      "end": 6.948
+    },
+    {
+      "word": "Joe",
+      "start": 7.743,
+      "end": 8.009
+    },
+    {
+      "word": "Hahn",
+      "start": 8.021,
+      "end": 8.206
+    },
+    {
+      "word": "estudava",
+      "start": 8.218,
+      "end": 8.646
+    },
+    {
+      "word": "arte",
+      "start": 8.657,
+      "end": 8.947
+    },
+    {
+      "word": "e",
+      "start": 8.958,
+      "end": 8.981
+    },
+    {
+      "word": "design",
+      "start": 8.993,
+      "end": 9.41
+    },
+    {
+      "word": "na",
+      "start": 9.421,
+      "end": 9.525
+    },
+    {
+      "word": "Califórnia",
+      "start": 9.537,
+      "end": 10.197
+    },
+    {
+      "word": "e",
+      "start": 10.208,
+      "end": 10.266
+    },
+    {
+      "word": "acabou",
+      "start": 10.278,
+      "end": 10.637
+    },
+    {
+      "word": "cruzando",
+      "start": 10.648,
+      "end": 11.019
+    },
+    {
+      "word": "o",
+      "start": 11.03,
+      "end": 11.053
+    },
+    {
+      "word": "caminho",
+      "start": 11.065,
+      "end": 11.412
+    },
+    {
+      "word": "de",
+      "start": 11.424,
+      "end": 11.528
+    },
+    {
+      "word": "Mike",
+      "start": 11.539,
+      "end": 11.863
+    },
+    {
+      "word": "Shinoda",
+      "start": 11.875,
+      "end": 12.268
+    },
+    {
+      "word": "na",
+      "start": 12.28,
+      "end": 12.384
+    },
+    {
+      "word": "Pasadena",
+      "start": 12.396,
+      "end": 12.882
+    },
+    {
+      "word": "ArtCenter",
+      "start": 12.893,
+      "end": 13.507
+    },
+    {
+      "word": "College",
+      "start": 13.518,
+      "end": 13.935
+    },
+    {
+      "word": "of",
+      "start": 13.947,
+      "end": 14.155
+    },
+    {
+      "word": "Design",
+      "start": 14.167,
+      "end": 14.641
+    },
+    {
+      "word": "A",
+      "start": 15.44,
+      "end": 15.567
+    },
+    {
+      "word": "química",
+      "start": 15.579,
+      "end": 16.03
+    },
+    {
+      "word": "veio",
+      "start": 16.042,
+      "end": 16.262
+    },
+    {
+      "word": "rápido",
+      "start": 16.273,
+      "end": 16.678
+    },
+    {
+      "word": "além",
+      "start": 16.898,
+      "end": 17.13
+    },
+    {
+      "word": "da",
+      "start": 17.141,
+      "end": 17.245
+    },
+    {
+      "word": "música",
+      "start": 17.257,
+      "end": 17.674
+    },
+    {
+      "word": "Joe",
+      "start": 17.882,
+      "end": 18.056
+    },
+    {
+      "word": "tinha",
+      "start": 18.067,
+      "end": 18.287
+    },
+    {
+      "word": "olhar",
+      "start": 18.299,
+      "end": 18.542
+    },
+    {
+      "word": "visual",
+      "start": 18.553,
+      "end": 19.016
+    },
+    {
+      "word": "algo",
+      "start": 19.225,
+      "end": 19.479
+    },
+    {
+      "word": "que",
+      "start": 19.491,
+      "end": 19.595
+    },
+    {
+      "word": "mais",
+      "start": 19.607,
+      "end": 19.826
+    },
+    {
+      "word": "tarde",
+      "start": 19.838,
+      "end": 20.185
+    },
+    {
+      "word": "também",
+      "start": 20.197,
+      "end": 20.498
+    },
+    {
+      "word": "apareceu",
+      "start": 20.509,
+      "end": 20.984
+    },
+    {
+      "word": "nos",
+      "start": 20.995,
+      "end": 21.169
+    },
+    {
+      "word": "videoclipes",
+      "start": 21.181,
+      "end": 21.748
+    },
+    {
+      "word": "da",
+      "start": 21.759,
+      "end": 21.863
+    },
+    {
+      "word": "banda",
+      "start": 21.875,
+      "end": 22.234
+    },
+    {
+      "word": "Ele",
+      "start": 23.032,
+      "end": 23.194
+    },
+    {
+      "word": "entrou",
+      "start": 23.206,
+      "end": 23.484
+    },
+    {
+      "word": "na",
+      "start": 23.495,
+      "end": 23.611
+    },
+    {
+      "word": "fase",
+      "start": 23.623,
+      "end": 23.924
+    },
+    {
+      "word": "Xero",
+      "start": 23.935,
+      "end": 24.329
+    },
+    {
+      "word": "que",
+      "start": 24.514,
+      "end": 24.618
+    },
+    {
+      "word": "depois",
+      "start": 24.63,
+      "end": 25.023
+    },
+    {
+      "word": "viraria",
+      "start": 25.035,
+      "end": 25.451
+    },
+    {
+      "word": "Hybrid",
+      "start": 25.463,
+      "end": 25.903
+    },
+    {
+      "word": "Theory",
+      "start": 25.914,
+      "end": 26.204
+    },
+    {
+      "word": "e",
+      "start": 26.215,
+      "end": 26.227
+    },
+    {
+      "word": "então",
+      "start": 26.238,
+      "end": 26.551
+    },
+    {
+      "word": "Linkin",
+      "start": 26.562,
+      "end": 26.887
+    },
+    {
+      "word": "Park",
+      "start": 26.898,
+      "end": 27.257
+    },
+    {
+      "word": "ajudando",
+      "start": 27.523,
+      "end": 27.928
+    },
+    {
+      "word": "a",
+      "start": 27.94,
+      "end": 27.963
+    },
+    {
+      "word": "montar",
+      "start": 27.975,
+      "end": 28.333
+    },
+    {
+      "word": "o",
+      "start": 28.345,
+      "end": 28.38
+    },
+    {
+      "word": "som",
+      "start": 28.391,
+      "end": 28.634
+    },
+    {
+      "word": "que",
+      "start": 28.646,
+      "end": 28.738
+    },
+    {
+      "word": "misturava",
+      "start": 28.75,
+      "end": 29.201
+    },
+    {
+      "word": "rock",
+      "start": 29.213,
+      "end": 29.549
+    },
+    {
+      "word": "rap",
+      "start": 29.78,
+      "end": 30.104
+    },
+    {
+      "word": "e",
+      "start": 30.116,
+      "end": 30.15
+    },
+    {
+      "word": "eletrônica",
+      "start": 30.162,
+      "end": 30.752
+    },
+    {
+      "word": "Os",
+      "start": 31.551,
+      "end": 31.725
+    },
+    {
+      "word": "scratches",
+      "start": 31.736,
+      "end": 32.176
+    },
+    {
+      "word": "e",
+      "start": 32.188,
+      "end": 32.303
+    },
+    {
+      "word": "samples",
+      "start": 32.315,
+      "end": 32.685
+    },
+    {
+      "word": "do",
+      "start": 32.697,
+      "end": 32.801
+    },
+    {
+      "word": "DJ",
+      "start": 32.812,
+      "end": 33.044
+    },
+    {
+      "word": "viraram",
+      "start": 33.056,
+      "end": 33.345
+    },
+    {
+      "word": "parte",
+      "start": 33.356,
+      "end": 33.692
+    },
+    {
+      "word": "da",
+      "start": 33.704,
+      "end": 33.773
+    },
+    {
+      "word": "assinatura",
+      "start": 33.785,
+      "end": 34.248
+    },
+    {
+      "word": "do",
+      "start": 34.259,
+      "end": 34.352
+    },
+    {
+      "word": "grupo",
+      "start": 34.363,
+      "end": 34.664
+    },
+    {
+      "word": "dando",
+      "start": 34.907,
+      "end": 35.197
+    },
+    {
+      "word": "textura",
+      "start": 35.208,
+      "end": 35.637
+    },
+    {
+      "word": "e",
+      "start": 35.648,
+      "end": 35.694
+    },
+    {
+      "word": "clima",
+      "start": 35.706,
+      "end": 35.984
+    },
+    {
+      "word": "às",
+      "start": 35.995,
+      "end": 36.088
+    },
+    {
+      "word": "faixas",
+      "start": 36.1,
+      "end": 36.62
+    },
+    {
+      "word": "Do",
+      "start": 37.419,
+      "end": 37.604
+    },
+    {
+      "word": "estúdio",
+      "start": 37.616,
+      "end": 38.021
+    },
+    {
+      "word": "improvisado",
+      "start": 38.032,
+      "end": 38.669
+    },
+    {
+      "word": "aos",
+      "start": 38.681,
+      "end": 38.843
+    },
+    {
+      "word": "palcos",
+      "start": 38.854,
+      "end": 39.201
+    },
+    {
+      "word": "do",
+      "start": 39.213,
+      "end": 39.317
+    },
+    {
+      "word": "mundo",
+      "start": 39.329,
+      "end": 39.618
+    },
+    {
+      "word": "Joe",
+      "start": 39.907,
+      "end": 40.081
+    },
+    {
+      "word": "Hahn",
+      "start": 40.093,
+      "end": 40.243
+    },
+    {
+      "word": "mostrou",
+      "start": 40.255,
+      "end": 40.694
+    },
+    {
+      "word": "que",
+      "start": 40.706,
+      "end": 40.764
+    },
+    {
+      "word": "o",
+      "start": 40.775,
+      "end": 40.81
+    },
+    {
+      "word": "DJ",
+      "start": 40.822,
+      "end": 41.076
+    },
+    {
+      "word": "também",
+      "start": 41.088,
+      "end": 41.458
+    },
+    {
+      "word": "era",
+      "start": 41.47,
+      "end": 41.609
+    },
+    {
+      "word": "peça-chave",
+      "start": 41.62,
+      "end": 42.234
+    },
+    {
+      "word": "da",
+      "start": 42.245,
+      "end": 42.35
+    },
+    {
+      "word": "banda",
+      "start": 42.361,
+      "end": 42.72
+    },
+    {
+      "word": "Se",
+      "start": 43.519,
+      "end": 43.738
+    },
+    {
+      "word": "curtiu",
+      "start": 43.75,
+      "end": 44.19
+    },
+    {
+      "word": "segue",
+      "start": 44.468,
+      "end": 44.734
+    },
+    {
+      "word": "o",
+      "start": 44.745,
+      "end": 44.78
+    },
+    {
+      "word": "canal",
+      "start": 44.792,
+      "end": 45.127
+    },
+    {
+      "word": "para",
+      "start": 45.139,
+      "end": 45.312
+    },
+    {
+      "word": "mais",
+      "start": 45.324,
+      "end": 45.498
+    },
+    {
+      "word": "histórias",
+      "start": 45.509,
+      "end": 45.984
+    },
+    {
+      "word": "do",
+      "start": 45.995,
+      "end": 46.1
+    },
+    {
+      "word": "Linkin",
+      "start": 46.111,
+      "end": 46.47
+    },
+    {
+      "word": "Park",
+      "start": 46.481,
+      "end": 46.875
+    }
+  ]
+}

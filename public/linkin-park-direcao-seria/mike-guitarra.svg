@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 340" width="400">
+  <defs>
+    <linearGradient id="shirt" x2="0" y2="1">
+      <stop offset="0" stop-color="#244b83" />
+      <stop offset="1" stop-color="#102846" />
+    </linearGradient>
+    <linearGradient id="cap" x2="0" y2="1">
+      <stop offset="0" stop-color="#f00000" />
+      <stop offset="1" stop-color="#b90000" />
+    </linearGradient>
+  </defs>
+  <path d="M38 77 Q25 65 30 45 Q34 18 100 18 Q166 18 170 45 Q175 65 162 77 L160 119 Q155 151 100 153 Q45 151 40 119Z" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <ellipse cx="29" cy="82" rx="9" ry="14" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <ellipse cx="171" cy="82" rx="9" ry="14" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M32 70 Q25 30 48 18 Q100 0 152 18 Q175 30 168 70Z" fill="url(#cap)" stroke="#080808" stroke-width="3" />
+  <path d="M30 70 L170 70 L179 86 Q180 92 170 93 L30 93 Q20 92 21 86Z" fill="#a90000" stroke="#080808" stroke-width="3" />
+  <path d="M100 18 V69" stroke="#a00000" stroke-width="1.5" />
+  <path d="M76 127 Q100 141 124 127" fill="none" stroke="#c94c4c" stroke-width="3" stroke-linecap="round" />
+  <path d="M91 132 Q100 150 109 132 Q107 147 100 148 Q93 145 91 132Z" fill="#080808" />
+  <path d="M87 150 L87 166 L113 166 L113 150" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M55 179 Q34 173 31 194 L35 245 Q38 257 52 252 L64 204Z" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M145 179 Q166 173 169 194 L165 245 Q162 257 148 252 L136 204Z" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M53 178 Q39 178 32 193 L35 218 L65 210Z" fill="#193c70" stroke="#080808" stroke-width="3" />
+  <path d="M147 178 Q161 178 168 193 L165 218 L135 210Z" fill="#193c70" stroke="#080808" stroke-width="3" />
+  <path d="M65 164 Q77 155 87 159 L100 170 L113 159 Q126 155 137 164 Q145 173 145 192 L145 273 L55 273 L55 192 Q55 173 65 164Z" fill="url(#shirt)" stroke="#080808" stroke-width="3" />
+  <line x1="126" y1="166" x2="112" y2="246" stroke="#080808" stroke-width="4" stroke-linecap="round" />
+  <line x1="126" y1="166" x2="112" y2="246" stroke="#3b3328" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M58 271 L142 271 L146 314 L54 314Z" fill="#0c2036" stroke="#080808" stroke-width="3" />
+  <path d="M100 273 V313" stroke="#080808" stroke-width="3" />
+  <path d="M54 310 L95 310 L96 329 L39 329 Q37 316 54 310Z" fill="#d6d6d6" stroke="#080808" stroke-width="3" />
+  <path d="M105 310 L146 310 Q163 316 161 329 L104 329Z" fill="#d6d6d6" stroke="#080808" stroke-width="3" />
+  <path d="M40 326 H96 M104 326 H160" stroke="#080808" stroke-width="3" />
+  <path d="M61 316 L83 316 L88 322 L56 322Z M117 316 L139 316 L144 322 L112 322Z" fill="#080808" />
+  <g id="mike-guitar">
+    <line x1="104" y1="246" x2="26" y2="212" stroke="#080808" stroke-width="7.5" stroke-linecap="round" />
+    <line x1="104" y1="246" x2="26" y2="212" stroke="#181a1f" stroke-width="3.8" stroke-linecap="round" />
+    <line x1="104" y1="245" x2="27" y2="211" stroke="#d8dde6" stroke-width="1" opacity="0.8" />
+    <path d="M27 212 L13 203 Q10 202 12 208 L23 216 Z" fill="#e6c392" stroke="#080808" stroke-width="2" stroke-linejoin="round" />
+    <path d="M98 242 C90 236, 84 242, 88 250 C82 256, 86 268, 98 268 C110 268, 120 262, 132 260 C144 258, 150 250, 148 242 C146 234, 136 230, 124 234 C112 238, 104 246, 98 242 Z" fill="#181c24" stroke="#080808" stroke-width="2.8" stroke-linejoin="round" />
+    <ellipse cx="118" cy="248" rx="14" ry="8" transform="rotate(-12 118 248)" fill="#f0f2f5" stroke="#080808" stroke-width="1.6" />
+    <line x1="110" y1="245" x2="115" y2="253" stroke="#080808" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="118" y1="243" x2="123" y2="251" stroke="#080808" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="126" y="242" width="7" height="9" rx="1" transform="rotate(-12 129.5 246.5)" fill="#b8c0cc" stroke="#080808" stroke-width="1.4" />
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g id="drum-kit">
+    
+    <g id="drum-cymbals">
+      
+      <line x1="92" y1="224" x2="92" y2="452" stroke="#9EA4B0" stroke-width="5" stroke-linecap="round" />
+      <line x1="92" y1="224" x2="92" y2="452" stroke="#241A16" stroke-width="2" stroke-linecap="round" />
+      <line x1="92" y1="418" x2="66" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="92" y1="418" x2="118" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      
+      <path d="M46 226 C68 214 116 214 138 226 C116 232 68 232 46 226 Z" fill="#E0B44A" stroke="#241A16" stroke-width="4" stroke-linejoin="round" />
+
+      
+      <line x1="308" y1="224" x2="308" y2="452" stroke="#9EA4B0" stroke-width="5" stroke-linecap="round" />
+      <line x1="308" y1="224" x2="308" y2="452" stroke="#241A16" stroke-width="2" stroke-linecap="round" />
+      <line x1="308" y1="418" x2="282" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="308" y1="418" x2="334" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      
+      <path d="M262 226 C284 214 332 214 354 226 C332 232 284 232 262 226 Z" fill="#E0B44A" stroke="#241A16" stroke-width="4" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="drum-toms">
+      
+      <g id="tom-left">
+        <rect x="122" y="246" width="62" height="58" rx="8" fill="#353942" stroke="#241A16" stroke-width="4.5" />
+        <ellipse cx="153" cy="246" rx="31" ry="8" fill="#F2EFE9" stroke="#241A16" stroke-width="4" />
+        <line x1="126" y1="254" x2="126" y2="296" stroke="#9EA4B0" stroke-width="3.5" />
+        <line x1="180" y1="254" x2="180" y2="296" stroke="#9EA4B0" stroke-width="3.5" />
+      </g>
+
+      
+      <g id="tom-right">
+        <rect x="216" y="246" width="62" height="58" rx="8" fill="#353942" stroke="#241A16" stroke-width="4.5" />
+        <ellipse cx="247" cy="246" rx="31" ry="8" fill="#F2EFE9" stroke="#241A16" stroke-width="4" />
+        <line x1="220" y1="254" x2="220" y2="296" stroke="#9EA4B0" stroke-width="3.5" />
+        <line x1="274" y1="254" x2="274" y2="296" stroke="#9EA4B0" stroke-width="3.5" />
+      </g>
+    </g>
+
+    
+    <g id="drum-kick">
+      
+      <line x1="142" y1="386" x2="124" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="258" y1="386" x2="276" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      
+      <circle cx="200" cy="378" r="74" fill="#2A2D34" stroke="#241A16" stroke-width="4.5" />
+      
+      <circle cx="200" cy="378" r="61" fill="#E8E4DC" stroke="#241A16" stroke-width="4" />
+      
+      <circle cx="232" cy="402" r="7" fill="#2A2D34" stroke="#241A16" stroke-width="3" />
+      
+      <g fill="#9EA4B0" stroke="#241A16" stroke-width="2.5">
+        <rect x="196" y="302" width="8" height="12" rx="2" />
+        <rect x="196" y="442" width="8" height="12" rx="2" />
+        <rect x="124" y="374" width="12" height="8" rx="2" />
+        <rect x="264" y="374" width="12" height="8" rx="2" />
+      </g>
+    </g>
+
+    
+    <g id="drum-snare">
+      
+      <line x1="158" y1="364" x2="158" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="158" y1="422" x2="136" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="158" y1="422" x2="180" y2="452" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      
+      <rect x="120" y="336" width="76" height="34" rx="6" fill="#4A4F59" stroke="#241A16" stroke-width="4.5" />
+      <ellipse cx="158" cy="336" rx="38" ry="6.5" fill="#F5F3EE" stroke="#241A16" stroke-width="3.5" />
+      
+      <line x1="126" y1="372" x2="190" y2="372" stroke="#241A16" stroke-width="2.5" stroke-dasharray="6 4" />
+    </g>
+  </g>
+</svg>

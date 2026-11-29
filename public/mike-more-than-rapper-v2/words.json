@@ -1,0 +1,655 @@
+{
+  "language": "pt-BR",
+  "duration": 46.667,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 5.513,
+      "text": "Muita gente lembra do Mike Shinoda só pelo rap, mas ele ajudou a construir o Linkin Park por inteiro."
+    },
+    {
+      "start": 6.308,
+      "end": 10.324,
+      "text": "Se curtir essa curiosidade, já deixa o like, segue e compartilha."
+    },
+    {
+      "start": 11.123,
+      "end": 16.03,
+      "text": "Além de cantar e fazer rap, Mike toca guitarra, teclado, compõe e produz."
+    },
+    {
+      "start": 16.829,
+      "end": 21.528,
+      "text": "Ele teve um papel central na criação do som que misturava peso, melodia e hip hop."
+    },
+    {
+      "start": 22.326,
+      "end": 25.556,
+      "text": "Mas não para por aí: Mike também estudou arte e design."
+    },
+    {
+      "start": 26.354,
+      "end": 31.678,
+      "text": "Ele se formou em ilustração e levou esse olhar criativo para a identidade visual da banda nos primeiros anos."
+    },
+    {
+      "start": 32.477,
+      "end": 39.062,
+      "text": "Ou seja: Mike não ajudou só a soar como Linkin Park. Ele ajudou a banda a ter cara de Linkin Park."
+    },
+    {
+      "start": 39.861,
+      "end": 44.167,
+      "text": "Qual outro lado do Mike Shinoda mais te surpreende? Comenta aqui."
+    }
+  ],
+  "words": [
+    {
+      "word": "Muita",
+      "start": 0.096,
+      "end": 0.443
+    },
+    {
+      "word": "gente",
+      "start": 0.455,
+      "end": 0.733
+    },
+    {
+      "word": "lembra",
+      "start": 0.744,
+      "end": 1.011
+    },
+    {
+      "word": "do",
+      "start": 1.022,
+      "end": 1.103
+    },
+    {
+      "word": "Mike",
+      "start": 1.115,
+      "end": 1.427
+    },
+    {
+      "word": "Shinoda",
+      "start": 1.439,
+      "end": 1.867
+    },
+    {
+      "word": "só",
+      "start": 1.879,
+      "end": 2.029
+    },
+    {
+      "word": "pelo",
+      "start": 2.041,
+      "end": 2.261
+    },
+    {
+      "word": "rap",
+      "start": 2.272,
+      "end": 2.631
+    },
+    {
+      "word": "mas",
+      "start": 2.92,
+      "end": 3.036
+    },
+    {
+      "word": "ele",
+      "start": 3.048,
+      "end": 3.268
+    },
+    {
+      "word": "ajudou",
+      "start": 3.279,
+      "end": 3.615
+    },
+    {
+      "word": "a",
+      "start": 3.626,
+      "end": 3.684
+    },
+    {
+      "word": "construir",
+      "start": 3.696,
+      "end": 4.17
+    },
+    {
+      "word": "o",
+      "start": 4.182,
+      "end": 4.217
+    },
+    {
+      "word": "Linkin",
+      "start": 4.228,
+      "end": 4.587
+    },
+    {
+      "word": "Park",
+      "start": 4.599,
+      "end": 4.946
+    },
+    {
+      "word": "por",
+      "start": 4.957,
+      "end": 5.073
+    },
+    {
+      "word": "inteiro",
+      "start": 5.085,
+      "end": 5.513
+    },
+    {
+      "word": "Se",
+      "start": 6.308,
+      "end": 6.528
+    },
+    {
+      "word": "curtir",
+      "start": 6.539,
+      "end": 6.921
+    },
+    {
+      "word": "essa",
+      "start": 6.933,
+      "end": 7.118
+    },
+    {
+      "word": "curiosidade",
+      "start": 7.13,
+      "end": 7.766
+    },
+    {
+      "word": "já",
+      "start": 8.056,
+      "end": 8.252
+    },
+    {
+      "word": "deixa",
+      "start": 8.264,
+      "end": 8.6
+    },
+    {
+      "word": "o",
+      "start": 8.611,
+      "end": 8.634
+    },
+    {
+      "word": "like",
+      "start": 8.646,
+      "end": 9.005
+    },
+    {
+      "word": "segue",
+      "start": 9.259,
+      "end": 9.618
+    },
+    {
+      "word": "e",
+      "start": 9.63,
+      "end": 9.664
+    },
+    {
+      "word": "compartilha",
+      "start": 9.676,
+      "end": 10.324
+    },
+    {
+      "word": "Além",
+      "start": 11.123,
+      "end": 11.412
+    },
+    {
+      "word": "de",
+      "start": 11.424,
+      "end": 11.516
+    },
+    {
+      "word": "cantar",
+      "start": 11.528,
+      "end": 11.968
+    },
+    {
+      "word": "e",
+      "start": 11.979,
+      "end": 12.025
+    },
+    {
+      "word": "fazer",
+      "start": 12.037,
+      "end": 12.338
+    },
+    {
+      "word": "rap",
+      "start": 12.35,
+      "end": 12.697
+    },
+    {
+      "word": "Mike",
+      "start": 12.94,
+      "end": 13.287
+    },
+    {
+      "word": "toca",
+      "start": 13.299,
+      "end": 13.576
+    },
+    {
+      "word": "guitarra",
+      "start": 13.588,
+      "end": 14.062
+    },
+    {
+      "word": "teclado",
+      "start": 14.282,
+      "end": 14.769
+    },
+    {
+      "word": "compõe",
+      "start": 14.977,
+      "end": 15.405
+    },
+    {
+      "word": "e",
+      "start": 15.417,
+      "end": 15.463
+    },
+    {
+      "word": "produz",
+      "start": 15.475,
+      "end": 16.03
+    },
+    {
+      "word": "Ele",
+      "start": 16.829,
+      "end": 17.037
+    },
+    {
+      "word": "teve",
+      "start": 17.049,
+      "end": 17.269
+    },
+    {
+      "word": "um",
+      "start": 17.28,
+      "end": 17.35
+    },
+    {
+      "word": "papel",
+      "start": 17.361,
+      "end": 17.65
+    },
+    {
+      "word": "central",
+      "start": 17.662,
+      "end": 18.102
+    },
+    {
+      "word": "na",
+      "start": 18.113,
+      "end": 18.218
+    },
+    {
+      "word": "criação",
+      "start": 18.229,
+      "end": 18.692
+    },
+    {
+      "word": "do",
+      "start": 18.704,
+      "end": 18.808
+    },
+    {
+      "word": "som",
+      "start": 18.819,
+      "end": 19.051
+    },
+    {
+      "word": "que",
+      "start": 19.062,
+      "end": 19.155
+    },
+    {
+      "word": "misturava",
+      "start": 19.167,
+      "end": 19.653
+    },
+    {
+      "word": "peso",
+      "start": 19.664,
+      "end": 20.012
+    },
+    {
+      "word": "melodia",
+      "start": 20.255,
+      "end": 20.741
+    },
+    {
+      "word": "e",
+      "start": 20.752,
+      "end": 20.81
+    },
+    {
+      "word": "hip",
+      "start": 20.822,
+      "end": 21.111
+    },
+    {
+      "word": "hop",
+      "start": 21.123,
+      "end": 21.528
+    },
+    {
+      "word": "Mas",
+      "start": 22.326,
+      "end": 22.581
+    },
+    {
+      "word": "não",
+      "start": 22.593,
+      "end": 22.801
+    },
+    {
+      "word": "para",
+      "start": 22.812,
+      "end": 23.009
+    },
+    {
+      "word": "por",
+      "start": 23.021,
+      "end": 23.137
+    },
+    {
+      "word": "aí",
+      "start": 23.148,
+      "end": 23.403
+    },
+    {
+      "word": "Mike",
+      "start": 23.611,
+      "end": 23.924
+    },
+    {
+      "word": "também",
+      "start": 23.935,
+      "end": 24.294
+    },
+    {
+      "word": "estudou",
+      "start": 24.306,
+      "end": 24.711
+    },
+    {
+      "word": "arte",
+      "start": 24.722,
+      "end": 25.012
+    },
+    {
+      "word": "e",
+      "start": 25.023,
+      "end": 25.046
+    },
+    {
+      "word": "design",
+      "start": 25.058,
+      "end": 25.556
+    },
+    {
+      "word": "Ele",
+      "start": 26.354,
+      "end": 26.539
+    },
+    {
+      "word": "se",
+      "start": 26.551,
+      "end": 26.643
+    },
+    {
+      "word": "formou",
+      "start": 26.655,
+      "end": 27.037
+    },
+    {
+      "word": "em",
+      "start": 27.049,
+      "end": 27.107
+    },
+    {
+      "word": "ilustração",
+      "start": 27.118,
+      "end": 27.72
+    },
+    {
+      "word": "e",
+      "start": 27.732,
+      "end": 27.755
+    },
+    {
+      "word": "levou",
+      "start": 27.766,
+      "end": 28.067
+    },
+    {
+      "word": "esse",
+      "start": 28.079,
+      "end": 28.229
+    },
+    {
+      "word": "olhar",
+      "start": 28.241,
+      "end": 28.495
+    },
+    {
+      "word": "criativo",
+      "start": 28.507,
+      "end": 29.086
+    },
+    {
+      "word": "para",
+      "start": 29.097,
+      "end": 29.248
+    },
+    {
+      "word": "a",
+      "start": 29.259,
+      "end": 29.282
+    },
+    {
+      "word": "identidade",
+      "start": 29.294,
+      "end": 29.838
+    },
+    {
+      "word": "visual",
+      "start": 29.85,
+      "end": 30.22
+    },
+    {
+      "word": "da",
+      "start": 30.232,
+      "end": 30.336
+    },
+    {
+      "word": "banda",
+      "start": 30.347,
+      "end": 30.671
+    },
+    {
+      "word": "nos",
+      "start": 30.683,
+      "end": 30.845
+    },
+    {
+      "word": "primeiros",
+      "start": 30.857,
+      "end": 31.192
+    },
+    {
+      "word": "anos",
+      "start": 31.204,
+      "end": 31.678
+    },
+    {
+      "word": "Ou",
+      "start": 32.477,
+      "end": 32.65
+    },
+    {
+      "word": "seja",
+      "start": 32.662,
+      "end": 33.044
+    },
+    {
+      "word": "Mike",
+      "start": 33.287,
+      "end": 33.611
+    },
+    {
+      "word": "não",
+      "start": 33.623,
+      "end": 33.773
+    },
+    {
+      "word": "ajudou",
+      "start": 33.785,
+      "end": 34.132
+    },
+    {
+      "word": "só",
+      "start": 34.144,
+      "end": 34.363
+    },
+    {
+      "word": "a",
+      "start": 34.375,
+      "end": 34.41
+    },
+    {
+      "word": "soar",
+      "start": 34.421,
+      "end": 34.768
+    },
+    {
+      "word": "como",
+      "start": 34.78,
+      "end": 35.046
+    },
+    {
+      "word": "Linkin",
+      "start": 35.058,
+      "end": 35.44
+    },
+    {
+      "word": "Park",
+      "start": 35.451,
+      "end": 35.868
+    },
+    {
+      "word": "Ele",
+      "start": 36.667,
+      "end": 36.829
+    },
+    {
+      "word": "ajudou",
+      "start": 36.84,
+      "end": 37.164
+    },
+    {
+      "word": "a",
+      "start": 37.176,
+      "end": 37.234
+    },
+    {
+      "word": "banda",
+      "start": 37.245,
+      "end": 37.581
+    },
+    {
+      "word": "a",
+      "start": 37.593,
+      "end": 37.65
+    },
+    {
+      "word": "ter",
+      "start": 37.662,
+      "end": 37.836
+    },
+    {
+      "word": "cara",
+      "start": 37.847,
+      "end": 38.137
+    },
+    {
+      "word": "de",
+      "start": 38.148,
+      "end": 38.241
+    },
+    {
+      "word": "Linkin",
+      "start": 38.252,
+      "end": 38.611
+    },
+    {
+      "word": "Park",
+      "start": 38.623,
+      "end": 39.062
+    },
+    {
+      "word": "Qual",
+      "start": 39.861,
+      "end": 40.081
+    },
+    {
+      "word": "outro",
+      "start": 40.093,
+      "end": 40.347
+    },
+    {
+      "word": "lado",
+      "start": 40.359,
+      "end": 40.648
+    },
+    {
+      "word": "do",
+      "start": 40.66,
+      "end": 40.764
+    },
+    {
+      "word": "Mike",
+      "start": 40.775,
+      "end": 41.1
+    },
+    {
+      "word": "Shinoda",
+      "start": 41.111,
+      "end": 41.516
+    },
+    {
+      "word": "mais",
+      "start": 41.528,
+      "end": 41.806
+    },
+    {
+      "word": "te",
+      "start": 41.817,
+      "end": 41.898
+    },
+    {
+      "word": "surpreende",
+      "start": 41.91,
+      "end": 42.581
+    },
+    {
+      "word": "Comenta",
+      "start": 43.38,
+      "end": 43.843
+    },
+    {
+      "word": "aqui",
+      "start": 43.854,
+      "end": 44.167
+    }
+  ]
+}

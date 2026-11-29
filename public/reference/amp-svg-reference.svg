@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g id="guitar-amp">
+    
+    <g id="amp-handle">
+      <rect x="172" y="138" width="56" height="10" rx="4" fill="#232529" stroke="#241A16" stroke-width="4" />
+      <rect x="156" y="144" width="14" height="12" rx="3" fill="#8E94A0" stroke="#241A16" stroke-width="3.5" />
+      <rect x="230" y="144" width="14" height="12" rx="3" fill="#8E94A0" stroke="#241A16" stroke-width="3.5" />
+    </g>
+
+    
+    <g id="amp-cabinet">
+      
+      <rect x="84" y="154" width="232" height="248" rx="14" fill="#232529" stroke="#241A16" stroke-width="4.5" />
+      
+      <path d="M84 174 L84 154 L104 154" fill="none" stroke="#8E94A0" stroke-width="6" stroke-linecap="square" />
+      <path d="M296 154 L316 154 L316 174" fill="none" stroke="#8E94A0" stroke-width="6" stroke-linecap="square" />
+      <path d="M84 382 L84 402 L104 402" fill="none" stroke="#8E94A0" stroke-width="6" stroke-linecap="square" />
+      <path d="M296 402 L316 402 L316 382" fill="none" stroke="#8E94A0" stroke-width="6" stroke-linecap="square" />
+    </g>
+
+    
+    <g id="amp-control-panel">
+      <rect x="98" y="168" width="204" height="36" rx="4" fill="#32363D" stroke="#241A16" stroke-width="3.5" />
+      
+      <circle cx="116" cy="186" r="5" fill="#FF3B30" stroke="#241A16" stroke-width="2.5" />
+      
+      <g fill="#D0D4DC" stroke="#241A16" stroke-width="2.8">
+        <circle cx="144" cy="186" r="7" />
+        <circle cx="168" cy="186" r="7" />
+        <circle cx="192" cy="186" r="7" />
+        <circle cx="216" cy="186" r="7" />
+        <circle cx="240" cy="186" r="7" />
+        <circle cx="264" cy="186" r="7" />
+      </g>
+      
+      <g stroke="#241A16" stroke-width="2" stroke-linecap="round">
+        <line x1="144" y1="179" x2="144" y2="184" />
+        <line x1="168" y1="181" x2="171" y2="185" />
+        <line x1="192" y1="179" x2="192" y2="184" />
+        <line x1="216" y1="181" x2="219" y2="185" />
+        <line x1="240" y1="179" x2="240" y2="184" />
+        <line x1="264" y1="181" x2="267" y2="185" />
+      </g>
+    </g>
+
+    
+    <g id="amp-speaker-grille">
+      <rect x="98" y="214" width="204" height="174" rx="6" fill="#3A3E46" stroke="#241A16" stroke-width="4" />
+      
+      <rect x="106" y="222" width="188" height="158" rx="4" fill="#2E3239" stroke="#241A16" stroke-width="2.5" />
+      
+      <circle cx="200" cy="301" r="56" fill="#22252A" stroke="#241A16" stroke-width="3.5" />
+      <circle cx="200" cy="301" r="42" fill="#2A2D33" stroke="#181A1D" stroke-width="2.5" />
+      <circle cx="200" cy="301" r="16" fill="#1A1C20" stroke="#241A16" stroke-width="3" />
+      
+      <g fill="#8E94A0" stroke="#241A16" stroke-width="2">
+        <circle cx="116" cy="232" r="3" />
+        <circle cx="284" cy="232" r="3" />
+        <circle cx="116" cy="370" r="3" />
+        <circle cx="284" cy="370" r="3" />
+      </g>
+    </g>
+
+    
+    <g id="amp-feet">
+      <rect x="98" y="402" width="24" height="10" rx="3" fill="#181A1D" stroke="#241A16" stroke-width="3.5" />
+      <rect x="278" y="402" width="24" height="10" rx="3" fill="#181A1D" stroke="#241A16" stroke-width="3.5" />
+    </g>
+  </g>
+</svg>

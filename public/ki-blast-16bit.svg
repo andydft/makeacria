@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="Esfera de energia Ki azul-claro com rastro curto em estilo 16-bit pixel-art em SVG puro">
+  <defs>
+    <style>
+      .o { fill: #121014; }
+      .kb-core { fill: #DFFFFF; }
+      .kb-mid { fill: #7FD3FF; }
+      .kb-deep { fill: #2B8CFF; }
+    </style>
+  </defs>
+
+  <g id="ki-blast">
+    
+    <rect class="o" x="6" y="25" width="16" height="14" />
+    <rect class="kb-deep" x="8" y="26" width="14" height="12" />
+    <rect class="kb-mid" x="12" y="28" width="10" height="8" />
+    <rect class="kb-core" x="16" y="30" width="6" height="4" />
+
+    
+    <rect class="o" x="3" y="22" width="10" height="3" />
+    <rect class="kb-mid" x="4" y="23" width="8" height="1" />
+    <rect class="o" x="3" y="39" width="10" height="3" />
+    <rect class="kb-mid" x="4" y="40" width="8" height="1" />
+
+    
+    <rect class="o" x="24" y="14" width="22" height="36" />
+    <rect class="o" x="20" y="18" width="30" height="28" />
+    <rect class="o" x="18" y="22" width="34" height="20" />
+
+    <rect class="kb-deep" x="25" y="15" width="20" height="34" />
+    <rect class="kb-deep" x="21" y="19" width="28" height="26" />
+    <rect class="kb-deep" x="19" y="23" width="32" height="18" />
+
+    <rect class="kb-mid" x="27" y="18" width="16" height="28" />
+    <rect class="kb-mid" x="23" y="22" width="24" height="20" />
+
+    <rect class="kb-core" x="30" y="22" width="10" height="20" />
+    <rect class="kb-core" x="27" y="26" width="16" height="12" />
+    <rect class="kb-core" x="38" y="24" width="6" height="6" />
+  </g>
+</svg>

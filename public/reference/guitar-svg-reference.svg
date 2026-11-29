@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g id="guitar">
+    <g id="guitar-body">
+      <path d="M168 290 C150 282 132 292 128 312 C125 326 135 342 142 356 C125 368 112 392 115 424 C118 462 148 486 200 486 C252 486 282 462 285 424 C288 392 275 368 258 356 C265 342 275 326 272 312 C268 292 250 282 232 290 C222 295 215 305 212 314 L188 314 C185 305 178 295 168 290 Z" fill="#8C2323" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M134 422 C137 454 162 474 200 474 C238 474 263 454 266 422 C268 398 256 378 242 366 L248 378 C258 392 260 406 258 422 C255 448 232 464 200 464 C168 464 145 448 142 422 Z" fill="#661616" opacity="0.6" />
+      <path d="M182 326 L218 326 C224 344 236 364 246 382 C254 398 250 422 236 436 L164 436 C150 422 146 398 154 382 C164 364 176 344 182 326 Z" fill="#232326" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+    </g>
+
+    <g id="guitar-neck">
+      <path d="M188 122 L212 122 L216 326 L184 326 Z" fill="#C99663" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M190 124 L210 124 L213 324 L187 324 Z" fill="#2E2520" stroke="#241A16" stroke-width="3" stroke-linejoin="round" />
+      <g id="guitar-frets" stroke="#A8A8B0" stroke-width="2" stroke-linecap="round">
+        <line x1="190" y1="142" x2="210" y2="142" />
+        <line x1="190" y1="162" x2="210" y2="162" />
+        <line x1="189" y1="182" x2="211" y2="182" />
+        <line x1="189" y1="202" x2="211" y2="202" />
+        <line x1="189" y1="222" x2="211" y2="222" />
+        <line x1="188" y1="242" x2="212" y2="242" />
+        <line x1="188" y1="262" x2="212" y2="262" />
+        <line x1="188" y1="282" x2="212" y2="282" />
+        <line x1="187" y1="302" x2="213" y2="302" />
+      </g>
+      <g id="guitar-inlays" fill="#EAE6DF">
+        <circle cx="200" cy="172" r="2.5" />
+        <circle cx="200" cy="212" r="2.5" />
+        <circle cx="200" cy="252" r="2.5" />
+        <circle cx="195" cy="292" r="2.2" />
+        <circle cx="205" cy="292" r="2.2" />
+      </g>
+    </g>
+
+    <g id="guitar-headstock">
+      <g fill="#D0D3D8" stroke="#241A16" stroke-width="3">
+        <circle cx="177" cy="108" r="4" />
+        <circle cx="177" cy="92" r="4" />
+        <circle cx="177" cy="76" r="4" />
+        <circle cx="223" cy="108" r="4" />
+        <circle cx="223" cy="92" r="4" />
+        <circle cx="223" cy="76" r="4" />
+      </g>
+      <path d="M188 122 L182 104 L182 66 L200 54 L218 66 L218 104 L212 122 Z" fill="#8C2323" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      <rect x="188" y="120" width="24" height="5" rx="1.5" fill="#F4F1EA" stroke="#241A16" stroke-width="2.5" />
+    </g>
+
+    <g id="guitar-hardware">
+      <rect x="182" y="340" width="36" height="16" rx="3" fill="#3B3D42" stroke="#241A16" stroke-width="3.5" />
+      <rect x="180" y="384" width="40" height="16" rx="3" fill="#3B3D42" stroke="#241A16" stroke-width="3.5" />
+      <rect x="176" y="416" width="48" height="12" rx="2.5" fill="#D0D3D8" stroke="#241A16" stroke-width="3.5" />
+      <circle cx="242" cy="422" r="7" fill="#D0D3D8" stroke="#241A16" stroke-width="3" />
+      <circle cx="234" cy="444" r="7" fill="#D0D3D8" stroke="#241A16" stroke-width="3" />
+      <line x1="158" y1="422" x2="150" y2="412" stroke="#241A16" stroke-width="4" stroke-linecap="round" />
+      <circle cx="150" cy="412" r="3.5" fill="#F4F1EA" stroke="#241A16" stroke-width="2" />
+    </g>
+
+    <g id="guitar-strings" stroke="#E2E4E8" stroke-width="1.3" opacity="0.9">
+      <line x1="192" y1="122" x2="188" y2="416" />
+      <line x1="195" y1="122" x2="193" y2="416" />
+      <line x1="198" y1="122" x2="198" y2="416" />
+      <line x1="202" y1="122" x2="202" y2="416" />
+      <line x1="205" y1="122" x2="207" y2="416" />
+      <line x1="208" y1="122" x2="212" y2="416" />
+    </g>
+  </g>
+</svg>

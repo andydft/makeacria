@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 340" width="400">
+  <defs>
+    <linearGradient id="shirt" x2="0" y2="1">
+      <stop offset="0" stop-color="#244b83" />
+      <stop offset="1" stop-color="#102846" />
+    </linearGradient>
+    <linearGradient id="cap" x2="0" y2="1">
+      <stop offset="0" stop-color="#f00000" />
+      <stop offset="1" stop-color="#b90000" />
+    </linearGradient>
+  </defs>
+  <path d="M52 74 Q48 45 64 26 Q86 16 116 18 Q152 22 158 50 L156 119 Q151 151 112 153 Q66 153 56 119Z" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <ellipse cx="66" cy="82" rx="9" ry="14" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M50 70 Q52 28 74 18 Q108 4 142 18 Q160 28 158 70Z" fill="url(#cap)" stroke="#080808" stroke-width="3" />
+  <path d="M48 70 L160 70 L182 86 Q184 92 174 93 L48 93 Q40 92 41 86Z" fill="#a90000" stroke="#080808" stroke-width="3" />
+  <path d="M118 127 Q136 139 152 127" fill="none" stroke="#c94c4c" stroke-width="3" stroke-linecap="round" />
+  <path d="M134 134 Q142 150 150 134 Q148 148 142 150 Q136 146 134 134Z" fill="#080808" />
+  <path d="M88 150 L88 166 L114 166 L114 150" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M72 164 Q84 156 100 158 Q124 160 132 174 L132 273 L68 273 L68 186 Q68 172 72 164Z" fill="url(#shirt)" stroke="#080808" stroke-width="3" />
+  <path d="M98 180 Q82 182 80 202 L84 248 Q88 258 102 254 L112 206Z" fill="#ffdab0" stroke="#080808" stroke-width="3" />
+  <path d="M96 179 Q82 180 78 196 L82 218 L110 210Z" fill="#193c70" stroke="#080808" stroke-width="3" />
+  <path d="M68 271 L132 271 L136 314 L64 314Z" fill="#0c2036" stroke="#080808" stroke-width="3" />
+  <path d="M64 310 L132 310 Q154 316 152 329 L62 329Z" fill="#d6d6d6" stroke="#080808" stroke-width="3" />
+  <path d="M63 326 H151" stroke="#080808" stroke-width="3" />
+  <path d="M96 316 L124 316 L130 322 L92 322Z" fill="#080808" />
+</svg>

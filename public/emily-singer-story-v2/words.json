@@ -1,0 +1,860 @@
+{
+  "language": "pt-BR",
+  "duration": 63.426,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 3.823,
+      "text": "A voz da Emily Armstrong é tão potente que parece sacudir o palco inteiro."
+    },
+    {
+      "start": 4.618,
+      "end": 8.009,
+      "text": "Se essa história te prender, já curte, segue e compartilha."
+    },
+    {
+      "start": 8.808,
+      "end": 14.56,
+      "text": "Ela nasceu em Los Angeles e começou cedo na música, até cofundar o Dead Sara no início dos anos 2000."
+    },
+    {
+      "start": 15.359,
+      "end": 21.725,
+      "text": "Com guitarras pesadas e uma voz rasgada, ela chamou atenção de nomes como Courtney Love, Grace Slick e Dave Grohl."
+    },
+    {
+      "start": 22.523,
+      "end": 29.34,
+      "text": "No palco, Emily não só cantava: ela explodia. Era potência, emoção e presença ao mesmo tempo."
+    },
+    {
+      "start": 30.139,
+      "end": 35.787,
+      "text": "Anos depois, em sessões musicais com o Linkin Park, aquela voz encaixou de um jeito que ninguém esperava."
+    },
+    {
+      "start": 36.586,
+      "end": 43.9,
+      "text": "Em 2024, Emily Armstrong foi anunciada como co-vocalista do Linkin Park, ao lado de Mike Shinoda."
+    },
+    {
+      "start": 43.912,
+      "end": 49.329,
+      "text": "Não era um lugar fácil. Era uma das posições mais desafiadoras do rock."
+    },
+    {
+      "start": 49.34,
+      "end": 57.211,
+      "text": "Mas ela não chegou pra imitar ninguém. Chegou com a própria força, ocupando esse espaço com respeito e personalidade."
+    },
+    {
+      "start": 57.419,
+      "end": 60.926,
+      "text": "Hoje, a potência da voz da Emily é parte do novo capítulo do Linkin Park."
+    }
+  ],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.096,
+      "end": 0.235
+    },
+    {
+      "word": "voz",
+      "start": 0.247,
+      "end": 0.501
+    },
+    {
+      "word": "da",
+      "start": 0.513,
+      "end": 0.606
+    },
+    {
+      "word": "Emily",
+      "start": 0.617,
+      "end": 0.883
+    },
+    {
+      "word": "Armstrong",
+      "start": 0.895,
+      "end": 1.346
+    },
+    {
+      "word": "é",
+      "start": 1.358,
+      "end": 1.404
+    },
+    {
+      "word": "tão",
+      "start": 1.416,
+      "end": 1.624
+    },
+    {
+      "word": "potente",
+      "start": 1.636,
+      "end": 2.087
+    },
+    {
+      "word": "que",
+      "start": 2.099,
+      "end": 2.191
+    },
+    {
+      "word": "parece",
+      "start": 2.203,
+      "end": 2.562
+    },
+    {
+      "word": "sacudir",
+      "start": 2.573,
+      "end": 3.013
+    },
+    {
+      "word": "o",
+      "start": 3.025,
+      "end": 3.082
+    },
+    {
+      "word": "palco",
+      "start": 3.094,
+      "end": 3.383
+    },
+    {
+      "word": "inteiro",
+      "start": 3.395,
+      "end": 3.823
+    },
+    {
+      "word": "Se",
+      "start": 4.618,
+      "end": 4.815
+    },
+    {
+      "word": "essa",
+      "start": 4.826,
+      "end": 5.012
+    },
+    {
+      "word": "história",
+      "start": 5.023,
+      "end": 5.336
+    },
+    {
+      "word": "te",
+      "start": 5.347,
+      "end": 5.451
+    },
+    {
+      "word": "prender",
+      "start": 5.463,
+      "end": 5.891
+    },
+    {
+      "word": "já",
+      "start": 6.146,
+      "end": 6.319
+    },
+    {
+      "word": "curte",
+      "start": 6.331,
+      "end": 6.736
+    },
+    {
+      "word": "segue",
+      "start": 6.968,
+      "end": 7.303
+    },
+    {
+      "word": "e",
+      "start": 7.315,
+      "end": 7.35
+    },
+    {
+      "word": "compartilha",
+      "start": 7.361,
+      "end": 8.009
+    },
+    {
+      "word": "Ela",
+      "start": 8.808,
+      "end": 9.039
+    },
+    {
+      "word": "nasceu",
+      "start": 9.051,
+      "end": 9.41
+    },
+    {
+      "word": "em",
+      "start": 9.421,
+      "end": 9.502
+    },
+    {
+      "word": "Los",
+      "start": 9.514,
+      "end": 9.664
+    },
+    {
+      "word": "Angeles",
+      "start": 9.676,
+      "end": 10.093
+    },
+    {
+      "word": "e",
+      "start": 10.104,
+      "end": 10.208
+    },
+    {
+      "word": "começou",
+      "start": 10.22,
+      "end": 10.671
+    },
+    {
+      "word": "cedo",
+      "start": 10.683,
+      "end": 10.984
+    },
+    {
+      "word": "na",
+      "start": 10.995,
+      "end": 11.1
+    },
+    {
+      "word": "música",
+      "start": 11.111,
+      "end": 11.562
+    },
+    {
+      "word": "até",
+      "start": 11.782,
+      "end": 12.002
+    },
+    {
+      "word": "cofundar",
+      "start": 12.014,
+      "end": 12.535
+    },
+    {
+      "word": "o",
+      "start": 12.546,
+      "end": 12.593
+    },
+    {
+      "word": "Dead",
+      "start": 12.604,
+      "end": 12.87
+    },
+    {
+      "word": "Sara",
+      "start": 12.882,
+      "end": 13.16
+    },
+    {
+      "word": "no",
+      "start": 13.171,
+      "end": 13.252
+    },
+    {
+      "word": "início",
+      "start": 13.264,
+      "end": 13.634
+    },
+    {
+      "word": "dos",
+      "start": 13.646,
+      "end": 13.75
+    },
+    {
+      "word": "anos",
+      "start": 13.762,
+      "end": 14.097
+    },
+    {
+      "word": "2000",
+      "start": 14.109,
+      "end": 14.56
+    },
+    {
+      "word": "Com",
+      "start": 15.359,
+      "end": 15.521
+    },
+    {
+      "word": "guitarras",
+      "start": 15.532,
+      "end": 16.03
+    },
+    {
+      "word": "pesadas",
+      "start": 16.042,
+      "end": 16.481
+    },
+    {
+      "word": "e",
+      "start": 16.493,
+      "end": 16.586
+    },
+    {
+      "word": "uma",
+      "start": 16.597,
+      "end": 16.748
+    },
+    {
+      "word": "voz",
+      "start": 16.759,
+      "end": 16.968
+    },
+    {
+      "word": "rasgada",
+      "start": 16.979,
+      "end": 17.5
+    },
+    {
+      "word": "ela",
+      "start": 17.72,
+      "end": 17.894
+    },
+    {
+      "word": "chamou",
+      "start": 17.905,
+      "end": 18.252
+    },
+    {
+      "word": "atenção",
+      "start": 18.264,
+      "end": 18.727
+    },
+    {
+      "word": "de",
+      "start": 18.738,
+      "end": 18.843
+    },
+    {
+      "word": "nomes",
+      "start": 18.854,
+      "end": 19.167
+    },
+    {
+      "word": "como",
+      "start": 19.178,
+      "end": 19.398
+    },
+    {
+      "word": "Courtney",
+      "start": 19.41,
+      "end": 19.826
+    },
+    {
+      "word": "Love",
+      "start": 19.838,
+      "end": 20.197
+    },
+    {
+      "word": "Grace",
+      "start": 20.417,
+      "end": 20.752
+    },
+    {
+      "word": "Slick",
+      "start": 20.764,
+      "end": 21.111
+    },
+    {
+      "word": "e",
+      "start": 21.123,
+      "end": 21.157
+    },
+    {
+      "word": "Dave",
+      "start": 21.169,
+      "end": 21.435
+    },
+    {
+      "word": "Grohl",
+      "start": 21.447,
+      "end": 21.725
+    },
+    {
+      "word": "No",
+      "start": 22.523,
+      "end": 22.72
+    },
+    {
+      "word": "palco",
+      "start": 22.732,
+      "end": 23.16
+    },
+    {
+      "word": "Emily",
+      "start": 23.391,
+      "end": 23.704
+    },
+    {
+      "word": "não",
+      "start": 23.715,
+      "end": 23.9
+    },
+    {
+      "word": "só",
+      "start": 23.912,
+      "end": 24.109
+    },
+    {
+      "word": "cantava",
+      "start": 24.12,
+      "end": 24.688
+    },
+    {
+      "word": "ela",
+      "start": 24.884,
+      "end": 25.058
+    },
+    {
+      "word": "explodia",
+      "start": 25.069,
+      "end": 25.637
+    },
+    {
+      "word": "Era",
+      "start": 26.435,
+      "end": 26.69
+    },
+    {
+      "word": "potência",
+      "start": 26.701,
+      "end": 27.234
+    },
+    {
+      "word": "emoção",
+      "start": 27.431,
+      "end": 27.928
+    },
+    {
+      "word": "e",
+      "start": 27.94,
+      "end": 27.986
+    },
+    {
+      "word": "presença",
+      "start": 27.998,
+      "end": 28.518
+    },
+    {
+      "word": "ao",
+      "start": 28.53,
+      "end": 28.623
+    },
+    {
+      "word": "mesmo",
+      "start": 28.634,
+      "end": 28.981
+    },
+    {
+      "word": "tempo",
+      "start": 28.993,
+      "end": 29.34
+    },
+    {
+      "word": "Anos",
+      "start": 30.139,
+      "end": 30.428
+    },
+    {
+      "word": "depois",
+      "start": 30.44,
+      "end": 30.891
+    },
+    {
+      "word": "em",
+      "start": 31.123,
+      "end": 31.192
+    },
+    {
+      "word": "sessões",
+      "start": 31.204,
+      "end": 31.597
+    },
+    {
+      "word": "musicais",
+      "start": 31.609,
+      "end": 32.164
+    },
+    {
+      "word": "com",
+      "start": 32.176,
+      "end": 32.338
+    },
+    {
+      "word": "o",
+      "start": 32.35,
+      "end": 32.373
+    },
+    {
+      "word": "Linkin",
+      "start": 32.384,
+      "end": 32.72
+    },
+    {
+      "word": "Park",
+      "start": 32.731,
+      "end": 33.067
+    },
+    {
+      "word": "aquela",
+      "start": 33.322,
+      "end": 33.634
+    },
+    {
+      "word": "voz",
+      "start": 33.646,
+      "end": 33.819
+    },
+    {
+      "word": "encaixou",
+      "start": 33.831,
+      "end": 34.34
+    },
+    {
+      "word": "de",
+      "start": 34.352,
+      "end": 34.41
+    },
+    {
+      "word": "um",
+      "start": 34.421,
+      "end": 34.502
+    },
+    {
+      "word": "jeito",
+      "start": 34.514,
+      "end": 34.803
+    },
+    {
+      "word": "que",
+      "start": 34.815,
+      "end": 34.896
+    },
+    {
+      "word": "ninguém",
+      "start": 34.907,
+      "end": 35.255
+    },
+    {
+      "word": "esperava",
+      "start": 35.266,
+      "end": 35.787
+    },
+    {
+      "word": "Em 2024",
+      "start": 36.586,
+      "end": 37.766
+    },
+    {
+      "word": "Emily",
+      "start": 37.986,
+      "end": 38.287
+    },
+    {
+      "word": "Armstrong",
+      "start": 38.299,
+      "end": 38.704
+    },
+    {
+      "word": "foi",
+      "start": 38.715,
+      "end": 38.854
+    },
+    {
+      "word": "anunciada",
+      "start": 38.866,
+      "end": 39.468
+    },
+    {
+      "word": "como",
+      "start": 39.479,
+      "end": 39.687
+    },
+    {
+      "word": "co-vocalista",
+      "start": 39.699,
+      "end": 40.428
+    },
+    {
+      "word": "do",
+      "start": 40.44,
+      "end": 40.521
+    },
+    {
+      "word": "Linkin",
+      "start": 40.532,
+      "end": 40.88
+    },
+    {
+      "word": "Park",
+      "start": 40.891,
+      "end": 41.25
+    },
+    {
+      "word": "ao",
+      "start": 41.435,
+      "end": 41.574
+    },
+    {
+      "word": "lado",
+      "start": 41.586,
+      "end": 41.898
+    },
+    {
+      "word": "de",
+      "start": 41.91,
+      "end": 42.002
+    },
+    {
+      "word": "Mike",
+      "start": 42.014,
+      "end": 42.338
+    },
+    {
+      "word": "Shinoda",
+      "start": 42.35,
+      "end": 42.824
+    },
+    {
+      "word": "Não",
+      "start": 43.623,
+      "end": 43.9
+    },
+    {
+      "word": "era",
+      "start": 43.912,
+      "end": 44.051
+    },
+    {
+      "word": "um",
+      "start": 44.062,
+      "end": 44.109
+    },
+    {
+      "word": "lugar",
+      "start": 44.12,
+      "end": 44.387
+    },
+    {
+      "word": "fácil",
+      "start": 44.398,
+      "end": 44.838
+    },
+    {
+      "word": "Era",
+      "start": 45.637,
+      "end": 45.856
+    },
+    {
+      "word": "uma",
+      "start": 45.868,
+      "end": 46.076
+    },
+    {
+      "word": "das",
+      "start": 46.088,
+      "end": 46.25
+    },
+    {
+      "word": "posições",
+      "start": 46.262,
+      "end": 46.829
+    },
+    {
+      "word": "mais",
+      "start": 46.84,
+      "end": 47.095
+    },
+    {
+      "word": "desafiadoras",
+      "start": 47.106,
+      "end": 47.812
+    },
+    {
+      "word": "do",
+      "start": 47.824,
+      "end": 47.94
+    },
+    {
+      "word": "rock",
+      "start": 47.951,
+      "end": 48.333
+    },
+    {
+      "word": "Mas",
+      "start": 49.132,
+      "end": 49.329
+    },
+    {
+      "word": "ela",
+      "start": 49.34,
+      "end": 49.606
+    },
+    {
+      "word": "não",
+      "start": 49.618,
+      "end": 49.757
+    },
+    {
+      "word": "chegou",
+      "start": 49.769,
+      "end": 50.093
+    },
+    {
+      "word": "pra",
+      "start": 50.104,
+      "end": 50.231
+    },
+    {
+      "word": "imitar",
+      "start": 50.243,
+      "end": 50.625
+    },
+    {
+      "word": "ninguém",
+      "start": 50.637,
+      "end": 51.019
+    },
+    {
+      "word": "Chegou",
+      "start": 51.817,
+      "end": 52.245
+    },
+    {
+      "word": "com",
+      "start": 52.257,
+      "end": 52.407
+    },
+    {
+      "word": "a",
+      "start": 52.419,
+      "end": 52.465
+    },
+    {
+      "word": "própria",
+      "start": 52.477,
+      "end": 52.812
+    },
+    {
+      "word": "força",
+      "start": 52.824,
+      "end": 53.229
+    },
+    {
+      "word": "ocupando",
+      "start": 53.472,
+      "end": 53.947
+    },
+    {
+      "word": "esse",
+      "start": 53.958,
+      "end": 54.074
+    },
+    {
+      "word": "espaço",
+      "start": 54.086,
+      "end": 54.468
+    },
+    {
+      "word": "com",
+      "start": 54.479,
+      "end": 54.606
+    },
+    {
+      "word": "respeito",
+      "start": 54.618,
+      "end": 55.116
+    },
+    {
+      "word": "e",
+      "start": 55.127,
+      "end": 55.174
+    },
+    {
+      "word": "personalidade",
+      "start": 55.185,
+      "end": 55.995
+    },
+    {
+      "word": "Hoje",
+      "start": 56.794,
+      "end": 57.211
+    },
+    {
+      "word": "a",
+      "start": 57.419,
+      "end": 57.5
+    },
+    {
+      "word": "potência",
+      "start": 57.512,
+      "end": 57.986
+    },
+    {
+      "word": "da",
+      "start": 57.998,
+      "end": 58.125
+    },
+    {
+      "word": "voz",
+      "start": 58.137,
+      "end": 58.368
+    },
+    {
+      "word": "da",
+      "start": 58.38,
+      "end": 58.461
+    },
+    {
+      "word": "Emily",
+      "start": 58.472,
+      "end": 58.704
+    },
+    {
+      "word": "é",
+      "start": 58.715,
+      "end": 58.762
+    },
+    {
+      "word": "parte",
+      "start": 58.773,
+      "end": 59.12
+    },
+    {
+      "word": "do",
+      "start": 59.132,
+      "end": 59.225
+    },
+    {
+      "word": "novo",
+      "start": 59.236,
+      "end": 59.525
+    },
+    {
+      "word": "capítulo",
+      "start": 59.537,
+      "end": 60.046
+    },
+    {
+      "word": "do",
+      "start": 60.058,
+      "end": 60.162
+    },
+    {
+      "word": "Linkin",
+      "start": 60.174,
+      "end": 60.521
+    },
+    {
+      "word": "Park",
+      "start": 60.532,
+      "end": 60.926
+    }
+  ]
+}

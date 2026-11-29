@@ -1,0 +1,1215 @@
+{
+  "language": "pt-BR",
+  "duration": 98.0,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 6.042,
+      "text": "Às vezes uma banda não nasce num plano perfeito. Ela nasce por acaso, numa sala de ensaio."
+    },
+    {
+      "start": 6.84,
+      "end": 10.868,
+      "text": "Se você curte história de música, já deixa o like, segue e compartilha."
+    },
+    {
+      "start": 11.667,
+      "end": 17.292,
+      "text": "O baixista e o guitarrista já tinham tocado juntos anos antes, em jams de garagem e ensaios sem compromisso."
+    },
+    {
+      "start": 18.09,
+      "end": 24.306,
+      "text": "Com o tempo, cada um foi pra um lado. Trabalho, rotina, e a música ficou em segundo plano."
+    },
+    {
+      "start": 25.104,
+      "end": 30.671,
+      "text": "Anos depois, eles se reencontraram por acaso no mesmo estúdio, tentando reservar uma sala no mesmo horário."
+    },
+    {
+      "start": 31.47,
+      "end": 36.262,
+      "text": "Em vez de disputar a sala, eles decidiram fazer um som rápido, só pra matar a saudade."
+    },
+    {
+      "start": 37.06,
+      "end": 44.907,
+      "text": "Na sala ao lado, um DJ estava testando batidas sozinho. Ele ouviu o som, bateu na porta e perguntou se podia experimentar junto."
+    },
+    {
+      "start": 45.706,
+      "end": 53.183,
+      "text": "O primeiro ensaio foi estranho. O tempo não batia, a guitarra entrava forte demais, e a batida do DJ não encaixava fácil."
+    },
+    {
+      "start": 53.981,
+      "end": 62.338,
+      "text": "Em vez de desistir, eles conversaram. O baixista segurou o groove, o guitarrista abriu mais espaço, e o DJ simplificou a batida."
+    },
+    {
+      "start": 63.137,
+      "end": 69.78,
+      "text": "No ensaio seguinte, a música começou a respirar. Cada um tinha seu lugar, sem precisar atropelar o outro."
+    },
+    {
+      "start": 70.579,
+      "end": 76.597,
+      "text": "Depois de algumas semanas, eles marcaram uma apresentação pequena num evento local, só pra testar a ideia ao vivo."
+    },
+    {
+      "start": 77.396,
+      "end": 86.262,
+      "text": "Não era a banda perfeita. Mas era real, feita de reencontro, ajuste e vontade de tocar junto. Você já montou uma banda com amigos?"
+    }
+  ],
+  "words": [
+    {
+      "word": "Às",
+      "start": 0.096,
+      "end": 0.339
+    },
+    {
+      "word": "vezes",
+      "start": 0.351,
+      "end": 0.652
+    },
+    {
+      "word": "uma",
+      "start": 0.663,
+      "end": 0.872
+    },
+    {
+      "word": "banda",
+      "start": 0.883,
+      "end": 1.184
+    },
+    {
+      "word": "não",
+      "start": 1.196,
+      "end": 1.369
+    },
+    {
+      "word": "nasce",
+      "start": 1.381,
+      "end": 1.694
+    },
+    {
+      "word": "num",
+      "start": 1.705,
+      "end": 1.879
+    },
+    {
+      "word": "plano",
+      "start": 1.89,
+      "end": 2.18
+    },
+    {
+      "word": "perfeito",
+      "start": 2.191,
+      "end": 2.712
+    },
+    {
+      "word": "Ela",
+      "start": 3.507,
+      "end": 3.75
+    },
+    {
+      "word": "nasce",
+      "start": 3.762,
+      "end": 4.086
+    },
+    {
+      "word": "por",
+      "start": 4.097,
+      "end": 4.213
+    },
+    {
+      "word": "acaso",
+      "start": 4.225,
+      "end": 4.676
+    },
+    {
+      "word": "numa",
+      "start": 4.896,
+      "end": 5.127
+    },
+    {
+      "word": "sala",
+      "start": 5.139,
+      "end": 5.44
+    },
+    {
+      "word": "de",
+      "start": 5.451,
+      "end": 5.532
+    },
+    {
+      "word": "ensaio",
+      "start": 5.544,
+      "end": 6.042
+    },
+    {
+      "word": "Se",
+      "start": 6.84,
+      "end": 7.049
+    },
+    {
+      "word": "você",
+      "start": 7.06,
+      "end": 7.315
+    },
+    {
+      "word": "curte",
+      "start": 7.326,
+      "end": 7.639
+    },
+    {
+      "word": "história",
+      "start": 7.65,
+      "end": 7.963
+    },
+    {
+      "word": "de",
+      "start": 7.975,
+      "end": 8.056
+    },
+    {
+      "word": "música",
+      "start": 8.067,
+      "end": 8.461
+    },
+    {
+      "word": "já",
+      "start": 8.681,
+      "end": 8.843
+    },
+    {
+      "word": "deixa",
+      "start": 8.854,
+      "end": 9.19
+    },
+    {
+      "word": "o",
+      "start": 9.201,
+      "end": 9.225
+    },
+    {
+      "word": "like",
+      "start": 9.236,
+      "end": 9.595
+    },
+    {
+      "word": "segue",
+      "start": 9.815,
+      "end": 10.162
+    },
+    {
+      "word": "e",
+      "start": 10.174,
+      "end": 10.208
+    },
+    {
+      "word": "compartilha",
+      "start": 10.22,
+      "end": 10.868
+    },
+    {
+      "word": "O",
+      "start": 11.667,
+      "end": 11.759
+    },
+    {
+      "word": "baixista",
+      "start": 11.771,
+      "end": 12.303
+    },
+    {
+      "word": "e",
+      "start": 12.315,
+      "end": 12.338
+    },
+    {
+      "word": "o",
+      "start": 12.35,
+      "end": 12.384
+    },
+    {
+      "word": "guitarrista",
+      "start": 12.396,
+      "end": 12.986
+    },
+    {
+      "word": "já",
+      "start": 12.998,
+      "end": 13.125
+    },
+    {
+      "word": "tinham",
+      "start": 13.137,
+      "end": 13.437
+    },
+    {
+      "word": "tocado",
+      "start": 13.449,
+      "end": 13.831
+    },
+    {
+      "word": "juntos",
+      "start": 13.843,
+      "end": 14.132
+    },
+    {
+      "word": "anos",
+      "start": 14.143,
+      "end": 14.398
+    },
+    {
+      "word": "antes",
+      "start": 14.41,
+      "end": 14.838
+    },
+    {
+      "word": "em",
+      "start": 15.046,
+      "end": 15.127
+    },
+    {
+      "word": "jams",
+      "start": 15.139,
+      "end": 15.393
+    },
+    {
+      "word": "de",
+      "start": 15.405,
+      "end": 15.475
+    },
+    {
+      "word": "garagem",
+      "start": 15.486,
+      "end": 15.984
+    },
+    {
+      "word": "e",
+      "start": 15.995,
+      "end": 16.019
+    },
+    {
+      "word": "ensaios",
+      "start": 16.03,
+      "end": 16.539
+    },
+    {
+      "word": "sem",
+      "start": 16.551,
+      "end": 16.701
+    },
+    {
+      "word": "compromisso",
+      "start": 16.713,
+      "end": 17.292
+    },
+    {
+      "word": "Com",
+      "start": 18.09,
+      "end": 18.287
+    },
+    {
+      "word": "o",
+      "start": 18.299,
+      "end": 18.345
+    },
+    {
+      "word": "tempo",
+      "start": 18.357,
+      "end": 18.727
+    },
+    {
+      "word": "cada",
+      "start": 18.958,
+      "end": 19.225
+    },
+    {
+      "word": "um",
+      "start": 19.236,
+      "end": 19.421
+    },
+    {
+      "word": "foi",
+      "start": 19.433,
+      "end": 19.607
+    },
+    {
+      "word": "pra",
+      "start": 19.618,
+      "end": 19.768
+    },
+    {
+      "word": "um",
+      "start": 19.78,
+      "end": 19.907
+    },
+    {
+      "word": "lado",
+      "start": 19.919,
+      "end": 20.22
+    },
+    {
+      "word": "Trabalho",
+      "start": 21.018,
+      "end": 21.516
+    },
+    {
+      "word": "rotina",
+      "start": 21.725,
+      "end": 22.257
+    },
+    {
+      "word": "e",
+      "start": 22.512,
+      "end": 22.604
+    },
+    {
+      "word": "a",
+      "start": 22.616,
+      "end": 22.685
+    },
+    {
+      "word": "música",
+      "start": 22.697,
+      "end": 23.113
+    },
+    {
+      "word": "ficou",
+      "start": 23.125,
+      "end": 23.403
+    },
+    {
+      "word": "em",
+      "start": 23.414,
+      "end": 23.472
+    },
+    {
+      "word": "segundo",
+      "start": 23.484,
+      "end": 23.935
+    },
+    {
+      "word": "plano",
+      "start": 23.947,
+      "end": 24.306
+    },
+    {
+      "word": "Anos",
+      "start": 25.104,
+      "end": 25.37
+    },
+    {
+      "word": "depois",
+      "start": 25.382,
+      "end": 25.822
+    },
+    {
+      "word": "eles",
+      "start": 26.065,
+      "end": 26.25
+    },
+    {
+      "word": "se",
+      "start": 26.262,
+      "end": 26.331
+    },
+    {
+      "word": "reencontraram",
+      "start": 26.343,
+      "end": 26.933
+    },
+    {
+      "word": "por",
+      "start": 26.944,
+      "end": 27.06
+    },
+    {
+      "word": "acaso",
+      "start": 27.072,
+      "end": 27.477
+    },
+    {
+      "word": "no",
+      "start": 27.488,
+      "end": 27.569
+    },
+    {
+      "word": "mesmo",
+      "start": 27.581,
+      "end": 27.847
+    },
+    {
+      "word": "estúdio",
+      "start": 27.859,
+      "end": 28.287
+    },
+    {
+      "word": "tentando",
+      "start": 28.518,
+      "end": 28.947
+    },
+    {
+      "word": "reservar",
+      "start": 28.958,
+      "end": 29.41
+    },
+    {
+      "word": "uma",
+      "start": 29.421,
+      "end": 29.56
+    },
+    {
+      "word": "sala",
+      "start": 29.572,
+      "end": 29.873
+    },
+    {
+      "word": "no",
+      "start": 29.884,
+      "end": 29.977
+    },
+    {
+      "word": "mesmo",
+      "start": 29.988,
+      "end": 30.289
+    },
+    {
+      "word": "horário",
+      "start": 30.301,
+      "end": 30.671
+    },
+    {
+      "word": "Em",
+      "start": 31.47,
+      "end": 31.667
+    },
+    {
+      "word": "vez",
+      "start": 31.678,
+      "end": 31.921
+    },
+    {
+      "word": "de",
+      "start": 31.933,
+      "end": 32.002
+    },
+    {
+      "word": "disputar",
+      "start": 32.014,
+      "end": 32.465
+    },
+    {
+      "word": "a",
+      "start": 32.477,
+      "end": 32.523
+    },
+    {
+      "word": "sala",
+      "start": 32.535,
+      "end": 32.905
+    },
+    {
+      "word": "eles",
+      "start": 33.102,
+      "end": 33.252
+    },
+    {
+      "word": "decidiram",
+      "start": 33.264,
+      "end": 33.727
+    },
+    {
+      "word": "fazer",
+      "start": 33.738,
+      "end": 34.016
+    },
+    {
+      "word": "um",
+      "start": 34.028,
+      "end": 34.097
+    },
+    {
+      "word": "som",
+      "start": 34.109,
+      "end": 34.317
+    },
+    {
+      "word": "rápido",
+      "start": 34.329,
+      "end": 34.711
+    },
+    {
+      "word": "só",
+      "start": 34.988,
+      "end": 35.127
+    },
+    {
+      "word": "pra",
+      "start": 35.139,
+      "end": 35.289
+    },
+    {
+      "word": "matar",
+      "start": 35.301,
+      "end": 35.648
+    },
+    {
+      "word": "a",
+      "start": 35.66,
+      "end": 35.694
+    },
+    {
+      "word": "saudade",
+      "start": 35.706,
+      "end": 36.262
+    },
+    {
+      "word": "Na",
+      "start": 37.06,
+      "end": 37.245
+    },
+    {
+      "word": "sala",
+      "start": 37.257,
+      "end": 37.535
+    },
+    {
+      "word": "ao",
+      "start": 37.546,
+      "end": 37.627
+    },
+    {
+      "word": "lado",
+      "start": 37.639,
+      "end": 37.963
+    },
+    {
+      "word": "um",
+      "start": 38.16,
+      "end": 38.241
+    },
+    {
+      "word": "DJ",
+      "start": 38.252,
+      "end": 38.565
+    },
+    {
+      "word": "estava",
+      "start": 38.576,
+      "end": 38.889
+    },
+    {
+      "word": "testando",
+      "start": 38.9,
+      "end": 39.259
+    },
+    {
+      "word": "batidas",
+      "start": 39.271,
+      "end": 39.734
+    },
+    {
+      "word": "sozinho",
+      "start": 39.745,
+      "end": 40.266
+    },
+    {
+      "word": "Ele",
+      "start": 41.065,
+      "end": 41.238
+    },
+    {
+      "word": "ouviu",
+      "start": 41.25,
+      "end": 41.505
+    },
+    {
+      "word": "o",
+      "start": 41.516,
+      "end": 41.562
+    },
+    {
+      "word": "som",
+      "start": 41.574,
+      "end": 41.852
+    },
+    {
+      "word": "bateu",
+      "start": 42.095,
+      "end": 42.396
+    },
+    {
+      "word": "na",
+      "start": 42.407,
+      "end": 42.535
+    },
+    {
+      "word": "porta",
+      "start": 42.546,
+      "end": 42.882
+    },
+    {
+      "word": "e",
+      "start": 42.894,
+      "end": 42.928
+    },
+    {
+      "word": "perguntou",
+      "start": 42.94,
+      "end": 43.472
+    },
+    {
+      "word": "se",
+      "start": 43.484,
+      "end": 43.588
+    },
+    {
+      "word": "podia",
+      "start": 43.6,
+      "end": 43.843
+    },
+    {
+      "word": "experimentar",
+      "start": 43.854,
+      "end": 44.514
+    },
+    {
+      "word": "junto",
+      "start": 44.525,
+      "end": 44.907
+    },
+    {
+      "word": "O",
+      "start": 45.706,
+      "end": 45.822
+    },
+    {
+      "word": "primeiro",
+      "start": 45.833,
+      "end": 46.134
+    },
+    {
+      "word": "ensaio",
+      "start": 46.146,
+      "end": 46.62
+    },
+    {
+      "word": "foi",
+      "start": 46.632,
+      "end": 46.794
+    },
+    {
+      "word": "estranho",
+      "start": 46.806,
+      "end": 47.268
+    },
+    {
+      "word": "O",
+      "start": 48.067,
+      "end": 48.229
+    },
+    {
+      "word": "tempo",
+      "start": 48.241,
+      "end": 48.553
+    },
+    {
+      "word": "não",
+      "start": 48.565,
+      "end": 48.692
+    },
+    {
+      "word": "batia",
+      "start": 48.704,
+      "end": 49.155
+    },
+    {
+      "word": "a",
+      "start": 49.329,
+      "end": 49.387
+    },
+    {
+      "word": "guitarra",
+      "start": 49.398,
+      "end": 49.745
+    },
+    {
+      "word": "entrava",
+      "start": 49.757,
+      "end": 50.093
+    },
+    {
+      "word": "forte",
+      "start": 50.104,
+      "end": 50.463
+    },
+    {
+      "word": "demais",
+      "start": 50.475,
+      "end": 50.914
+    },
+    {
+      "word": "e",
+      "start": 51.215,
+      "end": 51.262
+    },
+    {
+      "word": "a",
+      "start": 51.273,
+      "end": 51.331
+    },
+    {
+      "word": "batida",
+      "start": 51.343,
+      "end": 51.713
+    },
+    {
+      "word": "do",
+      "start": 51.725,
+      "end": 51.817
+    },
+    {
+      "word": "DJ",
+      "start": 51.829,
+      "end": 52.095
+    },
+    {
+      "word": "não",
+      "start": 52.106,
+      "end": 52.269
+    },
+    {
+      "word": "encaixava",
+      "start": 52.28,
+      "end": 52.766
+    },
+    {
+      "word": "fácil",
+      "start": 52.778,
+      "end": 53.183
+    },
+    {
+      "word": "Em",
+      "start": 53.981,
+      "end": 54.167
+    },
+    {
+      "word": "vez",
+      "start": 54.178,
+      "end": 54.456
+    },
+    {
+      "word": "de",
+      "start": 54.468,
+      "end": 54.549
+    },
+    {
+      "word": "desistir",
+      "start": 54.56,
+      "end": 55.116
+    },
+    {
+      "word": "eles",
+      "start": 55.37,
+      "end": 55.556
+    },
+    {
+      "word": "conversaram",
+      "start": 55.567,
+      "end": 56.273
+    },
+    {
+      "word": "O",
+      "start": 57.072,
+      "end": 57.176
+    },
+    {
+      "word": "baixista",
+      "start": 57.188,
+      "end": 57.72
+    },
+    {
+      "word": "segurou",
+      "start": 57.731,
+      "end": 58.079
+    },
+    {
+      "word": "o",
+      "start": 58.09,
+      "end": 58.137
+    },
+    {
+      "word": "groove",
+      "start": 58.148,
+      "end": 58.472
+    },
+    {
+      "word": "o",
+      "start": 58.75,
+      "end": 58.819
+    },
+    {
+      "word": "guitarrista",
+      "start": 58.831,
+      "end": 59.421
+    },
+    {
+      "word": "abriu",
+      "start": 59.433,
+      "end": 59.676
+    },
+    {
+      "word": "mais",
+      "start": 59.688,
+      "end": 59.884
+    },
+    {
+      "word": "espaço",
+      "start": 59.896,
+      "end": 60.463
+    },
+    {
+      "word": "e",
+      "start": 60.729,
+      "end": 60.822
+    },
+    {
+      "word": "o",
+      "start": 60.833,
+      "end": 60.88
+    },
+    {
+      "word": "DJ",
+      "start": 60.891,
+      "end": 61.134
+    },
+    {
+      "word": "simplificou",
+      "start": 61.146,
+      "end": 61.794
+    },
+    {
+      "word": "a",
+      "start": 61.806,
+      "end": 61.852
+    },
+    {
+      "word": "batida",
+      "start": 61.863,
+      "end": 62.338
+    },
+    {
+      "word": "No",
+      "start": 63.137,
+      "end": 63.252
+    },
+    {
+      "word": "ensaio",
+      "start": 63.264,
+      "end": 63.669
+    },
+    {
+      "word": "seguinte",
+      "start": 63.681,
+      "end": 64.178
+    },
+    {
+      "word": "a",
+      "start": 64.363,
+      "end": 64.433
+    },
+    {
+      "word": "música",
+      "start": 64.444,
+      "end": 64.861
+    },
+    {
+      "word": "começou",
+      "start": 64.873,
+      "end": 65.289
+    },
+    {
+      "word": "a",
+      "start": 65.301,
+      "end": 65.336
+    },
+    {
+      "word": "respirar",
+      "start": 65.347,
+      "end": 65.868
+    },
+    {
+      "word": "Cada",
+      "start": 66.667,
+      "end": 66.933
+    },
+    {
+      "word": "um",
+      "start": 66.944,
+      "end": 67.095
+    },
+    {
+      "word": "tinha",
+      "start": 67.106,
+      "end": 67.338
+    },
+    {
+      "word": "seu",
+      "start": 67.35,
+      "end": 67.5
+    },
+    {
+      "word": "lugar",
+      "start": 67.512,
+      "end": 67.859
+    },
+    {
+      "word": "sem",
+      "start": 68.148,
+      "end": 68.333
+    },
+    {
+      "word": "precisar",
+      "start": 68.345,
+      "end": 68.819
+    },
+    {
+      "word": "atropelar",
+      "start": 68.831,
+      "end": 69.329
+    },
+    {
+      "word": "o",
+      "start": 69.34,
+      "end": 69.421
+    },
+    {
+      "word": "outro",
+      "start": 69.433,
+      "end": 69.78
+    },
+    {
+      "word": "Depois",
+      "start": 70.579,
+      "end": 71.019
+    },
+    {
+      "word": "de",
+      "start": 71.03,
+      "end": 71.088
+    },
+    {
+      "word": "algumas",
+      "start": 71.1,
+      "end": 71.4
+    },
+    {
+      "word": "semanas",
+      "start": 71.412,
+      "end": 71.91
+    },
+    {
+      "word": "eles",
+      "start": 72.13,
+      "end": 72.292
+    },
+    {
+      "word": "marcaram",
+      "start": 72.303,
+      "end": 72.778
+    },
+    {
+      "word": "uma",
+      "start": 72.789,
+      "end": 72.882
+    },
+    {
+      "word": "apresentação",
+      "start": 72.894,
+      "end": 73.495
+    },
+    {
+      "word": "pequena",
+      "start": 73.507,
+      "end": 73.9
+    },
+    {
+      "word": "num",
+      "start": 73.912,
+      "end": 74.051
+    },
+    {
+      "word": "evento",
+      "start": 74.062,
+      "end": 74.41
+    },
+    {
+      "word": "local",
+      "start": 74.421,
+      "end": 74.803
+    },
+    {
+      "word": "só",
+      "start": 75.069,
+      "end": 75.231
+    },
+    {
+      "word": "pra",
+      "start": 75.243,
+      "end": 75.405
+    },
+    {
+      "word": "testar",
+      "start": 75.417,
+      "end": 75.741
+    },
+    {
+      "word": "a",
+      "start": 75.752,
+      "end": 75.822
+    },
+    {
+      "word": "ideia",
+      "start": 75.833,
+      "end": 76.111
+    },
+    {
+      "word": "ao",
+      "start": 76.123,
+      "end": 76.238
+    },
+    {
+      "word": "vivo",
+      "start": 76.25,
+      "end": 76.597
+    },
+    {
+      "word": "Não",
+      "start": 77.396,
+      "end": 77.674
+    },
+    {
+      "word": "era",
+      "start": 77.685,
+      "end": 77.847
+    },
+    {
+      "word": "a",
+      "start": 77.859,
+      "end": 77.882
+    },
+    {
+      "word": "banda",
+      "start": 77.894,
+      "end": 78.206
+    },
+    {
+      "word": "perfeita",
+      "start": 78.218,
+      "end": 78.727
+    },
+    {
+      "word": "Mas",
+      "start": 79.525,
+      "end": 79.734
+    },
+    {
+      "word": "era",
+      "start": 79.745,
+      "end": 80.058
+    },
+    {
+      "word": "real",
+      "start": 80.069,
+      "end": 80.405
+    },
+    {
+      "word": "feita",
+      "start": 80.66,
+      "end": 80.926
+    },
+    {
+      "word": "de",
+      "start": 80.938,
+      "end": 81.019
+    },
+    {
+      "word": "reencontro",
+      "start": 81.03,
+      "end": 81.609
+    },
+    {
+      "word": "ajuste",
+      "start": 81.759,
+      "end": 82.234
+    },
+    {
+      "word": "e",
+      "start": 82.245,
+      "end": 82.257
+    },
+    {
+      "word": "vontade",
+      "start": 82.269,
+      "end": 82.731
+    },
+    {
+      "word": "de",
+      "start": 82.743,
+      "end": 82.836
+    },
+    {
+      "word": "tocar",
+      "start": 82.847,
+      "end": 83.171
+    },
+    {
+      "word": "junto",
+      "start": 83.183,
+      "end": 83.553
+    },
+    {
+      "word": "Você",
+      "start": 84.352,
+      "end": 84.618
+    },
+    {
+      "word": "já",
+      "start": 84.63,
+      "end": 84.745
+    },
+    {
+      "word": "montou",
+      "start": 84.757,
+      "end": 85.093
+    },
+    {
+      "word": "uma",
+      "start": 85.104,
+      "end": 85.266
+    },
+    {
+      "word": "banda",
+      "start": 85.278,
+      "end": 85.602
+    },
+    {
+      "word": "com",
+      "start": 85.613,
+      "end": 85.752
+    },
+    {
+      "word": "amigos",
+      "start": 85.764,
+      "end": 86.262
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g id="bass">
+    
+    <g id="bass-body">
+      <path d="M166 286 C146 278 128 290 125 312 C122 330 134 348 140 364 C120 378 108 404 112 438 C116 474 148 494 200 494 C252 494 284 474 288 438 C292 404 280 378 260 364 C266 348 278 330 275 312 C272 290 254 278 234 286 C222 291 215 302 212 312 L188 312 C185 302 178 291 166 286 Z" fill="#242933" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      
+      <path d="M130 436 C134 464 160 480 200 480 C240 480 266 464 270 436 C272 412 260 392 246 380 L252 392 C262 406 264 420 262 436 C258 458 236 470 200 470 C164 470 142 458 138 436 Z" fill="#191D24" opacity="0.65" />
+      
+      <path d="M180 324 L220 324 C228 344 240 366 250 386 C258 402 254 428 238 444 L162 444 C146 428 142 402 150 386 C160 366 172 344 180 324 Z" fill="#E8E4DC" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="bass-neck">
+      <path d="M187 104 L213 104 L217 324 L183 324 Z" fill="#C99663" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M189 106 L211 106 L214 322 L186 322 Z" fill="#2E2520" stroke="#241A16" stroke-width="3" stroke-linejoin="round" />
+      
+      <g id="bass-frets" stroke="#A8A8B0" stroke-width="2" stroke-linecap="round">
+        <line x1="189" y1="124" x2="211" y2="124" />
+        <line x1="189" y1="146" x2="211" y2="146" />
+        <line x1="189" y1="168" x2="211" y2="168" />
+        <line x1="188" y1="190" x2="212" y2="190" />
+        <line x1="188" y1="212" x2="212" y2="212" />
+        <line x1="188" y1="234" x2="212" y2="234" />
+        <line x1="187" y1="256" x2="213" y2="256" />
+        <line x1="187" y1="278" x2="213" y2="278" />
+        <line x1="186" y1="300" x2="214" y2="300" />
+      </g>
+      
+      <g id="bass-inlays" fill="#EAE6DF">
+        <circle cx="200" cy="157" r="2.6" />
+        <circle cx="200" cy="201" r="2.6" />
+        <circle cx="200" cy="245" r="2.6" />
+        <circle cx="194" cy="289" r="2.3" />
+        <circle cx="206" cy="289" r="2.3" />
+      </g>
+    </g>
+
+    
+    <g id="bass-headstock">
+      <g fill="#D0D3D8" stroke="#241A16" stroke-width="3">
+        <circle cx="176" cy="86" r="4.5" />
+        <circle cx="176" cy="66" r="4.5" />
+        <circle cx="224" cy="86" r="4.5" />
+        <circle cx="224" cy="66" r="4.5" />
+      </g>
+      <path d="M187 104 L181 84 L181 48 L200 38 L219 48 L219 84 L213 104 Z" fill="#242933" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      <rect x="187" y="102" width="26" height="5" rx="1.5" fill="#F4F1EA" stroke="#241A16" stroke-width="2.5" />
+    </g>
+
+    
+    <g id="bass-hardware">
+      <rect x="176" y="346" width="22" height="14" rx="2.5" fill="#232326" stroke="#241A16" stroke-width="3.5" />
+      <rect x="202" y="362" width="22" height="14" rx="2.5" fill="#232326" stroke="#241A16" stroke-width="3.5" />
+      <rect x="174" y="422" width="52" height="14" rx="2.5" fill="#D0D3D8" stroke="#241A16" stroke-width="3.5" />
+      <circle cx="244" cy="428" r="7" fill="#D0D3D8" stroke="#241A16" stroke-width="3" />
+      <circle cx="236" cy="450" r="7" fill="#D0D3D8" stroke="#241A16" stroke-width="3" />
+    </g>
+
+    
+    <g id="bass-strings" stroke="#E2E4E8" stroke-width="2" opacity="0.95">
+      <line x1="191" y1="104" x2="184" y2="422" />
+      <line x1="197" y1="104" x2="195" y2="422" />
+      <line x1="203" y1="104" x2="205" y2="422" />
+      <line x1="209" y1="104" x2="216" y2="422" />
+    </g>
+  </g>
+</svg>

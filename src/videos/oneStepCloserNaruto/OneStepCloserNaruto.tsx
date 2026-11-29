@@ -10,6 +10,7 @@ import { LensBlur } from "../jimi3d/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH } from "../jimi3d/grade";
 import { MaleBaseCharacter, type MouthShape } from "../../characters/base/MaleBaseCharacter";
 import { useSvgTexture } from "../../characters/base/useSvgTexture";
+import { MikeRefSvg } from "./MikeRefSvg";
 
 export const OSCN_FPS = 30;
 export const OSCN_DUR = 59.537;
@@ -112,38 +113,42 @@ const CharacterCard: React.FC<{
   const eyeOpen = frame % 90 > 84 && frame % 90 < 89 ? 0.08 : 1;
   const mouthShape: MouthShape = talking ? talkMouth(frame, kind === "chester" ? 0.85 : 0.68) : mood === "smile" ? "smile" : mood === "sing" ? "open" : mood === "sad" ? "sad" : "neutral";
 
-  const colors =
-    kind === "chester"
-      ? { skin: "#F0C29A", hair: "#E7C24A", hairDark: "#B8921A", hairHighlight: "#FFF176", shirt: "#1E1E22", shorts: "#4A5568", goatee: "#B8921A" }
-      : kind === "mike"
-        ? { skin: "#EFC39B", hair: "#2B2118", hairDark: "#1A130E", shirt: "#3B4A66", shorts: "#2D3748", cap: "#B91C1C", capDetail: "#7F1D1D", hairHighlight: "#4A3A2E" }
-        : kind === "producer"
-          ? { skin: "#D8AE84", hair: "#4B5563", hairDark: "#374151", shirt: "#374151", shorts: "#1F2937", hairHighlight: "#9CA3AF" }
-          : { skin: "#E8BE93", hair: "#2F3A2E", hairDark: "#1E261D", hairHighlight: "#7BA17A", shirt: "#3F5A4A", shorts: "#374151", goatee: "#2F3A2E" };
-
-  const hairVariant = kind === "chester" ? "spiky" : kind === "kid" ? "spiky" : "short";
-
   const tex = useSvgTexture(
-    <MaleBaseCharacter
-      width={512}
-      height={768}
-      hairVariant={hairVariant as any}
-      headAccessory={cap ? "cap" : "none"}
-      goatee={kind === "chester" || kind === "mike"}
-      tattoos={kind === "chester"}
-      colors={colors as any}
-      pose={{
-        bodyY: bob,
-        headY: bob * 0.35,
-        armLeftRotate: armSwing,
-        armRightRotate: -armSwing,
-        legLeftRotate: legSwing,
-        legRightRotate: -legSwing,
-        eyeOpen,
-        mouthShape,
-      }}
-    />,
-    [kind, Math.round(frame / 2), talking, mood, walk, cap],
+    kind === "mike" ? (
+      <MikeRefSvg bodyY={bob} width={512} height={768} />
+    ) : (
+      (() => {
+        const colors =
+          kind === "chester"
+            ? { skin: "#F0C29A", hair: "#E7C24A", hairDark: "#B8921A", hairHighlight: "#FFF176", shirt: "#1E1E22", shorts: "#4A5568", goatee: "#B8921A" }
+            : kind === "producer"
+              ? { skin: "#D8AE84", hair: "#4B5563", hairDark: "#374151", shirt: "#374151", shorts: "#1F2937", hairHighlight: "#9CA3AF" }
+              : { skin: "#E8BE93", hair: "#2F3A2E", hairDark: "#1E261D", hairHighlight: "#7BA17A", shirt: "#3F5A4A", shorts: "#374151", goatee: "#2F3A2E" };
+        const hairVariant = kind === "chester" ? "spiky" : "spiky";
+        return (
+          <MaleBaseCharacter
+            width={512}
+            height={768}
+            hairVariant={hairVariant as any}
+            headAccessory={cap ? "cap" : "none"}
+            goatee={kind === "chester"}
+            tattoos={kind === "chester"}
+            colors={colors as any}
+            pose={{
+              bodyY: bob,
+              headY: bob * 0.35,
+              armLeftRotate: armSwing,
+              armRightRotate: -armSwing,
+              legLeftRotate: legSwing,
+              legRightRotate: -legSwing,
+              eyeOpen,
+              mouthShape,
+            }}
+          />
+        );
+      })()
+    ),
+    [kind, Math.round(frame / 2), talking, mood, walk, cap, bob, armSwing, legSwing, eyeOpen, mouthShape],
     512,
     768,
   );

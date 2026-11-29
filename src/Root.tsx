@@ -8,6 +8,10 @@ import { Jimi3DShort, JIMI3D_DURATION } from "./videos/jimi3d/Jimi3D";
 import { GatoBanheiro, GATO_FRAMES, GATO_FPS } from "./videos/gatoBanheiro/GatoBanheiro";
 import { QueenStadium, QUEEN_FRAMES, QUEEN_FPS } from "./videos/queenStadium/QueenStadium";
 import { LinkinParkAnthem, LP_FRAMES, LP_FPS } from "./videos/linkinParkAnthem/LinkinParkAnthem";
+import { LinkinParkAnthemV2Svg, LPAV2_FPS, LPAV2_FRAMES } from "./videos/linkinParkAnthemV2Svg/LinkinParkAnthemV2Svg";
+import { LinkinParkDirecaoSeria, LPDS_FPS, LPDS_FRAMES } from "./videos/linkinParkDirecaoSeria/LinkinParkDirecaoSeria";
+import { LinkinParkInTheEndChorus, LPITE_FPS, LPITE_FRAMES } from "./videos/linkinParkInTheEndChorus/LinkinParkInTheEndChorus";
+import { MulekeDeVila, MULEKE_FPS, MULEKE_FRAMES } from "./videos/mulekeDeVila/MulekeDeVila";
 import { LinkinParkCrawling, CRAWL_FRAMES, CRAWL_FPS } from "./videos/linkinParkCrawling/LinkinParkCrawling";
 import { LinkinParkJayz, JAYZ_FRAMES, JAYZ_FPS } from "./videos/linkinParkJayz/LinkinParkJayz";
 import { ChesterCrawling, CHESTER_CRAWL_FRAMES, CHESTER_CRAWL_FPS } from "./videos/chesterCrawling/ChesterCrawling";
@@ -470,6 +474,38 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="LinkinParkAnthemV2SvgShort"
+        component={LinkinParkAnthemV2Svg}
+        fps={LPAV2_FPS}
+        durationInFrames={LPAV2_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinkinParkDirecaoSeriaShort"
+        component={LinkinParkDirecaoSeria}
+        fps={LPDS_FPS}
+        durationInFrames={LPDS_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinkinParkInTheEndChorusShort"
+        component={LinkinParkInTheEndChorus}
+        fps={LPITE_FPS}
+        durationInFrames={LPITE_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MulekeDeVilaShort"
+        component={MulekeDeVila}
+        fps={MULEKE_FPS}
+        durationInFrames={MULEKE_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="QueenStadiumShort"
         component={QueenStadium}
         fps={QUEEN_FPS}
@@ -544,5 +580,6 @@ export const RemotionRoot: React.FC = () => {
     </>
   );
 };
+
 
 

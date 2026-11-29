@@ -1,0 +1,490 @@
+{
+  "language": "pt-BR",
+  "duration": 45.0,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 5.799,
+      "text": "Primeira banda de rock a bater 1 bilhão de views no YouTube... e o hit foi de um filme!"
+    },
+    {
+      "start": 6.03,
+      "end": 11.366,
+      "text": "Curte, segue e compartilha agora para me ajudar a trazer mais curiosidades assim!"
+    },
+    {
+      "start": 11.632,
+      "end": 17.627,
+      "text": "Em 2009, o Linkin Park virou a primeira banda de rock a alcançar mais de um bilhão de acessos no YouTube."
+    },
+    {
+      "start": 17.639,
+      "end": 23.831,
+      "text": "O marco veio com New Divide, single da trilha sonora de Transformers: A Vingança dos Derrotados."
+    },
+    {
+      "start": 23.843,
+      "end": 30.671,
+      "text": "O som pesado e direto explodiu junto com o filme, e o clipe entrou para a história do rock no YouTube. Valeu por assistir!"
+    }
+  ],
+  "words": [
+    {
+      "word": "Primeira",
+      "start": 0.096,
+      "end": 0.49
+    },
+    {
+      "word": "banda",
+      "start": 0.501,
+      "end": 0.825
+    },
+    {
+      "word": "de",
+      "start": 0.837,
+      "end": 0.93
+    },
+    {
+      "word": "rock",
+      "start": 0.941,
+      "end": 1.254
+    },
+    {
+      "word": "a",
+      "start": 1.265,
+      "end": 1.288
+    },
+    {
+      "word": "bater",
+      "start": 1.3,
+      "end": 1.566
+    },
+    {
+      "word": "1 bilhão",
+      "start": 1.578,
+      "end": 1.994
+    },
+    {
+      "word": "de",
+      "start": 2.006,
+      "end": 2.087
+    },
+    {
+      "word": "views",
+      "start": 2.099,
+      "end": 2.342
+    },
+    {
+      "word": "no",
+      "start": 2.353,
+      "end": 2.423
+    },
+    {
+      "word": "YouTube",
+      "start": 2.434,
+      "end": 2.932
+    },
+    {
+      "word": "e",
+      "start": 3.221,
+      "end": 3.325
+    },
+    {
+      "word": "o",
+      "start": 3.337,
+      "end": 3.418
+    },
+    {
+      "word": "hit",
+      "start": 3.43,
+      "end": 3.742
+    },
+    {
+      "word": "foi",
+      "start": 3.754,
+      "end": 3.985
+    },
+    {
+      "word": "de",
+      "start": 3.997,
+      "end": 4.089
+    },
+    {
+      "word": "um",
+      "start": 4.101,
+      "end": 4.205
+    },
+    {
+      "word": "filme",
+      "start": 4.217,
+      "end": 4.599
+    },
+    {
+      "word": "Curte",
+      "start": 5.394,
+      "end": 5.799
+    },
+    {
+      "word": "segue",
+      "start": 6.03,
+      "end": 6.331
+    },
+    {
+      "word": "e",
+      "start": 6.343,
+      "end": 6.366
+    },
+    {
+      "word": "compartilha",
+      "start": 6.377,
+      "end": 6.898
+    },
+    {
+      "word": "agora",
+      "start": 6.91,
+      "end": 7.234
+    },
+    {
+      "word": "para",
+      "start": 7.245,
+      "end": 7.407
+    },
+    {
+      "word": "me",
+      "start": 7.419,
+      "end": 7.488
+    },
+    {
+      "word": "ajudar",
+      "start": 7.5,
+      "end": 7.812
+    },
+    {
+      "word": "a",
+      "start": 7.824,
+      "end": 7.87
+    },
+    {
+      "word": "trazer",
+      "start": 7.882,
+      "end": 8.183
+    },
+    {
+      "word": "mais",
+      "start": 8.194,
+      "end": 8.553
+    },
+    {
+      "word": "curiosidades",
+      "start": 8.565,
+      "end": 9.259
+    },
+    {
+      "word": "assim",
+      "start": 9.271,
+      "end": 9.699
+    },
+    {
+      "word": "Em 2009",
+      "start": 10.498,
+      "end": 11.366
+    },
+    {
+      "word": "o",
+      "start": 11.632,
+      "end": 11.701
+    },
+    {
+      "word": "Linkin",
+      "start": 11.713,
+      "end": 12.049
+    },
+    {
+      "word": "Park",
+      "start": 12.06,
+      "end": 12.419
+    },
+    {
+      "word": "virou",
+      "start": 12.431,
+      "end": 12.674
+    },
+    {
+      "word": "a",
+      "start": 12.685,
+      "end": 12.743
+    },
+    {
+      "word": "primeira",
+      "start": 12.755,
+      "end": 13.056
+    },
+    {
+      "word": "banda",
+      "start": 13.067,
+      "end": 13.38
+    },
+    {
+      "word": "de",
+      "start": 13.391,
+      "end": 13.484
+    },
+    {
+      "word": "rock",
+      "start": 13.495,
+      "end": 13.808
+    },
+    {
+      "word": "a",
+      "start": 13.819,
+      "end": 13.831
+    },
+    {
+      "word": "alcançar",
+      "start": 13.843,
+      "end": 14.363
+    },
+    {
+      "word": "mais",
+      "start": 14.375,
+      "end": 14.641
+    },
+    {
+      "word": "de",
+      "start": 14.653,
+      "end": 14.722
+    },
+    {
+      "word": "um",
+      "start": 14.734,
+      "end": 14.803
+    },
+    {
+      "word": "bilhão",
+      "start": 14.815,
+      "end": 15.185
+    },
+    {
+      "word": "de",
+      "start": 15.197,
+      "end": 15.278
+    },
+    {
+      "word": "acessos",
+      "start": 15.289,
+      "end": 15.787
+    },
+    {
+      "word": "no",
+      "start": 15.799,
+      "end": 15.868
+    },
+    {
+      "word": "YouTube",
+      "start": 15.88,
+      "end": 16.354
+    },
+    {
+      "word": "O",
+      "start": 17.153,
+      "end": 17.245
+    },
+    {
+      "word": "marco",
+      "start": 17.257,
+      "end": 17.627
+    },
+    {
+      "word": "veio",
+      "start": 17.639,
+      "end": 17.917
+    },
+    {
+      "word": "com",
+      "start": 17.928,
+      "end": 18.09
+    },
+    {
+      "word": "New",
+      "start": 18.102,
+      "end": 18.264
+    },
+    {
+      "word": "Divide",
+      "start": 18.275,
+      "end": 18.681
+    },
+    {
+      "word": "single",
+      "start": 18.958,
+      "end": 19.34
+    },
+    {
+      "word": "da",
+      "start": 19.352,
+      "end": 19.479
+    },
+    {
+      "word": "trilha",
+      "start": 19.491,
+      "end": 19.757
+    },
+    {
+      "word": "sonora",
+      "start": 19.768,
+      "end": 20.162
+    },
+    {
+      "word": "de",
+      "start": 20.174,
+      "end": 20.266
+    },
+    {
+      "word": "Transformers",
+      "start": 20.278,
+      "end": 20.937
+    },
+    {
+      "word": "A",
+      "start": 21.227,
+      "end": 21.308
+    },
+    {
+      "word": "Vingança",
+      "start": 21.319,
+      "end": 21.84
+    },
+    {
+      "word": "dos",
+      "start": 21.852,
+      "end": 21.991
+    },
+    {
+      "word": "Derrotados",
+      "start": 22.002,
+      "end": 22.674
+    },
+    {
+      "word": "O",
+      "start": 23.472,
+      "end": 23.576
+    },
+    {
+      "word": "som",
+      "start": 23.588,
+      "end": 23.831
+    },
+    {
+      "word": "pesado",
+      "start": 23.843,
+      "end": 24.282
+    },
+    {
+      "word": "e",
+      "start": 24.294,
+      "end": 24.317
+    },
+    {
+      "word": "direto",
+      "start": 24.329,
+      "end": 24.664
+    },
+    {
+      "word": "explodiu",
+      "start": 24.676,
+      "end": 25.116
+    },
+    {
+      "word": "junto",
+      "start": 25.127,
+      "end": 25.428
+    },
+    {
+      "word": "com",
+      "start": 25.44,
+      "end": 25.625
+    },
+    {
+      "word": "o",
+      "start": 25.637,
+      "end": 25.671
+    },
+    {
+      "word": "filme",
+      "start": 25.683,
+      "end": 26.042
+    },
+    {
+      "word": "e",
+      "start": 26.331,
+      "end": 26.447
+    },
+    {
+      "word": "o",
+      "start": 26.458,
+      "end": 26.516
+    },
+    {
+      "word": "clipe",
+      "start": 26.528,
+      "end": 26.829
+    },
+    {
+      "word": "entrou",
+      "start": 26.84,
+      "end": 27.118
+    },
+    {
+      "word": "para",
+      "start": 27.13,
+      "end": 27.292
+    },
+    {
+      "word": "a",
+      "start": 27.303,
+      "end": 27.315
+    },
+    {
+      "word": "história",
+      "start": 27.326,
+      "end": 27.708
+    },
+    {
+      "word": "do",
+      "start": 27.72,
+      "end": 27.836
+    },
+    {
+      "word": "rock",
+      "start": 27.847,
+      "end": 28.148
+    },
+    {
+      "word": "no",
+      "start": 28.16,
+      "end": 28.241
+    },
+    {
+      "word": "YouTube",
+      "start": 28.252,
+      "end": 28.738
+    },
+    {
+      "word": "Valeu",
+      "start": 29.537,
+      "end": 30.0
+    },
+    {
+      "word": "por",
+      "start": 30.012,
+      "end": 30.127
+    },
+    {
+      "word": "assistir",
+      "start": 30.139,
+      "end": 30.671
+    }
+  ]
+}

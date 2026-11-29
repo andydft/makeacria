@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <g id="stage">
+    
+    <g id="stage-backdrop">
+      <rect x="44" y="106" width="312" height="236" rx="10" fill="#22252B" stroke="#241A16" stroke-width="4.5" />
+      
+      <rect x="62" y="122" width="64" height="204" rx="6" fill="#2B2F37" stroke="#241A16" stroke-width="3" />
+      <rect x="136" y="122" width="128" height="204" rx="6" fill="#272B33" stroke="#241A16" stroke-width="3" />
+      <rect x="274" y="122" width="64" height="204" rx="6" fill="#2B2F37" stroke="#241A16" stroke-width="3" />
+      
+      <polygon points="200,152 232,216 200,280 168,216" fill="none" stroke="#454B57" stroke-width="4" stroke-linejoin="round" />
+      <circle cx="200" cy="216" r="18" fill="none" stroke="#5A6170" stroke-width="3" />
+    </g>
+
+    
+    <g id="stage-rigging">
+      <rect x="30" y="76" width="340" height="16" rx="4" fill="#3C414B" stroke="#241A16" stroke-width="4" />
+      <line x1="56" y1="92" x2="56" y2="342" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="344" y1="92" x2="344" y2="342" stroke="#241A16" stroke-width="4.5" stroke-linecap="round" />
+
+      
+      <g id="stage-lights">
+        <path d="M88 92 L108 118 L76 118 Z" fill="#32363E" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+        <circle cx="92" cy="120" r="6" fill="#4DA6FF" stroke="#241A16" stroke-width="2.5" />
+
+        <path d="M192 92 L212 118 L180 118 Z" fill="#32363E" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+        <circle cx="196" cy="120" r="6" fill="#FFD447" stroke="#241A16" stroke-width="2.5" />
+
+        <path d="M296 92 L316 118 L284 118 Z" fill="#32363E" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+        <circle cx="300" cy="120" r="6" fill="#FF5A5F" stroke="#241A16" stroke-width="2.5" />
+      </g>
+    </g>
+
+    
+    <g id="stage-light-beams" opacity="0.2">
+      <polygon points="86,124 98,124 148,342 48,342" fill="#4DA6FF" />
+      <polygon points="190,124 202,124 266,342 134,342" fill="#FFD447" />
+      <polygon points="294,124 306,124 352,342 252,342" fill="#FF5A5F" />
+    </g>
+
+    
+    <g id="stage-speakers">
+      
+      <rect x="22" y="218" width="38" height="124" rx="6" fill="#25282E" stroke="#241A16" stroke-width="4" />
+      <circle cx="41" cy="252" r="11" fill="#1A1C20" stroke="#241A16" stroke-width="3" />
+      <circle cx="41" cy="296" r="14" fill="#1A1C20" stroke="#241A16" stroke-width="3" />
+      
+      <rect x="340" y="218" width="38" height="124" rx="6" fill="#25282E" stroke="#241A16" stroke-width="4" />
+      <circle cx="359" cy="252" r="11" fill="#1A1C20" stroke="#241A16" stroke-width="3" />
+      <circle cx="359" cy="296" r="14" fill="#1A1C20" stroke="#241A16" stroke-width="3" />
+    </g>
+
+    
+    <g id="stage-platform">
+      
+      <polygon points="44,342 356,342 384,386 16,386" fill="#4A4F59" stroke="#241A16" stroke-width="4.5" stroke-linejoin="round" />
+      
+      <line x1="74" y1="362" x2="326" y2="362" stroke="#666D7A" stroke-width="3" stroke-linecap="round" />
+
+      
+      <g id="stage-monitors">
+        <polygon points="78,334 128,334 135,354 71,354" fill="#23252A" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+        <line x1="86" y1="344" x2="122" y2="344" stroke="#5A6170" stroke-width="2.5" stroke-linecap="round" />
+
+        <polygon points="272,334 322,334 329,354 265,354" fill="#23252A" stroke="#241A16" stroke-width="3.5" stroke-linejoin="round" />
+        <line x1="278" y1="344" x2="314" y2="344" stroke="#5A6170" stroke-width="2.5" stroke-linecap="round" />
+      </g>
+
+      
+      <rect x="16" y="386" width="368" height="46" rx="5" fill="#282B31" stroke="#241A16" stroke-width="4.5" />
+      
+      <rect x="24" y="394" width="352" height="8" rx="3" fill="#3B404A" stroke="#241A16" stroke-width="2.5" />
+    </g>
+  </g>
+</svg>

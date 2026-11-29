@@ -1,0 +1,350 @@
+{
+  "language": "pt-BR",
+  "duration": 45.0,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 5.278,
+      "text": "Comecei com um terreno vazio... e em 7 dias fiz isso virar uma fazenda."
+    },
+    {
+      "start": 5.289,
+      "end": 10.579,
+      "text": "Primeiro dia: limpei o mato, plantei as primeiras sementes e torci pra dar certo."
+    },
+    {
+      "start": 10.59,
+      "end": 15.683,
+      "text": "Dia 3: a colheita veio, comprei cerca e comecei a organizar o espaço."
+    },
+    {
+      "start": 15.694,
+      "end": 20.88,
+      "text": "Dia 7: celeiro pronto, galinhas chegando... e o lugar já tinha vida."
+    },
+    {
+      "start": 20.891,
+      "end": 24.977,
+      "text": "Você começaria por onde? Comenta e segue pra mais histórias assim!"
+    }
+  ],
+  "words": [
+    {
+      "word": "Comecei",
+      "start": 0.096,
+      "end": 0.606
+    },
+    {
+      "word": "com",
+      "start": 0.617,
+      "end": 0.744
+    },
+    {
+      "word": "um",
+      "start": 0.756,
+      "end": 0.837
+    },
+    {
+      "word": "terreno",
+      "start": 0.849,
+      "end": 1.184
+    },
+    {
+      "word": "vazio",
+      "start": 1.196,
+      "end": 1.647
+    },
+    {
+      "word": "e",
+      "start": 1.89,
+      "end": 1.948
+    },
+    {
+      "word": "em",
+      "start": 1.96,
+      "end": 2.064
+    },
+    {
+      "word": "7 dias",
+      "start": 2.075,
+      "end": 2.712
+    },
+    {
+      "word": "fiz",
+      "start": 2.724,
+      "end": 2.862
+    },
+    {
+      "word": "isso",
+      "start": 2.874,
+      "end": 3.163
+    },
+    {
+      "word": "virar",
+      "start": 3.175,
+      "end": 3.441
+    },
+    {
+      "word": "uma",
+      "start": 3.453,
+      "end": 3.592
+    },
+    {
+      "word": "fazenda",
+      "start": 3.603,
+      "end": 4.089
+    },
+    {
+      "word": "Primeiro",
+      "start": 4.884,
+      "end": 5.278
+    },
+    {
+      "word": "dia",
+      "start": 5.289,
+      "end": 5.567
+    },
+    {
+      "word": "limpei",
+      "start": 5.822,
+      "end": 6.169
+    },
+    {
+      "word": "o",
+      "start": 6.181,
+      "end": 6.227
+    },
+    {
+      "word": "mato",
+      "start": 6.238,
+      "end": 6.574
+    },
+    {
+      "word": "plantei",
+      "start": 6.794,
+      "end": 7.188
+    },
+    {
+      "word": "as",
+      "start": 7.199,
+      "end": 7.303
+    },
+    {
+      "word": "primeiras",
+      "start": 7.315,
+      "end": 7.708
+    },
+    {
+      "word": "sementes",
+      "start": 7.72,
+      "end": 8.16
+    },
+    {
+      "word": "e",
+      "start": 8.171,
+      "end": 8.31
+    },
+    {
+      "word": "torci",
+      "start": 8.322,
+      "end": 8.681
+    },
+    {
+      "word": "pra",
+      "start": 8.692,
+      "end": 8.854
+    },
+    {
+      "word": "dar",
+      "start": 8.866,
+      "end": 9.005
+    },
+    {
+      "word": "certo",
+      "start": 9.016,
+      "end": 9.491
+    },
+    {
+      "word": "Dia",
+      "start": 10.289,
+      "end": 10.579
+    },
+    {
+      "word": "3",
+      "start": 10.59,
+      "end": 10.984
+    },
+    {
+      "word": "a",
+      "start": 11.262,
+      "end": 11.331
+    },
+    {
+      "word": "colheita",
+      "start": 11.343,
+      "end": 11.736
+    },
+    {
+      "word": "veio",
+      "start": 11.748,
+      "end": 12.002
+    },
+    {
+      "word": "comprei",
+      "start": 12.257,
+      "end": 12.65
+    },
+    {
+      "word": "cerca",
+      "start": 12.662,
+      "end": 12.986
+    },
+    {
+      "word": "e",
+      "start": 12.998,
+      "end": 13.044
+    },
+    {
+      "word": "comecei",
+      "start": 13.056,
+      "end": 13.484
+    },
+    {
+      "word": "a",
+      "start": 13.495,
+      "end": 13.553
+    },
+    {
+      "word": "organizar",
+      "start": 13.565,
+      "end": 14.097
+    },
+    {
+      "word": "o",
+      "start": 14.109,
+      "end": 14.143
+    },
+    {
+      "word": "espaço",
+      "start": 14.155,
+      "end": 14.641
+    },
+    {
+      "word": "Dia",
+      "start": 15.44,
+      "end": 15.683
+    },
+    {
+      "word": "7",
+      "start": 15.694,
+      "end": 16.076
+    },
+    {
+      "word": "celeiro",
+      "start": 16.354,
+      "end": 16.748
+    },
+    {
+      "word": "pronto",
+      "start": 16.759,
+      "end": 17.106
+    },
+    {
+      "word": "galinhas",
+      "start": 17.35,
+      "end": 17.778
+    },
+    {
+      "word": "chegando",
+      "start": 17.789,
+      "end": 18.252
+    },
+    {
+      "word": "e",
+      "start": 18.507,
+      "end": 18.611
+    },
+    {
+      "word": "o",
+      "start": 18.623,
+      "end": 18.646
+    },
+    {
+      "word": "lugar",
+      "start": 18.657,
+      "end": 19.005
+    },
+    {
+      "word": "já",
+      "start": 19.016,
+      "end": 19.132
+    },
+    {
+      "word": "tinha",
+      "start": 19.143,
+      "end": 19.444
+    },
+    {
+      "word": "vida",
+      "start": 19.456,
+      "end": 19.757
+    },
+    {
+      "word": "Você",
+      "start": 20.556,
+      "end": 20.88
+    },
+    {
+      "word": "começaria",
+      "start": 20.891,
+      "end": 21.505
+    },
+    {
+      "word": "por",
+      "start": 21.516,
+      "end": 21.678
+    },
+    {
+      "word": "onde",
+      "start": 21.69,
+      "end": 22.002
+    },
+    {
+      "word": "Comenta",
+      "start": 22.801,
+      "end": 23.229
+    },
+    {
+      "word": "e",
+      "start": 23.241,
+      "end": 23.275
+    },
+    {
+      "word": "segue",
+      "start": 23.287,
+      "end": 23.588
+    },
+    {
+      "word": "pra",
+      "start": 23.6,
+      "end": 23.762
+    },
+    {
+      "word": "mais",
+      "start": 23.773,
+      "end": 24.005
+    },
+    {
+      "word": "histórias",
+      "start": 24.016,
+      "end": 24.514
+    },
+    {
+      "word": "assim",
+      "start": 24.525,
+      "end": 24.977
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" fill="none">
+  <!-- ground -->
+  <ellipse cx="200" cy="590" rx="100" ry="12" fill="#0B1020" opacity="0.8"/>
+  <!-- DBGT Baby = Son Goku (GT version): baby, headband, orange gi, restaurants scouter -->
+  <!-- Body: soft white/cream -->
+  <path d="M200 480 C185 460 175 450 175 435 L175 400 C175 385 200 375 225 400 C250 385 280 400 280 435 L280 450 C280 460 270 475 250 470 Z" fill="#FAFAE7"/>
+  <!-- Head -->
+  <path d="M205 420 C205 400 230 390 230 395 L230 395 C230 395 205 385 205 420 Z" fill="#F5DEB3"/>
+  <!-- Headband (black arc) -->
+  <path d="M198 385 C198 355 258 340 258 350 L258 385 C258 370 198 355 198 385 Z" fill="#111111"/>
+  <!-- Hair (GT style): spiky on sides -->
+  <path d="M170 405 L150 435 L165 460 Z" fill="#000000"/>
+  <path d="M230 405 L250 435 L235 460 Z" fill="#000000"/>
+  <!-- Restaurants scouter -->
+  <ellipse cx="215" cy="395" rx="10" ry="8" fill="#F0F4FF" stroke="#2B2B2B" stroke-width="1.5"/>
+  <circle cx="212" cy="393" r="4" fill="#FF2A2A"/>
+  <!-- Arms -->
+  <path d="M170 450 C140 435 125 445 120 475 C115 505 140 510 150 495 Z" fill="#FAFAE7"/>
+  <path d="M230 450 C260 435 275 445 280 475 C285 505 260 510 250 495 Z" fill="#FAFAE7"/>
+  <!-- Legs -->
+  <path d="M175 435 L165 495 L185 505 L190 440 Z" fill="#E5E7EB"/>
+  <path d="M225 435 L235 495 L215 505 L210 440 Z" fill="#E5E7EB"/>
+  <!-- GT orange gi ( shirt) -->
+  <path d="M210 475 C205 455 200 450 200 440 L200 420 C200 415 220 410 220 440 L220 475 Z" fill="#D32F2F"/>
+  <!-- DBGT Baby glow hint -->
+  <path d="M180 480 Q220 465 260 480" fill="none" stroke="#F472B6" stroke-width="3" opacity="0.3"/>
+  <circle cx="190" cy="520" r="6" fill="#F472B6" opacity="0.5"/>
+  <circle cx="205" cy="520" r="6" fill="#F472B6" opacity="0.7"/>
+  <circle cx="220" cy="520" r="6" fill="#F472B6" opacity="0.4"/>
+  <title>Son Goku (GT baby)</title>
+</svg>

@@ -128,7 +128,7 @@ const CameraRig: React.FC<{ frame: number }> = ({ frame }) => {
 
 const Effects: React.FC = () => {
   const { scene, camera } = useThree();
-  const fx = useMemo(() => ({ ink: new InkPass(scene, camera as THREE.PerspectiveCamera, { strength: 0.5, widthNear: 3.3, widthFar: 2.1 }), lens: new LensBlur({ maxCoC: 8, nearScale: 0.7 }), bloom: makeBloom(), tone: new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), grade: new GradeEffect(GRADES.day, GRADE_STRENGTH.day) }), [scene, camera]);
+  const fx = useMemo(() => ({ ink: new InkPass(scene, camera as THREE.PerspectiveCamera, { strength: 0.22, widthNear: 2.2, widthFar: 1.4 }), lens: new LensBlur({ maxCoC: 6, nearScale: 0.5 }), bloom: makeBloom(), tone: new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), grade: new GradeEffect(GRADES.golden, 0.22) }), [scene, camera]);
   return <EffectComposer multisampling={0} frameBufferType={THREE.HalfFloatType} renderPriority={1}>
     <primitive object={fx.ink} dispose={null} /><primitive object={fx.lens.pre} dispose={null} /><primitive object={fx.lens.main} dispose={null} />
     <primitive object={fx.bloom} dispose={null} /><primitive object={fx.tone} dispose={null} /><primitive object={fx.grade} dispose={null} />

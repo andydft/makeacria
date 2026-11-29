@@ -15,20 +15,21 @@ const PX: React.CSSProperties = { imageRendering: "pixelated" };
 
 // ---------- 3D Mike (from provided demo, compacted) ----------
 type SpikeSpec = { pos:[number,number,number]; rot:[number,number,number]; scale:[number,number,number]; variant:"base"|"hi"|"shadow" };
-const MikeChibiSinger: React.FC<{ frame:number; fps:number; pos?:[number,number,number]; scale?:number }> = ({ frame, fps, pos=[0,0,0], scale=1 }) => {
+const MikeChibiSinger: React.FC<{ frame:number; fps:number; pos?:[number,number,number]; scale?:number; mode?:"idle"|"sing"|"sad"|"sit" }> = ({ frame, fps, pos=[0,0,0], scale=1, mode="idle" }) => {
   const t = frame / fps;
   const beat = t * Math.PI * 3.2;
-  const bodyBob = Math.abs(Math.sin(beat)) * 0.042;
-  const bodySway = Math.sin(beat * 0.5 + 0.8) * 0.075;
-  const bodyLean = 0.09 + Math.sin(beat) * 0.03;
-  const headNodX = 0.07 + Math.sin(beat * 2) * 0.09;
-  const headNodY = Math.sin(beat * 0.5 + 0.4) * 0.15;
-  const headRollZ = Math.cos(beat) * 0.055;
-  const rightArmRotX = -0.78 + Math.sin(beat) * 0.13;
-  const rightArmRotZ = -0.2 + Math.cos(beat * 0.5) * 0.07;
-  const leftArmRotX = 0.16 + Math.sin(beat + Math.PI) * 0.26;
-  const leftArmRotZ = 0.27 + Math.cos(beat) * 0.1;
-  const singWave = Math.max(0, Math.sin(t * 7.8 + 0.5)) * 0.55 + Math.max(0, Math.sin(t * 12.5)) * 0.3;
+  const energy = mode==="sing" ? 1 : mode==="sad" ? 0.15 : mode==="sit" ? 0.2 : 0.35;
+  const bodyBob = mode==="sit" ? Math.sin(t*1.2)*0.01 : Math.abs(Math.sin(beat)) * 0.042 * energy;
+  const bodySway = Math.sin(beat * 0.5 + 0.8) * 0.075 * energy;
+  const bodyLean = (mode==="sad"?0.12:0.06) + Math.sin(beat) * 0.03 * energy;
+  const headNodX = (mode==="sad"?0.18:0.05) + Math.sin(beat * 2) * 0.09 * energy;
+  const headNodY = Math.sin(beat * 0.5 + 0.4) * 0.12 * energy;
+  const headRollZ = Math.cos(beat) * 0.04 * energy;
+  const rightArmRotX = (mode==="sit"?-0.5:-0.78) + Math.sin(beat) * 0.13 * energy;
+  const rightArmRotZ = -0.2 + Math.cos(beat * 0.5) * 0.07 * energy;
+  const leftArmRotX = (mode==="sit"?0.1:0.16) + Math.sin(beat + Math.PI) * 0.26 * energy;
+  const leftArmRotZ = 0.27 + Math.cos(beat) * 0.1 * energy;
+  const singWave = mode==="sing" ? Math.max(0, Math.sin(t * 7.8 + 0.5)) * 0.55 + Math.max(0, Math.sin(t * 12.5)) * 0.3 : (mode==="idle"? Math.max(0,Math.sin(t*1.2))*0.08 : 0);
   const mouthScaleY = THREE.MathUtils.clamp(0.28 + singWave * 0.65, 0.28, 0.93);
   const mouthScaleX = THREE.MathUtils.clamp(0.78 + singWave * 0.16, 0.78, 0.94);
   const hairSpikes = useMemo<SpikeSpec[]>(() => {

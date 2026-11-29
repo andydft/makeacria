@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" width="512" height="614" role="img" aria-label="Goku adulto em postura de luta dando soco para a frente em estilo 16-bit pixel-art em SVG puro">
+  <defs>
+    <style>
+      .o { fill: #121014; } /* Contorno */
+
+      /* Cabelo preto espetado do Goku adulto */
+      .h { fill: #191820; }
+      .hl { fill: #3E4554; }
+      .hh { fill: #636D82; }
+
+      /* Pele e sombreamento */
+      .s { fill: #F6C89E; }
+      .sl { fill: #FFE1C4; }
+      .sd { fill: #D49A6E; }
+
+      /* Olhos */
+      .w { fill: #FFFFFF; }
+      .iris { fill: #1E1D24; }
+
+      /* Gi laranja, azul e detalhes */
+      .g { fill: #F26819; }
+      .gl { fill: #FF8E47; }
+      .gd { fill: #B84009; }
+      .b { fill: #1E448A; }
+      .bl { fill: #356AC9; }
+      .bd { fill: #122854; }
+      .y { fill: #EBB838; }
+      .r { fill: #C9242B; }
+    </style>
+  </defs>
+
+  
+  <g id="legs-boots">
+    
+    <rect class="o" x="23" y="68" width="11" height="14" />
+    <rect class="g" x="24" y="69" width="9" height="12" />
+    <rect class="gd" x="24" y="69" width="3" height="12" />
+    <rect class="gl" x="29" y="69" width="3" height="12" />
+
+    
+    <rect class="o" x="21" y="81" width="14" height="7" />
+    <rect class="b" x="22" y="82" width="12" height="4" />
+    <rect class="bd" x="22" y="82" width="3" height="4" />
+    <rect class="bl" x="27" y="82" width="3" height="4" />
+    <rect class="y" x="22" y="86" width="12" height="1" />
+    <rect class="r" x="32" y="86" width="2" height="1" />
+
+    
+    <rect class="o" x="40" y="68" width="12" height="14" />
+    <rect class="g" x="41" y="69" width="10" height="12" />
+    <rect class="gl" x="42" y="69" width="4" height="12" />
+    <rect class="gd" x="49" y="69" width="2" height="12" />
+
+    
+    <rect class="o" x="41" y="81" width="15" height="7" />
+    <rect class="b" x="42" y="82" width="13" height="4" />
+    <rect class="bl" x="43" y="82" width="4" height="4" />
+    <rect class="bd" x="52" y="82" width="3" height="4" />
+    <rect class="y" x="42" y="86" width="13" height="1" />
+    <rect class="r" x="53" y="86" width="2" height="1" />
+  </g>
+
+  
+  <g id="torso">
+    
+    <rect class="o" x="37" y="47" width="10" height="5" />
+    <rect class="s" x="38" y="47" width="8" height="4" />
+    <rect class="sd" x="38" y="47" width="8" height="1" />
+
+    
+    <rect class="o" x="27" y="51" width="31" height="18" />
+    <rect class="g" x="28" y="52" width="29" height="16" />
+    <rect class="gl" x="29" y="53" width="9" height="11" />
+    <rect class="gd" x="51" y="53" width="5" height="11" />
+
+    
+    <rect class="o" x="37" y="52" width="10" height="13" />
+    <rect class="b" x="38" y="52" width="8" height="12" />
+    <rect class="bl" x="39" y="52" width="3" height="12" />
+    <rect class="bd" x="44" y="52" width="2" height="12" />
+
+    
+    <rect class="o" x="27" y="64" width="31" height="5" />
+    <rect class="b" x="28" y="65" width="29" height="3" />
+    <rect class="bl" x="30" y="65" width="9" height="1" />
+    <rect class="bd" x="44" y="65" width="12" height="2" />
+    <rect class="o" x="41" y="64" width="4" height="5" />
+    <rect class="bl" x="42" y="65" width="2" height="3" />
+    <rect class="o" x="40" y="68" width="3" height="6" />
+    <rect class="b" x="41" y="68" width="1" height="5" />
+    <rect class="o" x="44" y="68" width="3" height="7" />
+    <rect class="bd" x="45" y="68" width="1" height="6" />
+  </g>
+
+  
+  <g id="arms">
+    
+    <rect class="o" x="23" y="53" width="8" height="12" />
+    <rect class="g" x="24" y="54" width="6" height="3" />
+    <rect class="gl" x="24" y="54" width="3" height="3" />
+    <rect class="s" x="24" y="57" width="6" height="5" />
+    <rect class="sd" x="28" y="57" width="2" height="5" />
+    <rect class="o" x="23" y="62" width="7" height="2" />
+    <rect class="b" x="24" y="62" width="5" height="1" />
+    
+    <rect class="o" x="27" y="57" width="8" height="5" />
+    <rect class="s" x="28" y="58" width="6" height="3" />
+    <rect class="sl" x="28" y="58" width="4" height="1" />
+
+    
+    <rect class="o" x="47" y="53" width="22" height="9" />
+    <rect class="g" x="48" y="54" width="6" height="7" />
+    <rect class="gl" x="48" y="54" width="6" height="2" />
+    <rect class="gd" x="48" y="59" width="6" height="2" />
+    <rect class="s" x="54" y="55" width="8" height="5" />
+    <rect class="sl" x="54" y="55" width="8" height="2" />
+    <rect class="sd" x="54" y="59" width="8" height="1" />
+    
+    <rect class="o" x="61" y="54" width="3" height="7" />
+    <rect class="b" x="62" y="55" width="1" height="5" />
+    
+    <rect class="o" x="64" y="54" width="7" height="7" />
+    <rect class="s" x="65" y="55" width="5" height="5" />
+    <rect class="sl" x="65" y="55" width="5" height="2" />
+    <rect class="sd" x="65" y="59" width="5" height="1" />
+    <rect class="o" x="68" y="56" width="2" height="1" />
+    <rect class="o" x="68" y="58" width="2" height="1" />
+  </g>
+
+  
+  <g id="head">
+    <rect class="o" x="33" y="28" width="24" height="19" />
+    <rect class="s" x="34" y="29" width="22" height="17" />
+    <rect class="sl" x="36" y="29" width="18" height="4" />
+    <rect class="sd" x="34" y="43" width="22" height="3" />
+
+    
+    <rect class="o" x="31" y="35" width="3" height="6" />
+    <rect class="s" x="32" y="36" width="2" height="4" />
+
+    
+    <rect class="o" x="38" y="34" width="6" height="2" />
+    <rect class="h" x="39" y="34" width="4" height="1" />
+    <rect class="o" x="48" y="34" width="6" height="2" />
+    <rect class="h" x="49" y="34" width="4" height="1" />
+
+    
+    <rect class="o" x="39" y="36" width="5" height="3" />
+    <rect class="w" x="40" y="37" width="3" height="1" />
+    <rect class="iris" x="42" y="37" width="1" height="1" />
+
+    <rect class="o" x="49" y="36" width="5" height="3" />
+    <rect class="w" x="50" y="37" width="3" height="1" />
+    <rect class="iris" x="50" y="37" width="1" height="1" />
+
+    
+    <rect class="o" x="46" y="39" width="1" height="2" />
+    <rect class="sd" x="47" y="40" width="1" height="1" />
+
+    
+    <rect class="o" x="43" y="43" width="6" height="1" />
+    <rect class="sd" x="44" y="44" width="4" height="1" />
+  </g>
+
+  
+  <g id="goku-hair">
+    
+    <rect class="o" x="42" y="8" width="4" height="21" />
+    <rect class="h" x="43" y="9" width="2" height="19" />
+    <rect class="hl" x="43" y="9" width="1" height="8" />
+    <rect class="hh" x="43" y="9" width="1" height="3" />
+
+    <rect class="o" x="35" y="12" width="7" height="17" />
+    <rect class="h" x="36" y="13" width="5" height="15" />
+    <rect class="hl" x="36" y="13" width="2" height="7" />
+    <rect class="hh" x="36" y="13" width="1" height="3" />
+
+    <rect class="o" x="27" y="17" width="8" height="12" />
+    <rect class="h" x="28" y="18" width="6" height="10" />
+    <rect class="hl" x="28" y="18" width="3" height="5" />
+
+    <rect class="o" x="21" y="22" width="7" height="8" />
+    <rect class="h" x="22" y="23" width="5" height="6" />
+    <rect class="hl" x="22" y="23" width="2" height="3" />
+
+    <rect class="o" x="46" y="12" width="7" height="17" />
+    <rect class="h" x="47" y="13" width="5" height="15" />
+    <rect class="hl" x="47" y="13" width="2" height="7" />
+    <rect class="hh" x="47" y="13" width="1" height="3" />
+
+    <rect class="o" x="53" y="17" width="7" height="12" />
+    <rect class="h" x="54" y="18" width="5" height="10" />
+    <rect class="hl" x="54" y="18" width="2" height="5" />
+
+    
+    <rect class="o" x="34" y="27" width="5" height="5" />
+    <rect class="h" x="35" y="28" width="3" height="3" />
+    <rect class="hl" x="35" y="28" width="2" height="1" />
+
+    <rect class="o" x="42" y="27" width="4" height="6" />
+    <rect class="h" x="43" y="28" width="2" height="4" />
+    <rect class="hl" x="43" y="28" width="1" height="2" />
+
+    <rect class="o" x="49" y="27" width="6" height="5" />
+    <rect class="h" x="50" y="28" width="4" height="3" />
+    <rect class="hl" x="50" y="28" width="2" height="1" />
+  </g>
+</svg>

@@ -1,0 +1,700 @@
+{
+  "language": "pt-BR",
+  "duration": 60.0,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+8%",
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 3.916,
+      "text": "No palco ele gritava com tudo… mas no corpo dele também havia uma história."
+    },
+    {
+      "start": 4.711,
+      "end": 13.576,
+      "text": "Chester Bennington virou uma das vozes mais marcantes do rock. Mas, fora dos holofotes, as tatuagens dele contavam outra camada da vida."
+    },
+    {
+      "start": 14.375,
+      "end": 22.847,
+      "text": "Muitas tatuagens espalhadas pelo corpo. Não eram só desenho: viraram quase um diário visual, parte da identidade que o público via em cada show."
+    },
+    {
+      "start": 23.646,
+      "end": 33.495,
+      "text": "Algumas lembravam família. Outras carregavam fases difíceis. E muitas funcionavam como homenagens. Cada traço podia guardar um capítulo."
+    },
+    {
+      "start": 34.294,
+      "end": 43.993,
+      "text": "No meio da luz, do som e da energia, aquelas marcas completavam a imagem de um artista intenso — que mostrava força, mas também carregava memórias."
+    },
+    {
+      "start": 44.005,
+      "end": 53.97,
+      "text": "As tatuagens não explicavam tudo, mas ajudavam a entender que havia muita história por trás da voz. Se curtiu, segue o canal: vem mais curiosidade de música por aí."
+    }
+  ],
+  "words": [
+    {
+      "word": "No",
+      "start": 0.096,
+      "end": 0.293
+    },
+    {
+      "word": "palco",
+      "start": 0.305,
+      "end": 0.617
+    },
+    {
+      "word": "ele",
+      "start": 0.629,
+      "end": 0.733
+    },
+    {
+      "word": "gritava",
+      "start": 0.744,
+      "end": 1.115
+    },
+    {
+      "word": "com",
+      "start": 1.126,
+      "end": 1.312
+    },
+    {
+      "word": "tudo",
+      "start": 1.323,
+      "end": 1.624
+    },
+    {
+      "word": "mas",
+      "start": 1.832,
+      "end": 2.018
+    },
+    {
+      "word": "no",
+      "start": 2.029,
+      "end": 2.133
+    },
+    {
+      "word": "corpo",
+      "start": 2.145,
+      "end": 2.492
+    },
+    {
+      "word": "dele",
+      "start": 2.504,
+      "end": 2.735
+    },
+    {
+      "word": "também",
+      "start": 2.747,
+      "end": 3.082
+    },
+    {
+      "word": "havia",
+      "start": 3.094,
+      "end": 3.383
+    },
+    {
+      "word": "uma",
+      "start": 3.395,
+      "end": 3.487
+    },
+    {
+      "word": "história",
+      "start": 3.499,
+      "end": 3.916
+    },
+    {
+      "word": "Chester",
+      "start": 4.711,
+      "end": 5.162
+    },
+    {
+      "word": "Bennington",
+      "start": 5.174,
+      "end": 5.648
+    },
+    {
+      "word": "virou",
+      "start": 5.66,
+      "end": 5.891
+    },
+    {
+      "word": "uma",
+      "start": 5.903,
+      "end": 6.042
+    },
+    {
+      "word": "das",
+      "start": 6.053,
+      "end": 6.25
+    },
+    {
+      "word": "vozes",
+      "start": 6.262,
+      "end": 6.644
+    },
+    {
+      "word": "mais",
+      "start": 6.655,
+      "end": 6.887
+    },
+    {
+      "word": "marcantes",
+      "start": 6.898,
+      "end": 7.431
+    },
+    {
+      "word": "do",
+      "start": 7.442,
+      "end": 7.558
+    },
+    {
+      "word": "rock",
+      "start": 7.569,
+      "end": 7.951
+    },
+    {
+      "word": "Mas",
+      "start": 8.75,
+      "end": 9.178
+    },
+    {
+      "word": "fora",
+      "start": 9.421,
+      "end": 9.687
+    },
+    {
+      "word": "dos",
+      "start": 9.699,
+      "end": 9.792
+    },
+    {
+      "word": "holofotes",
+      "start": 9.803,
+      "end": 10.544
+    },
+    {
+      "word": "as",
+      "start": 10.845,
+      "end": 10.984
+    },
+    {
+      "word": "tatuagens",
+      "start": 10.995,
+      "end": 11.609
+    },
+    {
+      "word": "dele",
+      "start": 11.62,
+      "end": 11.875
+    },
+    {
+      "word": "contavam",
+      "start": 11.887,
+      "end": 12.454
+    },
+    {
+      "word": "outra",
+      "start": 12.465,
+      "end": 12.731
+    },
+    {
+      "word": "camada",
+      "start": 12.743,
+      "end": 13.125
+    },
+    {
+      "word": "da",
+      "start": 13.137,
+      "end": 13.252
+    },
+    {
+      "word": "vida",
+      "start": 13.264,
+      "end": 13.576
+    },
+    {
+      "word": "Muitas",
+      "start": 14.375,
+      "end": 14.745
+    },
+    {
+      "word": "tatuagens",
+      "start": 14.757,
+      "end": 15.278
+    },
+    {
+      "word": "espalhadas",
+      "start": 15.289,
+      "end": 15.903
+    },
+    {
+      "word": "pelo",
+      "start": 15.914,
+      "end": 16.099
+    },
+    {
+      "word": "corpo",
+      "start": 16.111,
+      "end": 16.493
+    },
+    {
+      "word": "Não",
+      "start": 17.292,
+      "end": 17.593
+    },
+    {
+      "word": "eram",
+      "start": 17.604,
+      "end": 17.836
+    },
+    {
+      "word": "só",
+      "start": 17.847,
+      "end": 17.986
+    },
+    {
+      "word": "desenho",
+      "start": 17.998,
+      "end": 18.449
+    },
+    {
+      "word": "viraram",
+      "start": 18.738,
+      "end": 19.062
+    },
+    {
+      "word": "quase",
+      "start": 19.074,
+      "end": 19.41
+    },
+    {
+      "word": "um",
+      "start": 19.421,
+      "end": 19.491
+    },
+    {
+      "word": "diário",
+      "start": 19.502,
+      "end": 19.757
+    },
+    {
+      "word": "visual",
+      "start": 19.768,
+      "end": 20.208
+    },
+    {
+      "word": "parte",
+      "start": 20.498,
+      "end": 20.799
+    },
+    {
+      "word": "da",
+      "start": 20.81,
+      "end": 20.891
+    },
+    {
+      "word": "identidade",
+      "start": 20.903,
+      "end": 21.481
+    },
+    {
+      "word": "que",
+      "start": 21.493,
+      "end": 21.562
+    },
+    {
+      "word": "o",
+      "start": 21.574,
+      "end": 21.62
+    },
+    {
+      "word": "público",
+      "start": 21.632,
+      "end": 22.002
+    },
+    {
+      "word": "via",
+      "start": 22.014,
+      "end": 22.176
+    },
+    {
+      "word": "em",
+      "start": 22.188,
+      "end": 22.28
+    },
+    {
+      "word": "cada",
+      "start": 22.292,
+      "end": 22.535
+    },
+    {
+      "word": "show",
+      "start": 22.546,
+      "end": 22.847
+    },
+    {
+      "word": "Algumas",
+      "start": 23.646,
+      "end": 24.097
+    },
+    {
+      "word": "lembravam",
+      "start": 24.109,
+      "end": 24.583
+    },
+    {
+      "word": "família",
+      "start": 24.595,
+      "end": 25.104
+    },
+    {
+      "word": "Outras",
+      "start": 25.903,
+      "end": 26.273
+    },
+    {
+      "word": "carregavam",
+      "start": 26.285,
+      "end": 26.84
+    },
+    {
+      "word": "fases",
+      "start": 26.852,
+      "end": 27.211
+    },
+    {
+      "word": "difíceis",
+      "start": 27.222,
+      "end": 27.882
+    },
+    {
+      "word": "E",
+      "start": 28.681,
+      "end": 28.785
+    },
+    {
+      "word": "muitas",
+      "start": 28.796,
+      "end": 29.236
+    },
+    {
+      "word": "funcionavam",
+      "start": 29.248,
+      "end": 29.861
+    },
+    {
+      "word": "como",
+      "start": 29.873,
+      "end": 30.069
+    },
+    {
+      "word": "homenagens",
+      "start": 30.081,
+      "end": 30.775
+    },
+    {
+      "word": "Cada",
+      "start": 31.574,
+      "end": 31.863
+    },
+    {
+      "word": "traço",
+      "start": 31.875,
+      "end": 32.245
+    },
+    {
+      "word": "podia",
+      "start": 32.257,
+      "end": 32.523
+    },
+    {
+      "word": "guardar",
+      "start": 32.535,
+      "end": 32.893
+    },
+    {
+      "word": "um",
+      "start": 32.905,
+      "end": 32.975
+    },
+    {
+      "word": "capítulo",
+      "start": 32.986,
+      "end": 33.495
+    },
+    {
+      "word": "No",
+      "start": 34.294,
+      "end": 34.444
+    },
+    {
+      "word": "meio",
+      "start": 34.456,
+      "end": 34.722
+    },
+    {
+      "word": "da",
+      "start": 34.734,
+      "end": 34.815
+    },
+    {
+      "word": "luz",
+      "start": 34.826,
+      "end": 35.208
+    },
+    {
+      "word": "do",
+      "start": 35.394,
+      "end": 35.556
+    },
+    {
+      "word": "som",
+      "start": 35.567,
+      "end": 35.88
+    },
+    {
+      "word": "e",
+      "start": 35.891,
+      "end": 35.926
+    },
+    {
+      "word": "da",
+      "start": 35.938,
+      "end": 36.019
+    },
+    {
+      "word": "energia",
+      "start": 36.03,
+      "end": 36.528
+    },
+    {
+      "word": "aquelas",
+      "start": 36.748,
+      "end": 37.13
+    },
+    {
+      "word": "marcas",
+      "start": 37.141,
+      "end": 37.523
+    },
+    {
+      "word": "completavam",
+      "start": 37.535,
+      "end": 38.16
+    },
+    {
+      "word": "a",
+      "start": 38.171,
+      "end": 38.206
+    },
+    {
+      "word": "imagem",
+      "start": 38.218,
+      "end": 38.634
+    },
+    {
+      "word": "de",
+      "start": 38.646,
+      "end": 38.727
+    },
+    {
+      "word": "um",
+      "start": 38.738,
+      "end": 38.831
+    },
+    {
+      "word": "artista",
+      "start": 38.843,
+      "end": 39.236
+    },
+    {
+      "word": "intenso",
+      "start": 39.248,
+      "end": 39.745
+    },
+    {
+      "word": "que",
+      "start": 39.965,
+      "end": 40.069
+    },
+    {
+      "word": "mostrava",
+      "start": 40.081,
+      "end": 40.579
+    },
+    {
+      "word": "força",
+      "start": 40.59,
+      "end": 40.984
+    },
+    {
+      "word": "mas",
+      "start": 41.296,
+      "end": 41.505
+    },
+    {
+      "word": "também",
+      "start": 41.516,
+      "end": 41.887
+    },
+    {
+      "word": "carregava",
+      "start": 41.898,
+      "end": 42.407
+    },
+    {
+      "word": "memórias",
+      "start": 42.419,
+      "end": 43.009
+    },
+    {
+      "word": "As",
+      "start": 43.808,
+      "end": 43.993
+    },
+    {
+      "word": "tatuagens",
+      "start": 44.005,
+      "end": 44.664
+    },
+    {
+      "word": "não",
+      "start": 44.676,
+      "end": 44.826
+    },
+    {
+      "word": "explicavam",
+      "start": 44.838,
+      "end": 45.37
+    },
+    {
+      "word": "tudo",
+      "start": 45.382,
+      "end": 45.66
+    },
+    {
+      "word": "mas",
+      "start": 45.938,
+      "end": 46.03
+    },
+    {
+      "word": "ajudavam",
+      "start": 46.042,
+      "end": 46.62
+    },
+    {
+      "word": "a",
+      "start": 46.632,
+      "end": 46.655
+    },
+    {
+      "word": "entender",
+      "start": 46.667,
+      "end": 47.13
+    },
+    {
+      "word": "que",
+      "start": 47.141,
+      "end": 47.234
+    },
+    {
+      "word": "havia",
+      "start": 47.245,
+      "end": 47.535
+    },
+    {
+      "word": "muita",
+      "start": 47.546,
+      "end": 47.905
+    },
+    {
+      "word": "história",
+      "start": 47.917,
+      "end": 48.264
+    },
+    {
+      "word": "por",
+      "start": 48.275,
+      "end": 48.426
+    },
+    {
+      "word": "trás",
+      "start": 48.438,
+      "end": 48.657
+    },
+    {
+      "word": "da",
+      "start": 48.669,
+      "end": 48.796
+    },
+    {
+      "word": "voz",
+      "start": 48.808,
+      "end": 49.213
+    },
+    {
+      "word": "Se",
+      "start": 50.012,
+      "end": 50.255
+    },
+    {
+      "word": "curtiu",
+      "start": 50.266,
+      "end": 50.706
+    },
+    {
+      "word": "segue",
+      "start": 50.972,
+      "end": 51.238
+    },
+    {
+      "word": "o",
+      "start": 51.25,
+      "end": 51.285
+    },
+    {
+      "word": "canal",
+      "start": 51.296,
+      "end": 51.643
+    },
+    {
+      "word": "vem",
+      "start": 51.968,
+      "end": 52.13
+    },
+    {
+      "word": "mais",
+      "start": 52.141,
+      "end": 52.407
+    },
+    {
+      "word": "curiosidade",
+      "start": 52.419,
+      "end": 53.044
+    },
+    {
+      "word": "de",
+      "start": 53.056,
+      "end": 53.148
+    },
+    {
+      "word": "música",
+      "start": 53.16,
+      "end": 53.542
+    },
+    {
+      "word": "por",
+      "start": 53.553,
+      "end": 53.681
+    },
+    {
+      "word": "aí",
+      "start": 53.692,
+      "end": 53.97
+    }
+  ]
+}

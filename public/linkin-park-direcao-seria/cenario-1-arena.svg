@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="arenaBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080412" />
+      <stop offset="60%" stop-color="#1D0A33" />
+      <stop offset="100%" stop-color="#360C42" />
+    </linearGradient>
+    <linearGradient id="laserPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="laserCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="arenaGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g id="fundo-arena">
+    <rect width="800" height="450" fill="url(#arenaBg)" />
+    <g id="torres-som-arena" fill="#0C0517" stroke="#3E1E69" stroke-width="2">
+      <rect x="65" y="105" width="42" height="220" />
+      <rect x="693" y="105" width="42" height="220" />
+    </g>
+    <g id="telao-hexagonal-lp" transform="translate(400, 165)" filter="url(#arenaGlow)">
+      <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="#120624" stroke="#FF2A85" stroke-width="5" />
+      <path d="M-20 -40 L-20 35 L26 35 M0 -40 L0 10 L30 10 L30 -20 L0 -20" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="square" />
+    </g>
+    <g id="lasers-palco" pointer-events="none">
+      <polygon points="400,55 95,340 245,340" fill="url(#laserPink)" />
+      <polygon points="400,55 705,340 555,340" fill="url(#laserPink)" />
+      <polygon points="190,45 410,340 495,340" fill="url(#laserCyan)" />
+      <polygon points="610,45 390,340 305,340" fill="url(#laserCyan)" />
+    </g>
+  </g>
+  <g id="palco-principal">
+    <rect x="95" y="315" width="610" height="24" fill="#150926" stroke="#FF2A85" stroke-width="2" />
+    <polygon points="340,339 460,339 495,390 305,390" fill="#1C0C33" stroke="#00F0FF" stroke-width="1.5" opacity="0.85" />
+  </g>
+  <g id="chao-palco" pointer-events="none">
+    <line x1="110" y1="315" x2="690" y2="315" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.22" />
+  </g>
+  <g id="slot-palco-esquerda"></g>
+  <g id="slot-palco-centro"></g>
+  <g id="slot-palco-direita"></g>
+  <g id="plateia-arena" pointer-events="none">
+    <path d="M0 450 L0 392 Q35 372 65 390 T135 382 T205 390 T275 376 T345 388 T415 374 T485 388 T555 378 T625 390 T695 376 T765 388 L800 382 L800 450 Z" fill="#05020A" />
+    <g fill="#00F0FF" opacity="0.75">
+      <circle cx="130" cy="406" r="2.2" />
+      <circle cx="265" cy="398" r="2.5" />
+      <circle cx="400" cy="404" r="2.2" />
+      <circle cx="535" cy="396" r="2.5" />
+      <circle cx="670" cy="408" r="2.2" />
+    </g>
+  </g>
+</svg>

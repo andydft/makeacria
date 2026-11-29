@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="galpaoBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121010" />
+      <stop offset="65%" stop-color="#261D19" />
+      <stop offset="100%" stop-color="#3B271C" />
+    </linearGradient>
+    <radialGradient id="spotAmber" cx="50%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FF9E44" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#C83E37" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#121010" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g id="fundo-galpao">
+    <rect width="800" height="450" fill="url(#galpaoBg)" />
+    <rect width="800" height="450" fill="url(#spotAmber)" />
+    <g id="estrutura-galpao" stroke="#362C27" stroke-width="5" fill="none">
+      <line x1="120" y1="0" x2="120" y2="320" />
+      <line x1="680" y1="0" x2="680" y2="320" />
+      <line x1="0" y1="70" x2="800" y2="70" stroke-width="8" />
+      <path d="M120 70 L260 0 M260 70 L400 0 M400 70 L540 0 M540 70 L680 0" stroke-width="3" />
+    </g>
+    <g id="faixa-estencil-fundo" transform="translate(400, 165)">
+      <rect x="-150" y="-42" width="300" height="84" fill="#171210" stroke="#C83E37" stroke-width="3" />
+      <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="none" stroke="#E8D8C3" stroke-width="3.5" />
+      <path d="M-8 -16 L-8 14 L10 14 M0 -16 L0 4 L12 4 L12 -8 L0 -8" fill="none" stroke="#C83E37" stroke-width="4" />
+    </g>
+    <g id="caixas-amplificadoras" fill="#161312" stroke="#473A33" stroke-width="2">
+      <rect x="95" y="220" width="75" height="95" />
+      <circle cx="132" cy="250" r="18" fill="#0D0B0A" stroke="#6E5B50" stroke-width="2" />
+      <circle cx="132" cy="290" r="18" fill="#0D0B0A" stroke="#6E5B50" stroke-width="2" />
+      <rect x="630" y="220" width="75" height="95" />
+      <circle cx="667" cy="250" r="18" fill="#0D0B0A" stroke="#6E5B50" stroke-width="2" />
+      <circle cx="667" cy="290" r="18" fill="#0D0B0A" stroke="#6E5B50" stroke-width="2" />
+    </g>
+  </g>
+  <g id="palco-galpao">
+    <rect x="75" y="315" width="650" height="22" fill="#1A1513" stroke="#5C493E" stroke-width="2" />
+  </g>
+  <g id="chao-galpao" pointer-events="none">
+    <line x1="175" y1="315" x2="625" y2="315" stroke="#FF9E44" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.22" />
+  </g>
+  <g id="slot-galpao-esquerda"></g>
+  <g id="slot-galpao-direita"></g>
+  <g id="grade-pista-e-publico" pointer-events="none">
+    <path d="M0 450 L0 388 Q45 374 90 388 T180 382 T270 390 T360 378 T450 388 T540 376 T630 388 T720 380 L800 388 L800 450 Z" fill="#090707" />
+    <line x1="0" y1="368" x2="800" y2="368" stroke="#6E6259" stroke-width="4" />
+    <g stroke="#4A423C" stroke-width="3">
+      <line x1="90" y1="368" x2="90" y2="395" />
+      <line x1="210" y1="368" x2="210" y2="395" />
+      <line x1="330" y1="368" x2="330" y2="395" />
+      <line x1="470" y1="368" x2="470" y2="395" />
+      <line x1="590" y1="368" x2="590" y2="395" />
+      <line x1="710" y1="368" x2="710" y2="395" />
+    </g>
+  </g>
+</svg>
