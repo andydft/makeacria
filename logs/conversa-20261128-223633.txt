@@ -81,3 +81,18 @@ px remotion still LinkinParkInTheEndChorusShort out/lpite-check.png --frame=900 
 10. Push anterior concluido com sucesso:
     - git push origin master => af728c0..340ad27 master -> master (shell sh_224ee765f001Hhj42bhVV2IdRT).
 11. Assistente vai commitar/pushar o acabamento do chorus e esta atualizacao de log.
+
+12. Usuario pediu setup do que somos em txt na area de trabalho.
+    - Criado e aberto: C:\Users\Pichau\Desktop\setup-cartoon-short-opencode.txt
+
+13. Usuario pediu para terminar/fazer o clip e mostrar depois.
+    - Render final em background concluido: C:\Users\Pichau\Desktop\LinkinParkInTheEndChorus.mp4 (21MB).
+
+14. Usuario pediu cortes/setup que fizemos, salvo na area de trabalho (clarificou que era Paulinho/Kick, nao In The End).
+    - Criado e aberto: C:\Users\Pichau\Desktop\setup-cortes-paulinho-kick.txt
+    - Baseado em out/paulinho-corte/ e backup CONTEXTO_FLUXO.md.
+
+15. Usuario pediu memoria persistente exclusiva no D: chamada "memoria", com txt para ler sempre no inicio das conversas.
+    - Criado diretorio: D:\memoria
+    - Criado e aberto: D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt
+    - Contem preferencias, setup repo, status In The End, setup Paulinho/Kick, logs e regras de ouro.
