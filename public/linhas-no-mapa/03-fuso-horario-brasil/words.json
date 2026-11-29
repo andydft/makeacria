@@ -1,0 +1,583 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Como pode ser oito horas em um lugar do Brasil, e em outro o sol ainda nem subiu direito?\nO Brasil é enorme. O sol não nasce ao mesmo tempo em todo lugar.\nQuando o leste já está no dia, partes do oeste ainda estão começando a manhã.\nPor isso existem fusos horários: uma forma de organizar o tempo pelo mapa.\nE isso já mudou antes. A divisão de fusos no Brasil não é fixa para sempre.\nIsso mexe com TV, trabalho, escola e rotina de milhões de pessoas.\nParece só mexer no relógio. Mas mudar o fuso muda a vida das pessoas.\nNo Brasil, até o relógio tem que respeitar o tamanho do mapa.",
+  "words": [
+    {
+      "text": "Como",
+      "offset": 0.103,
+      "duration": 0.382
+    },
+    {
+      "text": "pode",
+      "offset": 0.497,
+      "duration": 0.316
+    },
+    {
+      "text": "ser",
+      "offset": 0.826,
+      "duration": 0.197
+    },
+    {
+      "text": "oito",
+      "offset": 1.037,
+      "duration": 0.263
+    },
+    {
+      "text": "horas",
+      "offset": 1.313,
+      "duration": 0.276
+    },
+    {
+      "text": "em",
+      "offset": 1.603,
+      "duration": 0.171
+    },
+    {
+      "text": "um",
+      "offset": 1.787,
+      "duration": 0.079
+    },
+    {
+      "text": "lugar",
+      "offset": 1.879,
+      "duration": 0.316
+    },
+    {
+      "text": "do",
+      "offset": 2.208,
+      "duration": 0.092
+    },
+    {
+      "text": "Brasil",
+      "offset": 2.313,
+      "duration": 0.513
+    },
+    {
+      "text": "e",
+      "offset": 3.089,
+      "duration": 0.079
+    },
+    {
+      "text": "em",
+      "offset": 3.182,
+      "duration": 0.132
+    },
+    {
+      "text": "outro",
+      "offset": 3.326,
+      "duration": 0.25
+    },
+    {
+      "text": "o",
+      "offset": 3.589,
+      "duration": 0.026
+    },
+    {
+      "text": "sol",
+      "offset": 3.629,
+      "duration": 0.342
+    },
+    {
+      "text": "ainda",
+      "offset": 3.984,
+      "duration": 0.289
+    },
+    {
+      "text": "nem",
+      "offset": 4.287,
+      "duration": 0.263
+    },
+    {
+      "text": "subiu",
+      "offset": 4.563,
+      "duration": 0.355
+    },
+    {
+      "text": "direito",
+      "offset": 4.932,
+      "duration": 0.447
+    },
+    {
+      "text": "O",
+      "offset": 6.289,
+      "duration": 0.118
+    },
+    {
+      "text": "Brasil",
+      "offset": 6.421,
+      "duration": 0.553
+    },
+    {
+      "text": "é",
+      "offset": 6.987,
+      "duration": 0.092
+    },
+    {
+      "text": "enorme",
+      "offset": 7.092,
+      "duration": 0.579
+    },
+    {
+      "text": "O",
+      "offset": 8.579,
+      "duration": 0.132
+    },
+    {
+      "text": "sol",
+      "offset": 8.724,
+      "duration": 0.263
+    },
+    {
+      "text": "não",
+      "offset": 9.0,
+      "duration": 0.145
+    },
+    {
+      "text": "nasce",
+      "offset": 9.158,
+      "duration": 0.368
+    },
+    {
+      "text": "ao",
+      "offset": 9.539,
+      "duration": 0.092
+    },
+    {
+      "text": "mesmo",
+      "offset": 9.645,
+      "duration": 0.395
+    },
+    {
+      "text": "tempo",
+      "offset": 10.053,
+      "duration": 0.316
+    },
+    {
+      "text": "em",
+      "offset": 10.382,
+      "duration": 0.118
+    },
+    {
+      "text": "todo",
+      "offset": 10.513,
+      "duration": 0.289
+    },
+    {
+      "text": "lugar",
+      "offset": 10.816,
+      "duration": 0.368
+    },
+    {
+      "text": "Quando",
+      "offset": 12.092,
+      "duration": 0.342
+    },
+    {
+      "text": "o",
+      "offset": 12.447,
+      "duration": 0.026
+    },
+    {
+      "text": "leste",
+      "offset": 12.487,
+      "duration": 0.461
+    },
+    {
+      "text": "já",
+      "offset": 12.961,
+      "duration": 0.145
+    },
+    {
+      "text": "está",
+      "offset": 13.118,
+      "duration": 0.224
+    },
+    {
+      "text": "no",
+      "offset": 13.355,
+      "duration": 0.118
+    },
+    {
+      "text": "dia",
+      "offset": 13.487,
+      "duration": 0.316
+    },
+    {
+      "text": "partes",
+      "offset": 14.132,
+      "duration": 0.408
+    },
+    {
+      "text": "do",
+      "offset": 14.553,
+      "duration": 0.118
+    },
+    {
+      "text": "oeste",
+      "offset": 14.684,
+      "duration": 0.461
+    },
+    {
+      "text": "ainda",
+      "offset": 15.158,
+      "duration": 0.197
+    },
+    {
+      "text": "estão",
+      "offset": 15.368,
+      "duration": 0.263
+    },
+    {
+      "text": "começando",
+      "offset": 15.645,
+      "duration": 0.553
+    },
+    {
+      "text": "a",
+      "offset": 16.211,
+      "duration": 0.026
+    },
+    {
+      "text": "manhã",
+      "offset": 16.25,
+      "duration": 0.342
+    },
+    {
+      "text": "Por",
+      "offset": 17.5,
+      "duration": 0.197
+    },
+    {
+      "text": "isso",
+      "offset": 17.711,
+      "duration": 0.276
+    },
+    {
+      "text": "existem",
+      "offset": 18.0,
+      "duration": 0.421
+    },
+    {
+      "text": "fusos",
+      "offset": 18.434,
+      "duration": 0.368
+    },
+    {
+      "text": "horários",
+      "offset": 18.816,
+      "duration": 0.592
+    },
+    {
+      "text": "uma",
+      "offset": 19.75,
+      "duration": 0.211
+    },
+    {
+      "text": "forma",
+      "offset": 19.974,
+      "duration": 0.421
+    },
+    {
+      "text": "de",
+      "offset": 20.408,
+      "duration": 0.105
+    },
+    {
+      "text": "organizar",
+      "offset": 20.526,
+      "duration": 0.539
+    },
+    {
+      "text": "o",
+      "offset": 21.079,
+      "duration": 0.079
+    },
+    {
+      "text": "tempo",
+      "offset": 21.171,
+      "duration": 0.382
+    },
+    {
+      "text": "pelo",
+      "offset": 21.566,
+      "duration": 0.211
+    },
+    {
+      "text": "mapa",
+      "offset": 21.789,
+      "duration": 0.421
+    },
+    {
+      "text": "E",
+      "offset": 23.118,
+      "duration": 0.263
+    },
+    {
+      "text": "isso",
+      "offset": 23.395,
+      "duration": 0.224
+    },
+    {
+      "text": "já",
+      "offset": 23.632,
+      "duration": 0.158
+    },
+    {
+      "text": "mudou",
+      "offset": 23.803,
+      "duration": 0.408
+    },
+    {
+      "text": "antes",
+      "offset": 24.224,
+      "duration": 0.5
+    },
+    {
+      "text": "A",
+      "offset": 25.632,
+      "duration": 0.118
+    },
+    {
+      "text": "divisão",
+      "offset": 25.763,
+      "duration": 0.474
+    },
+    {
+      "text": "de",
+      "offset": 26.25,
+      "duration": 0.118
+    },
+    {
+      "text": "fusos",
+      "offset": 26.382,
+      "duration": 0.395
+    },
+    {
+      "text": "no",
+      "offset": 26.789,
+      "duration": 0.092
+    },
+    {
+      "text": "Brasil",
+      "offset": 26.895,
+      "duration": 0.408
+    },
+    {
+      "text": "não",
+      "offset": 27.316,
+      "duration": 0.197
+    },
+    {
+      "text": "é",
+      "offset": 27.526,
+      "duration": 0.066
+    },
+    {
+      "text": "fixa",
+      "offset": 27.605,
+      "duration": 0.461
+    },
+    {
+      "text": "para",
+      "offset": 28.079,
+      "duration": 0.184
+    },
+    {
+      "text": "sempre",
+      "offset": 28.276,
+      "duration": 0.539
+    },
+    {
+      "text": "Isso",
+      "offset": 29.724,
+      "duration": 0.316
+    },
+    {
+      "text": "mexe",
+      "offset": 30.053,
+      "duration": 0.408
+    },
+    {
+      "text": "com",
+      "offset": 30.474,
+      "duration": 0.171
+    },
+    {
+      "text": "TV",
+      "offset": 30.658,
+      "duration": 0.368
+    },
+    {
+      "text": "trabalho",
+      "offset": 31.224,
+      "duration": 0.579
+    },
+    {
+      "text": "escola",
+      "offset": 32.066,
+      "duration": 0.487
+    },
+    {
+      "text": "e",
+      "offset": 32.566,
+      "duration": 0.026
+    },
+    {
+      "text": "rotina",
+      "offset": 32.605,
+      "duration": 0.461
+    },
+    {
+      "text": "de",
+      "offset": 33.079,
+      "duration": 0.105
+    },
+    {
+      "text": "milhões",
+      "offset": 33.197,
+      "duration": 0.487
+    },
+    {
+      "text": "de",
+      "offset": 33.697,
+      "duration": 0.092
+    },
+    {
+      "text": "pessoas",
+      "offset": 33.803,
+      "duration": 0.658
+    },
+    {
+      "text": "Parece",
+      "offset": 35.368,
+      "duration": 0.5
+    },
+    {
+      "text": "só",
+      "offset": 35.882,
+      "duration": 0.171
+    },
+    {
+      "text": "mexer",
+      "offset": 36.066,
+      "duration": 0.421
+    },
+    {
+      "text": "no",
+      "offset": 36.5,
+      "duration": 0.092
+    },
+    {
+      "text": "relógio",
+      "offset": 36.605,
+      "duration": 0.553
+    },
+    {
+      "text": "Mas",
+      "offset": 38.066,
+      "duration": 0.303
+    },
+    {
+      "text": "mudar",
+      "offset": 38.382,
+      "duration": 0.408
+    },
+    {
+      "text": "o",
+      "offset": 38.803,
+      "duration": 0.053
+    },
+    {
+      "text": "fuso",
+      "offset": 38.868,
+      "duration": 0.368
+    },
+    {
+      "text": "muda",
+      "offset": 39.25,
+      "duration": 0.303
+    },
+    {
+      "text": "a",
+      "offset": 39.566,
+      "duration": 0.053
+    },
+    {
+      "text": "vida",
+      "offset": 39.632,
+      "duration": 0.289
+    },
+    {
+      "text": "das",
+      "offset": 39.934,
+      "duration": 0.184
+    },
+    {
+      "text": "pessoas",
+      "offset": 40.132,
+      "duration": 0.684
+    },
+    {
+      "text": "No",
+      "offset": 41.724,
+      "duration": 0.184
+    },
+    {
+      "text": "Brasil",
+      "offset": 41.921,
+      "duration": 0.553
+    },
+    {
+      "text": "até",
+      "offset": 42.697,
+      "duration": 0.289
+    },
+    {
+      "text": "o",
+      "offset": 43.0,
+      "duration": 0.026
+    },
+    {
+      "text": "relógio",
+      "offset": 43.039,
+      "duration": 0.553
+    },
+    {
+      "text": "tem",
+      "offset": 43.605,
+      "duration": 0.158
+    },
+    {
+      "text": "que",
+      "offset": 43.776,
+      "duration": 0.118
+    },
+    {
+      "text": "respeitar",
+      "offset": 43.908,
+      "duration": 0.579
+    },
+    {
+      "text": "o",
+      "offset": 44.5,
+      "duration": 0.039
+    },
+    {
+      "text": "tamanho",
+      "offset": 44.553,
+      "duration": 0.421
+    },
+    {
+      "text": "do",
+      "offset": 44.987,
+      "duration": 0.105
+    },
+    {
+      "text": "mapa",
+      "offset": 45.105,
+      "duration": 0.395
+    }
+  ]
+}
