@@ -97,3 +97,4 @@ px remotion still LinkinParkInTheEndChorusShort out/lpite-check.png --frame=900 
     - Criado e aberto: D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt
     - Contem preferencias, setup repo, status In The End, setup Paulinho/Kick, logs e regras de ouro.
 16. Usuario pediu legenda em portugues abaixo da legenda original no In The End Chorus. Atualizado src/videos/linkinParkInTheEndChorus/LinkinParkInTheEndChorus.tsx com prop pt e traducoes.
+17. Usuario discutiu ideias de pipeline Python (librosa, OCR Paddle, MediaPipe, PySceneDetect, SFX, QA, SQLite) e pediu para guardar ideia de MVP de cortes automaticos; decidiu continuar por aqui hoje. Ideia salva em D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt.
