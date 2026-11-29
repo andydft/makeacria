@@ -1,0 +1,598 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que um rio vira fronteira em um lugar... e no outro corta o país ao meio?\nUm rio parece a fronteira perfeita. É fácil de ver no mapa.\nÀs vezes, ele realmente vira a divisa: de um lado, um país; do outro, outro.\nMas em outros lugares, o rio passa por dentro do mesmo país, levando vida e comércio.\nQuem decide isso não é o rio. É a história: guerra, acordo, política e geografia.\nE tem mais: rio muda de curso. A água se mexe, mas a fronteira no papel nem sempre acompanha.\nAí uma linha azul que parecia simples pode virar dor de cabeça.\nO rio segue o caminho dele. A fronteira é que tenta acompanhar.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.184
+    },
+    {
+      "text": "que",
+      "offset": 0.3,
+      "duration": 0.158
+    },
+    {
+      "text": "um",
+      "offset": 0.471,
+      "duration": 0.145
+    },
+    {
+      "text": "rio",
+      "offset": 0.629,
+      "duration": 0.276
+    },
+    {
+      "text": "vira",
+      "offset": 0.918,
+      "duration": 0.263
+    },
+    {
+      "text": "fronteira",
+      "offset": 1.195,
+      "duration": 0.5
+    },
+    {
+      "text": "em",
+      "offset": 1.708,
+      "duration": 0.066
+    },
+    {
+      "text": "um",
+      "offset": 1.787,
+      "duration": 0.092
+    },
+    {
+      "text": "lugar",
+      "offset": 1.892,
+      "duration": 0.382
+    },
+    {
+      "text": "e",
+      "offset": 2.589,
+      "duration": 0.066
+    },
+    {
+      "text": "no",
+      "offset": 2.668,
+      "duration": 0.118
+    },
+    {
+      "text": "outro",
+      "offset": 2.8,
+      "duration": 0.316
+    },
+    {
+      "text": "corta",
+      "offset": 3.129,
+      "duration": 0.382
+    },
+    {
+      "text": "o",
+      "offset": 3.524,
+      "duration": 0.039
+    },
+    {
+      "text": "país",
+      "offset": 3.576,
+      "duration": 0.289
+    },
+    {
+      "text": "ao",
+      "offset": 3.879,
+      "duration": 0.171
+    },
+    {
+      "text": "meio",
+      "offset": 4.063,
+      "duration": 0.342
+    },
+    {
+      "text": "Um",
+      "offset": 5.316,
+      "duration": 0.224
+    },
+    {
+      "text": "rio",
+      "offset": 5.553,
+      "duration": 0.25
+    },
+    {
+      "text": "parece",
+      "offset": 5.816,
+      "duration": 0.421
+    },
+    {
+      "text": "a",
+      "offset": 6.25,
+      "duration": 0.039
+    },
+    {
+      "text": "fronteira",
+      "offset": 6.303,
+      "duration": 0.553
+    },
+    {
+      "text": "perfeita",
+      "offset": 6.868,
+      "duration": 0.632
+    },
+    {
+      "text": "É",
+      "offset": 8.408,
+      "duration": 0.145
+    },
+    {
+      "text": "fácil",
+      "offset": 8.566,
+      "duration": 0.5
+    },
+    {
+      "text": "de",
+      "offset": 9.079,
+      "duration": 0.118
+    },
+    {
+      "text": "ver",
+      "offset": 9.211,
+      "duration": 0.224
+    },
+    {
+      "text": "no",
+      "offset": 9.447,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 9.553,
+      "duration": 0.395
+    },
+    {
+      "text": "Às",
+      "offset": 10.855,
+      "duration": 0.276
+    },
+    {
+      "text": "vezes",
+      "offset": 11.145,
+      "duration": 0.461
+    },
+    {
+      "text": "ele",
+      "offset": 11.947,
+      "duration": 0.184
+    },
+    {
+      "text": "realmente",
+      "offset": 12.145,
+      "duration": 0.592
+    },
+    {
+      "text": "vira",
+      "offset": 12.75,
+      "duration": 0.211
+    },
+    {
+      "text": "a",
+      "offset": 12.974,
+      "duration": 0.026
+    },
+    {
+      "text": "divisa",
+      "offset": 13.013,
+      "duration": 0.5
+    },
+    {
+      "text": "de",
+      "offset": 13.763,
+      "duration": 0.105
+    },
+    {
+      "text": "um",
+      "offset": 13.882,
+      "duration": 0.145
+    },
+    {
+      "text": "lado",
+      "offset": 14.039,
+      "duration": 0.355
+    },
+    {
+      "text": "um",
+      "offset": 14.658,
+      "duration": 0.132
+    },
+    {
+      "text": "país",
+      "offset": 14.803,
+      "duration": 0.5
+    },
+    {
+      "text": "do",
+      "offset": 15.553,
+      "duration": 0.197
+    },
+    {
+      "text": "outro",
+      "offset": 15.763,
+      "duration": 0.382
+    },
+    {
+      "text": "outro",
+      "offset": 16.355,
+      "duration": 0.368
+    },
+    {
+      "text": "Mas",
+      "offset": 17.632,
+      "duration": 0.211
+    },
+    {
+      "text": "em",
+      "offset": 17.855,
+      "duration": 0.211
+    },
+    {
+      "text": "outros",
+      "offset": 18.079,
+      "duration": 0.342
+    },
+    {
+      "text": "lugares",
+      "offset": 18.434,
+      "duration": 0.579
+    },
+    {
+      "text": "o",
+      "offset": 19.342,
+      "duration": 0.092
+    },
+    {
+      "text": "rio",
+      "offset": 19.447,
+      "duration": 0.276
+    },
+    {
+      "text": "passa",
+      "offset": 19.737,
+      "duration": 0.355
+    },
+    {
+      "text": "por",
+      "offset": 20.105,
+      "duration": 0.184
+    },
+    {
+      "text": "dentro",
+      "offset": 20.303,
+      "duration": 0.316
+    },
+    {
+      "text": "do",
+      "offset": 20.632,
+      "duration": 0.105
+    },
+    {
+      "text": "mesmo",
+      "offset": 20.75,
+      "duration": 0.408
+    },
+    {
+      "text": "país",
+      "offset": 21.171,
+      "duration": 0.474
+    },
+    {
+      "text": "levando",
+      "offset": 21.934,
+      "duration": 0.526
+    },
+    {
+      "text": "vida",
+      "offset": 22.474,
+      "duration": 0.303
+    },
+    {
+      "text": "e",
+      "offset": 22.789,
+      "duration": 0.053
+    },
+    {
+      "text": "comércio",
+      "offset": 22.855,
+      "duration": 0.605
+    },
+    {
+      "text": "Quem",
+      "offset": 24.368,
+      "duration": 0.224
+    },
+    {
+      "text": "decide",
+      "offset": 24.605,
+      "duration": 0.539
+    },
+    {
+      "text": "isso",
+      "offset": 25.158,
+      "duration": 0.289
+    },
+    {
+      "text": "não",
+      "offset": 25.461,
+      "duration": 0.276
+    },
+    {
+      "text": "é",
+      "offset": 25.75,
+      "duration": 0.118
+    },
+    {
+      "text": "o",
+      "offset": 25.882,
+      "duration": 0.079
+    },
+    {
+      "text": "rio",
+      "offset": 25.974,
+      "duration": 0.303
+    },
+    {
+      "text": "É",
+      "offset": 27.184,
+      "duration": 0.118
+    },
+    {
+      "text": "a",
+      "offset": 27.316,
+      "duration": 0.053
+    },
+    {
+      "text": "história",
+      "offset": 27.382,
+      "duration": 0.487
+    },
+    {
+      "text": "guerra",
+      "offset": 28.092,
+      "duration": 0.408
+    },
+    {
+      "text": "acordo",
+      "offset": 28.645,
+      "duration": 0.566
+    },
+    {
+      "text": "política",
+      "offset": 29.487,
+      "duration": 0.592
+    },
+    {
+      "text": "e",
+      "offset": 30.092,
+      "duration": 0.066
+    },
+    {
+      "text": "geografia",
+      "offset": 30.171,
+      "duration": 0.75
+    },
+    {
+      "text": "E",
+      "offset": 31.829,
+      "duration": 0.118
+    },
+    {
+      "text": "tem",
+      "offset": 31.961,
+      "duration": 0.197
+    },
+    {
+      "text": "mais",
+      "offset": 32.171,
+      "duration": 0.447
+    },
+    {
+      "text": "rio",
+      "offset": 32.921,
+      "duration": 0.263
+    },
+    {
+      "text": "muda",
+      "offset": 33.197,
+      "duration": 0.368
+    },
+    {
+      "text": "de",
+      "offset": 33.579,
+      "duration": 0.118
+    },
+    {
+      "text": "curso",
+      "offset": 33.711,
+      "duration": 0.447
+    },
+    {
+      "text": "A",
+      "offset": 35.066,
+      "duration": 0.145
+    },
+    {
+      "text": "água",
+      "offset": 35.224,
+      "duration": 0.316
+    },
+    {
+      "text": "se",
+      "offset": 35.553,
+      "duration": 0.145
+    },
+    {
+      "text": "mexe",
+      "offset": 35.711,
+      "duration": 0.408
+    },
+    {
+      "text": "mas",
+      "offset": 36.447,
+      "duration": 0.092
+    },
+    {
+      "text": "a",
+      "offset": 36.553,
+      "duration": 0.145
+    },
+    {
+      "text": "fronteira",
+      "offset": 36.711,
+      "duration": 0.5
+    },
+    {
+      "text": "no",
+      "offset": 37.224,
+      "duration": 0.105
+    },
+    {
+      "text": "papel",
+      "offset": 37.342,
+      "duration": 0.434
+    },
+    {
+      "text": "nem",
+      "offset": 37.789,
+      "duration": 0.289
+    },
+    {
+      "text": "sempre",
+      "offset": 38.092,
+      "duration": 0.408
+    },
+    {
+      "text": "acompanha",
+      "offset": 38.513,
+      "duration": 0.605
+    },
+    {
+      "text": "Aí",
+      "offset": 40.026,
+      "duration": 0.329
+    },
+    {
+      "text": "uma",
+      "offset": 40.368,
+      "duration": 0.184
+    },
+    {
+      "text": "linha",
+      "offset": 40.566,
+      "duration": 0.263
+    },
+    {
+      "text": "azul",
+      "offset": 40.842,
+      "duration": 0.316
+    },
+    {
+      "text": "que",
+      "offset": 41.171,
+      "duration": 0.105
+    },
+    {
+      "text": "parecia",
+      "offset": 41.289,
+      "duration": 0.513
+    },
+    {
+      "text": "simples",
+      "offset": 41.816,
+      "duration": 0.513
+    },
+    {
+      "text": "pode",
+      "offset": 42.342,
+      "duration": 0.237
+    },
+    {
+      "text": "virar",
+      "offset": 42.592,
+      "duration": 0.355
+    },
+    {
+      "text": "dor",
+      "offset": 42.961,
+      "duration": 0.263
+    },
+    {
+      "text": "de",
+      "offset": 43.237,
+      "duration": 0.105
+    },
+    {
+      "text": "cabeça",
+      "offset": 43.355,
+      "duration": 0.526
+    },
+    {
+      "text": "O",
+      "offset": 44.789,
+      "duration": 0.118
+    },
+    {
+      "text": "rio",
+      "offset": 44.921,
+      "duration": 0.289
+    },
+    {
+      "text": "segue",
+      "offset": 45.224,
+      "duration": 0.355
+    },
+    {
+      "text": "o",
+      "offset": 45.592,
+      "duration": 0.026
+    },
+    {
+      "text": "caminho",
+      "offset": 45.632,
+      "duration": 0.408
+    },
+    {
+      "text": "dele",
+      "offset": 46.053,
+      "duration": 0.395
+    },
+    {
+      "text": "A",
+      "offset": 47.355,
+      "duration": 0.132
+    },
+    {
+      "text": "fronteira",
+      "offset": 47.5,
+      "duration": 0.579
+    },
+    {
+      "text": "é",
+      "offset": 48.092,
+      "duration": 0.026
+    },
+    {
+      "text": "que",
+      "offset": 48.132,
+      "duration": 0.171
+    },
+    {
+      "text": "tenta",
+      "offset": 48.316,
+      "duration": 0.276
+    },
+    {
+      "text": "acompanhar",
+      "offset": 48.605,
+      "duration": 0.579
+    }
+  ]
+}

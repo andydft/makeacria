@@ -76,6 +76,7 @@ import { BrasilChuvaEnergia, BCE_FPS, BCE_FRAMES } from "./videos/brasilChuvaEne
 import { LinhasNoMapa01PaisDentroDeOutro, LNM01_FPS, LNM01_FRAMES } from "./videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutro";
 import { LinhasNoMapa02FronteiraLinhaReta, LNM02_FPS, LNM02_FRAMES } from "./videos/linhasNoMapa02FronteiraLinhaReta/LinhasNoMapa02FronteiraLinhaReta";
 import { LinhasNoMapa03FusoHorarioBrasil, LNM03_FPS, LNM03_FRAMES } from "./videos/linhasNoMapa03FusoHorarioBrasil/LinhasNoMapa03FusoHorarioBrasil";
+import { LinhasNoMapa04RiosFronteira, LNM04_FPS, LNM04_FRAMES } from "./videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteira";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -197,6 +198,14 @@ export const RemotionRoot: React.FC = () => {
         component={LinhasNoMapa03FusoHorarioBrasil}
         fps={LNM03_FPS}
         durationInFrames={LNM03_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa04RiosFronteiraShort"
+        component={LinhasNoMapa04RiosFronteira}
+        fps={LNM04_FPS}
+        durationInFrames={LNM04_FRAMES}
         width={1080}
         height={1920}
       />
