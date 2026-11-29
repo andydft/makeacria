@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2=".2" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="55%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#172554"/></linearGradient><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity=".25"/></filter></defs>
+  <style>.o{stroke:#111827;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.L{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#FFF;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}.A{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#FACC15;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}.R{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#EF4444;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}
+  @keyframes f{from{opacity:0}to{opacity:1}}@keyframes u{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}@keyframes p{0%{opacity:0;transform:scale(.7)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}</style>
+  <g id="bg"><rect width="1080" height="1920" fill="url(#bg)"/></g>
+  <g id="scene">
+    <g filter="url(#sh)" style="animation:f .8s both">
+      <rect x="120" y="460" width="840" height="680" rx="40" fill="#1D4ED8" class="o"/>
+      <path d="M170 560h740v530H170z" fill="#22C55E" opacity=".95"/>
+      <!-- straight line cutting village -->
+      <path d="M540 460V1140" stroke="#FACC15" stroke-width="16" stroke-linecap="round" style="animation:pulse 1.8s infinite"/>
+      <!-- houses split -->
+      <g class="o" fill="#FFFFFF"><path d="M330 760l50-40 50 40v60h-100z"/><path d="M430 860l50-40 50 40v60h-100z"/><path d="M640 760l50-40 50 40v60h-100z"/><path d="M720 860l50-40 50 40v60h-100z"/></g>
+      <!-- people split -->
+      <g fill="#FCD34D" stroke="#111827" stroke-width="5"><circle cx="360" cy="940" r="22"/><circle cx="460" cy="960" r="22"/><circle cx="670" cy="940" r="22"/><circle cx="760" cy="960" r="22"/></g>
+    </g>
+    <g style="animation:p .6s .5s both"><rect x="350" y="1040" width="380" height="74" rx="18" fill="#111827"/><text x="540" y="1090" font-family="Montserrat,Arial Black,sans-serif" font-size="34" font-weight="900" fill="#EF4444" text-anchor="middle">CORTA POVOS</text></g>
+  </g>
+  <g id="fx"></g>
+  <g id="text"><g style="animation:u .7s .15s both"><text class="A" x="540" y="1500" font-size="64">ORGANIZADO</text><text class="L" x="540" y="1590" font-size="64">NO MAPA...</text></g></g>
+</svg>

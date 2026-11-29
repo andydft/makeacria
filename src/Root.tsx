@@ -74,6 +74,7 @@ import { LpInTheEndRefrain, LP_ITE_FRAMES, LP_ITE_FPS } from "./videos/lpInTheEn
 import { GameplayFarmStory, GFS_FRAMES, GFS_FPS } from "./videos/gameplayFarmStory/GameplayFarmStory";
 import { BrasilChuvaEnergia, BCE_FPS, BCE_FRAMES } from "./videos/brasilChuvaEnergia/BrasilChuvaEnergia";
 import { LinhasNoMapa01PaisDentroDeOutro, LNM01_FPS, LNM01_FRAMES } from "./videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutro";
+import { LinhasNoMapa02FronteiraLinhaReta, LNM02_FPS, LNM02_FRAMES } from "./videos/linhasNoMapa02FronteiraLinhaReta/LinhasNoMapa02FronteiraLinhaReta";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -179,6 +180,14 @@ export const RemotionRoot: React.FC = () => {
         component={LinhasNoMapa01PaisDentroDeOutro}
         fps={LNM01_FPS}
         durationInFrames={LNM01_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa02FronteiraLinhaRetaShort"
+        component={LinhasNoMapa02FronteiraLinhaReta}
+        fps={LNM02_FPS}
+        durationInFrames={LNM02_FRAMES}
         width={1080}
         height={1920}
       />

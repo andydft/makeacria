@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2=".2" y2="1"><stop offset="0%" stop-color="#1F2937"/><stop offset="55%" stop-color="#7F1D1D"/><stop offset="100%" stop-color="#111827"/></linearGradient><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity=".25"/></filter></defs>
+  <style>.o{stroke:#111827;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.L{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#FFF;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}.R{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#EF4444;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}.A{font-family:'Montserrat','Arial Black',sans-serif;font-weight:900;fill:#FACC15;stroke:#111827;stroke-width:18;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle}
+  @keyframes f{from{opacity:0}to{opacity:1}}@keyframes u{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}@keyframes p{0%{opacity:0;transform:scale(.7)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}</style>
+  <g id="bg"><rect width="1080" height="1920" fill="url(#bg)"/></g>
+  <g id="scene">
+    <g filter="url(#sh)" style="animation:f .8s both">
+      <rect x="120" y="460" width="840" height="680" rx="40" fill="#1F2937" class="o"/>
+      <path d="M540 460V1140" stroke="#FACC15" stroke-width="14" stroke-dasharray="24 18"/>
+      <!-- cracked ground / tension -->
+      <path d="M300 900l60 40 40-30 50 50 60-60 50 40 60-30 50 50 60-40" stroke="#EF4444" stroke-width="12" stroke-linecap="round" fill="none"/>
+      <g style="transform-origin:540px 740px;animation:pulse 1.6s ease-in-out infinite">
+        <circle cx="540" cy="740" r="90" fill="#EF4444" class="o"/>
+        <text x="540" y="765" font-family="Montserrat,Arial Black,sans-serif" font-size="110" font-weight="900" fill="#FFF" text-anchor="middle">!</text>
+      </g>
+    </g>
+  </g>
+  <g id="fx"></g>
+  <g id="text"><g style="animation:u .7s .15s both"><text class="R" x="540" y="1500" font-size="64">CONFUSA NA</text><text class="L" x="540" y="1590" font-size="64">VIDA REAL</text></g></g>
+</svg>

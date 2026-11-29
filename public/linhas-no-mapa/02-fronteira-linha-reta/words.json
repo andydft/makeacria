@@ -1,0 +1,463 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Tem fronteira no mundo que parece ter sido feita com régua. Quem fez isso?\nMuitas fronteiras seguem a natureza: rios, montanhas, mar.\nMas outras são linhas retas, perfeitas demais para serem naturais.\nIsso acontece quando fronteiras são desenhadas em mesa de negociação, longe do lugar real.\nMuitas vieram de acordos coloniais e decisões políticas.\nParece organizado no mapa. Mas essa linha pode cortar povos, vilas e histórias.\nQuando a linha ignora a vida real, o conflito pode nascer junto.\nNo mapa, é só uma reta. No mundo real, é uma cicatriz.",
+  "words": [
+    {
+      "text": "Tem",
+      "offset": 0.103,
+      "duration": 0.184
+    },
+    {
+      "text": "fronteira",
+      "offset": 0.3,
+      "duration": 0.526
+    },
+    {
+      "text": "no",
+      "offset": 0.839,
+      "duration": 0.105
+    },
+    {
+      "text": "mundo",
+      "offset": 0.958,
+      "duration": 0.316
+    },
+    {
+      "text": "que",
+      "offset": 1.287,
+      "duration": 0.105
+    },
+    {
+      "text": "parece",
+      "offset": 1.405,
+      "duration": 0.447
+    },
+    {
+      "text": "ter",
+      "offset": 1.866,
+      "duration": 0.158
+    },
+    {
+      "text": "sido",
+      "offset": 2.037,
+      "duration": 0.355
+    },
+    {
+      "text": "feita",
+      "offset": 2.405,
+      "duration": 0.355
+    },
+    {
+      "text": "com",
+      "offset": 2.774,
+      "duration": 0.171
+    },
+    {
+      "text": "régua",
+      "offset": 2.958,
+      "duration": 0.434
+    },
+    {
+      "text": "Quem",
+      "offset": 4.303,
+      "duration": 0.25
+    },
+    {
+      "text": "fez",
+      "offset": 4.566,
+      "duration": 0.237
+    },
+    {
+      "text": "isso",
+      "offset": 4.816,
+      "duration": 0.487
+    },
+    {
+      "text": "Muitas",
+      "offset": 6.211,
+      "duration": 0.447
+    },
+    {
+      "text": "fronteiras",
+      "offset": 6.671,
+      "duration": 0.553
+    },
+    {
+      "text": "seguem",
+      "offset": 7.237,
+      "duration": 0.329
+    },
+    {
+      "text": "a",
+      "offset": 7.579,
+      "duration": 0.039
+    },
+    {
+      "text": "natureza",
+      "offset": 7.632,
+      "duration": 0.645
+    },
+    {
+      "text": "rios",
+      "offset": 8.553,
+      "duration": 0.408
+    },
+    {
+      "text": "montanhas",
+      "offset": 9.132,
+      "duration": 0.803
+    },
+    {
+      "text": "mar.",
+      "offset": 10.118,
+      "duration": 0.289
+    },
+    {
+      "text": "Mas",
+      "offset": 11.316,
+      "duration": 0.211
+    },
+    {
+      "text": "outras",
+      "offset": 11.539,
+      "duration": 0.421
+    },
+    {
+      "text": "são",
+      "offset": 11.974,
+      "duration": 0.132
+    },
+    {
+      "text": "linhas",
+      "offset": 12.118,
+      "duration": 0.329
+    },
+    {
+      "text": "retas",
+      "offset": 12.461,
+      "duration": 0.5
+    },
+    {
+      "text": "perfeitas",
+      "offset": 13.197,
+      "duration": 0.592
+    },
+    {
+      "text": "demais",
+      "offset": 13.803,
+      "duration": 0.434
+    },
+    {
+      "text": "para",
+      "offset": 14.25,
+      "duration": 0.184
+    },
+    {
+      "text": "serem",
+      "offset": 14.447,
+      "duration": 0.289
+    },
+    {
+      "text": "naturais",
+      "offset": 14.75,
+      "duration": 0.684
+    },
+    {
+      "text": "Isso",
+      "offset": 16.342,
+      "duration": 0.289
+    },
+    {
+      "text": "acontece",
+      "offset": 16.645,
+      "duration": 0.645
+    },
+    {
+      "text": "quando",
+      "offset": 17.303,
+      "duration": 0.197
+    },
+    {
+      "text": "fronteiras",
+      "offset": 17.513,
+      "duration": 0.566
+    },
+    {
+      "text": "são",
+      "offset": 18.092,
+      "duration": 0.145
+    },
+    {
+      "text": "desenhadas",
+      "offset": 18.25,
+      "duration": 0.632
+    },
+    {
+      "text": "em",
+      "offset": 18.895,
+      "duration": 0.171
+    },
+    {
+      "text": "mesa",
+      "offset": 19.079,
+      "duration": 0.355
+    },
+    {
+      "text": "de",
+      "offset": 19.447,
+      "duration": 0.092
+    },
+    {
+      "text": "negociação",
+      "offset": 19.553,
+      "duration": 0.776
+    },
+    {
+      "text": "longe",
+      "offset": 20.592,
+      "duration": 0.395
+    },
+    {
+      "text": "do",
+      "offset": 21.0,
+      "duration": 0.079
+    },
+    {
+      "text": "lugar",
+      "offset": 21.092,
+      "duration": 0.329
+    },
+    {
+      "text": "real.",
+      "offset": 21.434,
+      "duration": 0.382
+    },
+    {
+      "text": "Muitas",
+      "offset": 22.724,
+      "duration": 0.421
+    },
+    {
+      "text": "vieram",
+      "offset": 23.158,
+      "duration": 0.395
+    },
+    {
+      "text": "de",
+      "offset": 23.566,
+      "duration": 0.079
+    },
+    {
+      "text": "acordos",
+      "offset": 23.658,
+      "duration": 0.474
+    },
+    {
+      "text": "coloniais",
+      "offset": 24.145,
+      "duration": 0.566
+    },
+    {
+      "text": "e",
+      "offset": 24.724,
+      "duration": 0.105
+    },
+    {
+      "text": "decisões",
+      "offset": 24.842,
+      "duration": 0.605
+    },
+    {
+      "text": "políticas",
+      "offset": 25.461,
+      "duration": 0.737
+    },
+    {
+      "text": "Parece",
+      "offset": 27.105,
+      "duration": 0.474
+    },
+    {
+      "text": "organizado",
+      "offset": 27.592,
+      "duration": 0.684
+    },
+    {
+      "text": "no",
+      "offset": 28.289,
+      "duration": 0.079
+    },
+    {
+      "text": "mapa",
+      "offset": 28.382,
+      "duration": 0.421
+    },
+    {
+      "text": "Mas",
+      "offset": 29.711,
+      "duration": 0.224
+    },
+    {
+      "text": "essa",
+      "offset": 29.947,
+      "duration": 0.303
+    },
+    {
+      "text": "linha",
+      "offset": 30.263,
+      "duration": 0.263
+    },
+    {
+      "text": "pode",
+      "offset": 30.539,
+      "duration": 0.237
+    },
+    {
+      "text": "cortar",
+      "offset": 30.789,
+      "duration": 0.434
+    },
+    {
+      "text": "povos",
+      "offset": 31.237,
+      "duration": 0.553
+    },
+    {
+      "text": "vilas",
+      "offset": 31.974,
+      "duration": 0.395
+    },
+    {
+      "text": "e",
+      "offset": 32.382,
+      "duration": 0.092
+    },
+    {
+      "text": "histórias",
+      "offset": 32.487,
+      "duration": 0.618
+    },
+    {
+      "text": "Quando",
+      "offset": 34.013,
+      "duration": 0.263
+    },
+    {
+      "text": "a",
+      "offset": 34.289,
+      "duration": 0.039
+    },
+    {
+      "text": "linha",
+      "offset": 34.342,
+      "duration": 0.237
+    },
+    {
+      "text": "ignora",
+      "offset": 34.592,
+      "duration": 0.408
+    },
+    {
+      "text": "a",
+      "offset": 35.013,
+      "duration": 0.026
+    },
+    {
+      "text": "vida",
+      "offset": 35.053,
+      "duration": 0.237
+    },
+    {
+      "text": "real",
+      "offset": 35.303,
+      "duration": 0.382
+    },
+    {
+      "text": "o",
+      "offset": 36.039,
+      "duration": 0.079
+    },
+    {
+      "text": "conflito",
+      "offset": 36.132,
+      "duration": 0.592
+    },
+    {
+      "text": "pode",
+      "offset": 36.737,
+      "duration": 0.25
+    },
+    {
+      "text": "nascer",
+      "offset": 37.0,
+      "duration": 0.355
+    },
+    {
+      "text": "junto",
+      "offset": 37.368,
+      "duration": 0.408
+    },
+    {
+      "text": "No",
+      "offset": 38.684,
+      "duration": 0.171
+    },
+    {
+      "text": "mapa",
+      "offset": 38.868,
+      "duration": 0.382
+    },
+    {
+      "text": "é",
+      "offset": 39.461,
+      "duration": 0.092
+    },
+    {
+      "text": "só",
+      "offset": 39.566,
+      "duration": 0.197
+    },
+    {
+      "text": "uma",
+      "offset": 39.776,
+      "duration": 0.197
+    },
+    {
+      "text": "reta",
+      "offset": 39.987,
+      "duration": 0.447
+    },
+    {
+      "text": "No",
+      "offset": 41.342,
+      "duration": 0.145
+    },
+    {
+      "text": "mundo",
+      "offset": 41.5,
+      "duration": 0.355
+    },
+    {
+      "text": "real",
+      "offset": 41.868,
+      "duration": 0.434
+    },
+    {
+      "text": "é",
+      "offset": 42.5,
+      "duration": 0.105
+    },
+    {
+      "text": "uma",
+      "offset": 42.618,
+      "duration": 0.184
+    },
+    {
+      "text": "cicatriz",
+      "offset": 42.816,
+      "duration": 0.816
+    }
+  ]
+}
