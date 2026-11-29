@@ -1,0 +1,483 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que o Brasil construiu uma capital bem no meio do mapa?\nPor muito tempo, a capital foi o Rio de Janeiro, lá no litoral.\nMas o governo queria levar desenvolvimento para o interior do país.\nA ideia era ter uma capital mais central, representando melhor o território.\nEntão Brasília foi planejada do zero e inaugurada em mil novecentos e sessenta.\nA cidade foi desenhada em forma de avião, no meio do cerrado.\nNão foi só mudar prédios. Foi mudar o centro de gravidade do Brasil.\nUma capital nova, colocada bem no coração do mapa.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.197
+    },
+    {
+      "text": "que",
+      "offset": 0.313,
+      "duration": 0.171
+    },
+    {
+      "text": "o",
+      "offset": 0.497,
+      "duration": 0.066
+    },
+    {
+      "text": "Brasil",
+      "offset": 0.576,
+      "duration": 0.447
+    },
+    {
+      "text": "construiu",
+      "offset": 1.037,
+      "duration": 0.5
+    },
+    {
+      "text": "uma",
+      "offset": 1.55,
+      "duration": 0.118
+    },
+    {
+      "text": "capital",
+      "offset": 1.682,
+      "duration": 0.461
+    },
+    {
+      "text": "bem",
+      "offset": 2.155,
+      "duration": 0.224
+    },
+    {
+      "text": "no",
+      "offset": 2.392,
+      "duration": 0.105
+    },
+    {
+      "text": "meio",
+      "offset": 2.511,
+      "duration": 0.263
+    },
+    {
+      "text": "do",
+      "offset": 2.787,
+      "duration": 0.118
+    },
+    {
+      "text": "mapa",
+      "offset": 2.918,
+      "duration": 0.382
+    },
+    {
+      "text": "Por",
+      "offset": 4.211,
+      "duration": 0.171
+    },
+    {
+      "text": "muito",
+      "offset": 4.395,
+      "duration": 0.395
+    },
+    {
+      "text": "tempo",
+      "offset": 4.803,
+      "duration": 0.408
+    },
+    {
+      "text": "a",
+      "offset": 5.382,
+      "duration": 0.066
+    },
+    {
+      "text": "capital",
+      "offset": 5.461,
+      "duration": 0.5
+    },
+    {
+      "text": "foi",
+      "offset": 5.974,
+      "duration": 0.184
+    },
+    {
+      "text": "o",
+      "offset": 6.171,
+      "duration": 0.053
+    },
+    {
+      "text": "Rio",
+      "offset": 6.237,
+      "duration": 0.237
+    },
+    {
+      "text": "de",
+      "offset": 6.487,
+      "duration": 0.079
+    },
+    {
+      "text": "Janeiro",
+      "offset": 6.579,
+      "duration": 0.513
+    },
+    {
+      "text": "lá",
+      "offset": 7.368,
+      "duration": 0.184
+    },
+    {
+      "text": "no",
+      "offset": 7.566,
+      "duration": 0.079
+    },
+    {
+      "text": "litoral",
+      "offset": 7.658,
+      "duration": 0.526
+    },
+    {
+      "text": "Mas",
+      "offset": 9.092,
+      "duration": 0.224
+    },
+    {
+      "text": "o",
+      "offset": 9.329,
+      "duration": 0.132
+    },
+    {
+      "text": "governo",
+      "offset": 9.474,
+      "duration": 0.513
+    },
+    {
+      "text": "queria",
+      "offset": 10.0,
+      "duration": 0.263
+    },
+    {
+      "text": "levar",
+      "offset": 10.276,
+      "duration": 0.355
+    },
+    {
+      "text": "desenvolvimento",
+      "offset": 10.645,
+      "duration": 0.908
+    },
+    {
+      "text": "para",
+      "offset": 11.566,
+      "duration": 0.184
+    },
+    {
+      "text": "o",
+      "offset": 11.763,
+      "duration": 0.013
+    },
+    {
+      "text": "interior",
+      "offset": 11.789,
+      "duration": 0.539
+    },
+    {
+      "text": "do",
+      "offset": 12.342,
+      "duration": 0.105
+    },
+    {
+      "text": "país",
+      "offset": 12.461,
+      "duration": 0.513
+    },
+    {
+      "text": "A",
+      "offset": 13.882,
+      "duration": 0.145
+    },
+    {
+      "text": "ideia",
+      "offset": 14.039,
+      "duration": 0.395
+    },
+    {
+      "text": "era",
+      "offset": 14.447,
+      "duration": 0.197
+    },
+    {
+      "text": "ter",
+      "offset": 14.658,
+      "duration": 0.158
+    },
+    {
+      "text": "uma",
+      "offset": 14.829,
+      "duration": 0.158
+    },
+    {
+      "text": "capital",
+      "offset": 15.0,
+      "duration": 0.5
+    },
+    {
+      "text": "mais",
+      "offset": 15.513,
+      "duration": 0.237
+    },
+    {
+      "text": "central",
+      "offset": 15.763,
+      "duration": 0.487
+    },
+    {
+      "text": "representando",
+      "offset": 16.539,
+      "duration": 0.763
+    },
+    {
+      "text": "melhor",
+      "offset": 17.316,
+      "duration": 0.355
+    },
+    {
+      "text": "o",
+      "offset": 17.684,
+      "duration": 0.039
+    },
+    {
+      "text": "território",
+      "offset": 17.737,
+      "duration": 0.592
+    },
+    {
+      "text": "Então",
+      "offset": 19.237,
+      "duration": 0.408
+    },
+    {
+      "text": "Brasília",
+      "offset": 19.658,
+      "duration": 0.539
+    },
+    {
+      "text": "foi",
+      "offset": 20.211,
+      "duration": 0.145
+    },
+    {
+      "text": "planejada",
+      "offset": 20.368,
+      "duration": 0.632
+    },
+    {
+      "text": "do",
+      "offset": 21.013,
+      "duration": 0.118
+    },
+    {
+      "text": "zero",
+      "offset": 21.145,
+      "duration": 0.368
+    },
+    {
+      "text": "e",
+      "offset": 21.526,
+      "duration": 0.026
+    },
+    {
+      "text": "inaugurada",
+      "offset": 21.566,
+      "duration": 0.618
+    },
+    {
+      "text": "em",
+      "offset": 22.197,
+      "duration": 0.066
+    },
+    {
+      "text": "mil",
+      "offset": 22.276,
+      "duration": 0.158
+    },
+    {
+      "text": "novecentos",
+      "offset": 22.447,
+      "duration": 0.645
+    },
+    {
+      "text": "e",
+      "offset": 23.105,
+      "duration": 0.118
+    },
+    {
+      "text": "sessenta",
+      "offset": 23.237,
+      "duration": 0.553
+    },
+    {
+      "text": "A",
+      "offset": 24.697,
+      "duration": 0.105
+    },
+    {
+      "text": "cidade",
+      "offset": 24.816,
+      "duration": 0.579
+    },
+    {
+      "text": "foi",
+      "offset": 25.408,
+      "duration": 0.145
+    },
+    {
+      "text": "desenhada",
+      "offset": 25.566,
+      "duration": 0.566
+    },
+    {
+      "text": "em",
+      "offset": 26.145,
+      "duration": 0.066
+    },
+    {
+      "text": "forma",
+      "offset": 26.224,
+      "duration": 0.408
+    },
+    {
+      "text": "de",
+      "offset": 26.645,
+      "duration": 0.079
+    },
+    {
+      "text": "avião",
+      "offset": 26.737,
+      "duration": 0.408
+    },
+    {
+      "text": "no",
+      "offset": 27.487,
+      "duration": 0.132
+    },
+    {
+      "text": "meio",
+      "offset": 27.632,
+      "duration": 0.329
+    },
+    {
+      "text": "do",
+      "offset": 27.974,
+      "duration": 0.118
+    },
+    {
+      "text": "cerrado",
+      "offset": 28.105,
+      "duration": 0.605
+    },
+    {
+      "text": "Não",
+      "offset": 29.618,
+      "duration": 0.276
+    },
+    {
+      "text": "foi",
+      "offset": 29.908,
+      "duration": 0.197
+    },
+    {
+      "text": "só",
+      "offset": 30.118,
+      "duration": 0.158
+    },
+    {
+      "text": "mudar",
+      "offset": 30.289,
+      "duration": 0.355
+    },
+    {
+      "text": "prédios",
+      "offset": 30.658,
+      "duration": 0.618
+    },
+    {
+      "text": "Foi",
+      "offset": 32.184,
+      "duration": 0.224
+    },
+    {
+      "text": "mudar",
+      "offset": 32.421,
+      "duration": 0.421
+    },
+    {
+      "text": "o",
+      "offset": 32.855,
+      "duration": 0.066
+    },
+    {
+      "text": "centro",
+      "offset": 32.934,
+      "duration": 0.487
+    },
+    {
+      "text": "de",
+      "offset": 33.434,
+      "duration": 0.066
+    },
+    {
+      "text": "gravidade",
+      "offset": 33.513,
+      "duration": 0.605
+    },
+    {
+      "text": "do",
+      "offset": 34.132,
+      "duration": 0.079
+    },
+    {
+      "text": "Brasil",
+      "offset": 34.224,
+      "duration": 0.487
+    },
+    {
+      "text": "Uma",
+      "offset": 35.618,
+      "duration": 0.263
+    },
+    {
+      "text": "capital",
+      "offset": 35.895,
+      "duration": 0.474
+    },
+    {
+      "text": "nova",
+      "offset": 36.382,
+      "duration": 0.434
+    },
+    {
+      "text": "colocada",
+      "offset": 37.066,
+      "duration": 0.618
+    },
+    {
+      "text": "bem",
+      "offset": 37.697,
+      "duration": 0.276
+    },
+    {
+      "text": "no",
+      "offset": 37.987,
+      "duration": 0.105
+    },
+    {
+      "text": "coração",
+      "offset": 38.105,
+      "duration": 0.553
+    },
+    {
+      "text": "do",
+      "offset": 38.671,
+      "duration": 0.105
+    },
+    {
+      "text": "mapa",
+      "offset": 38.789,
+      "duration": 0.382
+    }
+  ]
+}

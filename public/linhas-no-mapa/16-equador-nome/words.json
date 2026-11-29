@@ -1,0 +1,458 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que existe um país chamado Equador?\nO nome vem de uma linha invisível que corta a Terra ao meio: a linha do Equador.\nEssa linha divide o planeta entre hemisfério norte e hemisfério sul.\nE o país Equador fica justamente atravessado por essa linha.\nPor isso, em alguns pontos, você pode ficar com um pé de cada lado do mundo.\nO nome do país é literalmente uma referência à sua posição no globo.\nGeografia no mapa, e no próprio nome.\nUm país batizado pela linha que divide o planeta.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.197
+    },
+    {
+      "text": "que",
+      "offset": 0.313,
+      "duration": 0.171
+    },
+    {
+      "text": "existe",
+      "offset": 0.497,
+      "duration": 0.5
+    },
+    {
+      "text": "um",
+      "offset": 1.011,
+      "duration": 0.066
+    },
+    {
+      "text": "país",
+      "offset": 1.089,
+      "duration": 0.303
+    },
+    {
+      "text": "chamado",
+      "offset": 1.405,
+      "duration": 0.421
+    },
+    {
+      "text": "Equador",
+      "offset": 1.839,
+      "duration": 0.487
+    },
+    {
+      "text": "O",
+      "offset": 3.237,
+      "duration": 0.118
+    },
+    {
+      "text": "nome",
+      "offset": 3.368,
+      "duration": 0.342
+    },
+    {
+      "text": "vem",
+      "offset": 3.724,
+      "duration": 0.224
+    },
+    {
+      "text": "de",
+      "offset": 3.961,
+      "duration": 0.079
+    },
+    {
+      "text": "uma",
+      "offset": 4.053,
+      "duration": 0.132
+    },
+    {
+      "text": "linha",
+      "offset": 4.197,
+      "duration": 0.211
+    },
+    {
+      "text": "invisível",
+      "offset": 4.421,
+      "duration": 0.579
+    },
+    {
+      "text": "que",
+      "offset": 5.013,
+      "duration": 0.132
+    },
+    {
+      "text": "corta",
+      "offset": 5.158,
+      "duration": 0.355
+    },
+    {
+      "text": "a",
+      "offset": 5.526,
+      "duration": 0.039
+    },
+    {
+      "text": "Terra",
+      "offset": 5.579,
+      "duration": 0.25
+    },
+    {
+      "text": "ao",
+      "offset": 5.842,
+      "duration": 0.105
+    },
+    {
+      "text": "meio",
+      "offset": 5.961,
+      "duration": 0.316
+    },
+    {
+      "text": "a",
+      "offset": 6.513,
+      "duration": 0.092
+    },
+    {
+      "text": "linha",
+      "offset": 6.618,
+      "duration": 0.303
+    },
+    {
+      "text": "do",
+      "offset": 6.934,
+      "duration": 0.132
+    },
+    {
+      "text": "Equador",
+      "offset": 7.079,
+      "duration": 0.513
+    },
+    {
+      "text": "Essa",
+      "offset": 8.5,
+      "duration": 0.316
+    },
+    {
+      "text": "linha",
+      "offset": 8.829,
+      "duration": 0.263
+    },
+    {
+      "text": "divide",
+      "offset": 9.105,
+      "duration": 0.368
+    },
+    {
+      "text": "o",
+      "offset": 9.487,
+      "duration": 0.026
+    },
+    {
+      "text": "planeta",
+      "offset": 9.526,
+      "duration": 0.487
+    },
+    {
+      "text": "entre",
+      "offset": 10.026,
+      "duration": 0.211
+    },
+    {
+      "text": "hemisfério",
+      "offset": 10.25,
+      "duration": 0.513
+    },
+    {
+      "text": "norte",
+      "offset": 10.776,
+      "duration": 0.461
+    },
+    {
+      "text": "e",
+      "offset": 11.25,
+      "duration": 0.026
+    },
+    {
+      "text": "hemisfério",
+      "offset": 11.289,
+      "duration": 0.526
+    },
+    {
+      "text": "sul.",
+      "offset": 11.829,
+      "duration": 0.329
+    },
+    {
+      "text": "E",
+      "offset": 13.066,
+      "duration": 0.132
+    },
+    {
+      "text": "o",
+      "offset": 13.211,
+      "duration": 0.053
+    },
+    {
+      "text": "país",
+      "offset": 13.276,
+      "duration": 0.316
+    },
+    {
+      "text": "Equador",
+      "offset": 13.605,
+      "duration": 0.566
+    },
+    {
+      "text": "fica",
+      "offset": 14.184,
+      "duration": 0.276
+    },
+    {
+      "text": "justamente",
+      "offset": 14.474,
+      "duration": 0.658
+    },
+    {
+      "text": "atravessado",
+      "offset": 15.145,
+      "duration": 0.697
+    },
+    {
+      "text": "por",
+      "offset": 15.855,
+      "duration": 0.158
+    },
+    {
+      "text": "essa",
+      "offset": 16.026,
+      "duration": 0.276
+    },
+    {
+      "text": "linha",
+      "offset": 16.316,
+      "duration": 0.355
+    },
+    {
+      "text": "Por",
+      "offset": 17.579,
+      "duration": 0.197
+    },
+    {
+      "text": "isso",
+      "offset": 17.789,
+      "duration": 0.355
+    },
+    {
+      "text": "em",
+      "offset": 18.263,
+      "duration": 0.105
+    },
+    {
+      "text": "alguns",
+      "offset": 18.382,
+      "duration": 0.421
+    },
+    {
+      "text": "pontos",
+      "offset": 18.816,
+      "duration": 0.526
+    },
+    {
+      "text": "você",
+      "offset": 19.579,
+      "duration": 0.303
+    },
+    {
+      "text": "pode",
+      "offset": 19.895,
+      "duration": 0.303
+    },
+    {
+      "text": "ficar",
+      "offset": 20.211,
+      "duration": 0.303
+    },
+    {
+      "text": "com",
+      "offset": 20.526,
+      "duration": 0.211
+    },
+    {
+      "text": "um",
+      "offset": 20.75,
+      "duration": 0.079
+    },
+    {
+      "text": "pé",
+      "offset": 20.842,
+      "duration": 0.224
+    },
+    {
+      "text": "de",
+      "offset": 21.079,
+      "duration": 0.118
+    },
+    {
+      "text": "cada",
+      "offset": 21.211,
+      "duration": 0.276
+    },
+    {
+      "text": "lado",
+      "offset": 21.5,
+      "duration": 0.342
+    },
+    {
+      "text": "do",
+      "offset": 21.855,
+      "duration": 0.092
+    },
+    {
+      "text": "mundo",
+      "offset": 21.961,
+      "duration": 0.382
+    },
+    {
+      "text": "O",
+      "offset": 23.25,
+      "duration": 0.132
+    },
+    {
+      "text": "nome",
+      "offset": 23.395,
+      "duration": 0.355
+    },
+    {
+      "text": "do",
+      "offset": 23.763,
+      "duration": 0.132
+    },
+    {
+      "text": "país",
+      "offset": 23.908,
+      "duration": 0.316
+    },
+    {
+      "text": "é",
+      "offset": 24.237,
+      "duration": 0.132
+    },
+    {
+      "text": "literalmente",
+      "offset": 24.382,
+      "duration": 0.711
+    },
+    {
+      "text": "uma",
+      "offset": 25.105,
+      "duration": 0.118
+    },
+    {
+      "text": "referência",
+      "offset": 25.237,
+      "duration": 0.605
+    },
+    {
+      "text": "à",
+      "offset": 25.855,
+      "duration": 0.026
+    },
+    {
+      "text": "sua",
+      "offset": 25.895,
+      "duration": 0.263
+    },
+    {
+      "text": "posição",
+      "offset": 26.171,
+      "duration": 0.513
+    },
+    {
+      "text": "no",
+      "offset": 26.697,
+      "duration": 0.105
+    },
+    {
+      "text": "globo",
+      "offset": 26.816,
+      "duration": 0.421
+    },
+    {
+      "text": "Geografia",
+      "offset": 28.145,
+      "duration": 0.697
+    },
+    {
+      "text": "no",
+      "offset": 28.855,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 28.961,
+      "duration": 0.382
+    },
+    {
+      "text": "e",
+      "offset": 29.605,
+      "duration": 0.079
+    },
+    {
+      "text": "no",
+      "offset": 29.697,
+      "duration": 0.132
+    },
+    {
+      "text": "próprio",
+      "offset": 29.842,
+      "duration": 0.395
+    },
+    {
+      "text": "nome",
+      "offset": 30.25,
+      "duration": 0.408
+    },
+    {
+      "text": "Um",
+      "offset": 31.566,
+      "duration": 0.171
+    },
+    {
+      "text": "país",
+      "offset": 31.75,
+      "duration": 0.316
+    },
+    {
+      "text": "batizado",
+      "offset": 32.079,
+      "duration": 0.684
+    },
+    {
+      "text": "pela",
+      "offset": 32.776,
+      "duration": 0.197
+    },
+    {
+      "text": "linha",
+      "offset": 32.987,
+      "duration": 0.289
+    },
+    {
+      "text": "que",
+      "offset": 33.289,
+      "duration": 0.105
+    },
+    {
+      "text": "divide",
+      "offset": 33.408,
+      "duration": 0.434
+    },
+    {
+      "text": "o",
+      "offset": 33.855,
+      "duration": 0.026
+    },
+    {
+      "text": "planeta",
+      "offset": 33.895,
+      "duration": 0.539
+    }
+  ]
+}

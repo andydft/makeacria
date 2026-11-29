@@ -1,0 +1,468 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Como o mesmo país pode estar em dois continentes ao mesmo tempo?\nA Rússia é tão grande que se espalha pela Europa e pela Ásia.\nA linha que costuma separar os dois continentes passa pelos Montes Urais.\nDo lado oeste, fica a parte europeia. Do lado leste, a parte asiática.\nIsso faz da Rússia o maior país do mundo em área.\nMas a maior parte da população vive na porção europeia.\nUm único país, dois continentes no mesmo mapa.\nQuando o país é gigantesco, até o continente muda no meio do caminho.",
+  "words": [
+    {
+      "text": "Como",
+      "offset": 0.103,
+      "duration": 0.289
+    },
+    {
+      "text": "o",
+      "offset": 0.405,
+      "duration": 0.026
+    },
+    {
+      "text": "mesmo",
+      "offset": 0.445,
+      "duration": 0.395
+    },
+    {
+      "text": "país",
+      "offset": 0.853,
+      "duration": 0.395
+    },
+    {
+      "text": "pode",
+      "offset": 1.261,
+      "duration": 0.25
+    },
+    {
+      "text": "estar",
+      "offset": 1.524,
+      "duration": 0.289
+    },
+    {
+      "text": "em",
+      "offset": 1.826,
+      "duration": 0.105
+    },
+    {
+      "text": "dois",
+      "offset": 1.945,
+      "duration": 0.316
+    },
+    {
+      "text": "continentes",
+      "offset": 2.274,
+      "duration": 0.618
+    },
+    {
+      "text": "ao",
+      "offset": 2.905,
+      "duration": 0.158
+    },
+    {
+      "text": "mesmo",
+      "offset": 3.076,
+      "duration": 0.368
+    },
+    {
+      "text": "tempo",
+      "offset": 3.458,
+      "duration": 0.408
+    },
+    {
+      "text": "A",
+      "offset": 4.776,
+      "duration": 0.132
+    },
+    {
+      "text": "Rússia",
+      "offset": 4.921,
+      "duration": 0.342
+    },
+    {
+      "text": "é",
+      "offset": 5.276,
+      "duration": 0.026
+    },
+    {
+      "text": "tão",
+      "offset": 5.316,
+      "duration": 0.197
+    },
+    {
+      "text": "grande",
+      "offset": 5.526,
+      "duration": 0.408
+    },
+    {
+      "text": "que",
+      "offset": 5.947,
+      "duration": 0.092
+    },
+    {
+      "text": "se",
+      "offset": 6.053,
+      "duration": 0.105
+    },
+    {
+      "text": "espalha",
+      "offset": 6.171,
+      "duration": 0.434
+    },
+    {
+      "text": "pela",
+      "offset": 6.618,
+      "duration": 0.158
+    },
+    {
+      "text": "Europa",
+      "offset": 6.789,
+      "duration": 0.447
+    },
+    {
+      "text": "e",
+      "offset": 7.25,
+      "duration": 0.039
+    },
+    {
+      "text": "pela",
+      "offset": 7.303,
+      "duration": 0.237
+    },
+    {
+      "text": "Ásia",
+      "offset": 7.553,
+      "duration": 0.368
+    },
+    {
+      "text": "A",
+      "offset": 8.829,
+      "duration": 0.118
+    },
+    {
+      "text": "linha",
+      "offset": 8.961,
+      "duration": 0.316
+    },
+    {
+      "text": "que",
+      "offset": 9.289,
+      "duration": 0.132
+    },
+    {
+      "text": "costuma",
+      "offset": 9.434,
+      "duration": 0.461
+    },
+    {
+      "text": "separar",
+      "offset": 9.908,
+      "duration": 0.487
+    },
+    {
+      "text": "os",
+      "offset": 10.408,
+      "duration": 0.145
+    },
+    {
+      "text": "dois",
+      "offset": 10.566,
+      "duration": 0.316
+    },
+    {
+      "text": "continentes",
+      "offset": 10.895,
+      "duration": 0.697
+    },
+    {
+      "text": "passa",
+      "offset": 11.605,
+      "duration": 0.329
+    },
+    {
+      "text": "pelos",
+      "offset": 11.947,
+      "duration": 0.303
+    },
+    {
+      "text": "Montes",
+      "offset": 12.263,
+      "duration": 0.408
+    },
+    {
+      "text": "Urais",
+      "offset": 12.684,
+      "duration": 0.539
+    },
+    {
+      "text": "Do",
+      "offset": 14.132,
+      "duration": 0.197
+    },
+    {
+      "text": "lado",
+      "offset": 14.342,
+      "duration": 0.368
+    },
+    {
+      "text": "oeste",
+      "offset": 14.724,
+      "duration": 0.461
+    },
+    {
+      "text": "fica",
+      "offset": 15.447,
+      "duration": 0.263
+    },
+    {
+      "text": "a",
+      "offset": 15.724,
+      "duration": 0.066
+    },
+    {
+      "text": "parte",
+      "offset": 15.803,
+      "duration": 0.329
+    },
+    {
+      "text": "europeia",
+      "offset": 16.145,
+      "duration": 0.592
+    },
+    {
+      "text": "Do",
+      "offset": 17.645,
+      "duration": 0.197
+    },
+    {
+      "text": "lado",
+      "offset": 17.855,
+      "duration": 0.382
+    },
+    {
+      "text": "leste",
+      "offset": 18.25,
+      "duration": 0.513
+    },
+    {
+      "text": "a",
+      "offset": 18.947,
+      "duration": 0.132
+    },
+    {
+      "text": "parte",
+      "offset": 19.092,
+      "duration": 0.355
+    },
+    {
+      "text": "asiática",
+      "offset": 19.461,
+      "duration": 0.645
+    },
+    {
+      "text": "Isso",
+      "offset": 21.013,
+      "duration": 0.382
+    },
+    {
+      "text": "faz",
+      "offset": 21.408,
+      "duration": 0.276
+    },
+    {
+      "text": "da",
+      "offset": 21.697,
+      "duration": 0.132
+    },
+    {
+      "text": "Rússia",
+      "offset": 21.842,
+      "duration": 0.342
+    },
+    {
+      "text": "o",
+      "offset": 22.197,
+      "duration": 0.026
+    },
+    {
+      "text": "maior",
+      "offset": 22.237,
+      "duration": 0.303
+    },
+    {
+      "text": "país",
+      "offset": 22.553,
+      "duration": 0.421
+    },
+    {
+      "text": "do",
+      "offset": 22.987,
+      "duration": 0.105
+    },
+    {
+      "text": "mundo",
+      "offset": 23.105,
+      "duration": 0.342
+    },
+    {
+      "text": "em",
+      "offset": 23.461,
+      "duration": 0.092
+    },
+    {
+      "text": "área",
+      "offset": 23.566,
+      "duration": 0.303
+    },
+    {
+      "text": "Mas",
+      "offset": 24.776,
+      "duration": 0.197
+    },
+    {
+      "text": "a",
+      "offset": 24.987,
+      "duration": 0.118
+    },
+    {
+      "text": "maior",
+      "offset": 25.118,
+      "duration": 0.316
+    },
+    {
+      "text": "parte",
+      "offset": 25.447,
+      "duration": 0.395
+    },
+    {
+      "text": "da",
+      "offset": 25.855,
+      "duration": 0.105
+    },
+    {
+      "text": "população",
+      "offset": 25.974,
+      "duration": 0.737
+    },
+    {
+      "text": "vive",
+      "offset": 26.724,
+      "duration": 0.289
+    },
+    {
+      "text": "na",
+      "offset": 27.026,
+      "duration": 0.118
+    },
+    {
+      "text": "porção",
+      "offset": 27.158,
+      "duration": 0.434
+    },
+    {
+      "text": "europeia",
+      "offset": 27.605,
+      "duration": 0.592
+    },
+    {
+      "text": "Um",
+      "offset": 29.105,
+      "duration": 0.171
+    },
+    {
+      "text": "único",
+      "offset": 29.289,
+      "duration": 0.303
+    },
+    {
+      "text": "país",
+      "offset": 29.605,
+      "duration": 0.474
+    },
+    {
+      "text": "dois",
+      "offset": 30.355,
+      "duration": 0.355
+    },
+    {
+      "text": "continentes",
+      "offset": 30.724,
+      "duration": 0.684
+    },
+    {
+      "text": "no",
+      "offset": 31.421,
+      "duration": 0.092
+    },
+    {
+      "text": "mesmo",
+      "offset": 31.526,
+      "duration": 0.342
+    },
+    {
+      "text": "mapa",
+      "offset": 31.882,
+      "duration": 0.382
+    },
+    {
+      "text": "Quando",
+      "offset": 33.171,
+      "duration": 0.303
+    },
+    {
+      "text": "o",
+      "offset": 33.487,
+      "duration": 0.039
+    },
+    {
+      "text": "país",
+      "offset": 33.539,
+      "duration": 0.342
+    },
+    {
+      "text": "é",
+      "offset": 33.895,
+      "duration": 0.145
+    },
+    {
+      "text": "gigantesco",
+      "offset": 34.053,
+      "duration": 0.829
+    },
+    {
+      "text": "até",
+      "offset": 35.079,
+      "duration": 0.303
+    },
+    {
+      "text": "o",
+      "offset": 35.395,
+      "duration": 0.053
+    },
+    {
+      "text": "continente",
+      "offset": 35.461,
+      "duration": 0.618
+    },
+    {
+      "text": "muda",
+      "offset": 36.092,
+      "duration": 0.289
+    },
+    {
+      "text": "no",
+      "offset": 36.395,
+      "duration": 0.105
+    },
+    {
+      "text": "meio",
+      "offset": 36.513,
+      "duration": 0.25
+    },
+    {
+      "text": "do",
+      "offset": 36.776,
+      "duration": 0.132
+    },
+    {
+      "text": "caminho",
+      "offset": 36.921,
+      "duration": 0.513
+    }
+  ]
+}

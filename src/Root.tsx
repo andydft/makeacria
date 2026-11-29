@@ -89,6 +89,22 @@ import { LinhasNoMapa07ChileComprido, LNM07_FPS, LNM07_FRAMES } from "./videos/l
 import { LinhasNoMapa07ChileCompridoAmbiente, LNM07A_FPS, LNM07A_FRAMES } from "./videos/linhasNoMapa07ChileComprido/LinhasNoMapa07ChileCompridoAmbiente";
 import { LinhasNoMapa08PaisesMultiplasCapitais, LNM08_FPS, LNM08_FRAMES } from "./videos/linhasNoMapa08PaisesMultiplasCapitais/LinhasNoMapa08PaisesMultiplasCapitais";
 import { LinhasNoMapa08PaisesMultiplasCapitaisAmbiente, LNM08A_FPS, LNM08A_FRAMES } from "./videos/linhasNoMapa08PaisesMultiplasCapitais/LinhasNoMapa08PaisesMultiplasCapitaisAmbiente";
+import { LinhasNoMapa09BrasilFronteiras, LNM09_FPS, LNM09_FRAMES } from "./videos/linhasNoMapa09BrasilFronteiras/LinhasNoMapa09BrasilFronteiras";
+import { LinhasNoMapa09BrasilFronteirasAmbiente, LNM09A_FPS, LNM09A_FRAMES } from "./videos/linhasNoMapa09BrasilFronteiras/LinhasNoMapa09BrasilFronteirasAmbiente";
+import { LinhasNoMapa10BrasiliaCentro, LNM10_FPS, LNM10_FRAMES } from "./videos/linhasNoMapa10BrasiliaCentro/LinhasNoMapa10BrasiliaCentro";
+import { LinhasNoMapa10BrasiliaCentroAmbiente, LNM10A_FPS, LNM10A_FRAMES } from "./videos/linhasNoMapa10BrasiliaCentro/LinhasNoMapa10BrasiliaCentroAmbiente";
+import { LinhasNoMapa11NoronhaLonge, LNM11_FPS, LNM11_FRAMES } from "./videos/linhasNoMapa11NoronhaLonge/LinhasNoMapa11NoronhaLonge";
+import { LinhasNoMapa11NoronhaLongeAmbiente, LNM11A_FPS, LNM11A_FRAMES } from "./videos/linhasNoMapa11NoronhaLonge/LinhasNoMapa11NoronhaLongeAmbiente";
+import { LinhasNoMapa12MonteCaburaiNorte, LNM12_FPS, LNM12_FRAMES } from "./videos/linhasNoMapa12MonteCaburaiNorte/LinhasNoMapa12MonteCaburaiNorte";
+import { LinhasNoMapa12MonteCaburaiNorteAmbiente, LNM12A_FPS, LNM12A_FRAMES } from "./videos/linhasNoMapa12MonteCaburaiNorte/LinhasNoMapa12MonteCaburaiNorteAmbiente";
+import { LinhasNoMapa13AlascaEua, LNM13_FPS, LNM13_FRAMES } from "./videos/linhasNoMapa13AlascaEua/LinhasNoMapa13AlascaEua";
+import { LinhasNoMapa13AlascaEuaAmbiente, LNM13A_FPS, LNM13A_FRAMES } from "./videos/linhasNoMapa13AlascaEua/LinhasNoMapa13AlascaEuaAmbiente";
+import { LinhasNoMapa14CanalPanama, LNM14_FPS, LNM14_FRAMES } from "./videos/linhasNoMapa14CanalPanama/LinhasNoMapa14CanalPanama";
+import { LinhasNoMapa14CanalPanamaAmbiente, LNM14A_FPS, LNM14A_FRAMES } from "./videos/linhasNoMapa14CanalPanama/LinhasNoMapa14CanalPanamaAmbiente";
+import { LinhasNoMapa15RussiaDoisContinentes, LNM15_FPS, LNM15_FRAMES } from "./videos/linhasNoMapa15RussiaDoisContinentes/LinhasNoMapa15RussiaDoisContinentes";
+import { LinhasNoMapa15RussiaDoisContinentesAmbiente, LNM15A_FPS, LNM15A_FRAMES } from "./videos/linhasNoMapa15RussiaDoisContinentes/LinhasNoMapa15RussiaDoisContinentesAmbiente";
+import { LinhasNoMapa16EquadorNome, LNM16_FPS, LNM16_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNome";
+import { LinhasNoMapa16EquadorNomeAmbiente, LNM16A_FPS, LNM16A_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNomeAmbiente";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -314,6 +330,134 @@ export const RemotionRoot: React.FC = () => {
         component={LinhasNoMapa08PaisesMultiplasCapitaisAmbiente}
         fps={LNM08A_FPS}
         durationInFrames={LNM08A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa09BrasilFronteirasShort"
+        component={LinhasNoMapa09BrasilFronteiras}
+        fps={LNM09_FPS}
+        durationInFrames={LNM09_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa09BrasilFronteirasAmbienteShort"
+        component={LinhasNoMapa09BrasilFronteirasAmbiente}
+        fps={LNM09A_FPS}
+        durationInFrames={LNM09A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa10BrasiliaCentroShort"
+        component={LinhasNoMapa10BrasiliaCentro}
+        fps={LNM10_FPS}
+        durationInFrames={LNM10_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa10BrasiliaCentroAmbienteShort"
+        component={LinhasNoMapa10BrasiliaCentroAmbiente}
+        fps={LNM10A_FPS}
+        durationInFrames={LNM10A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa11NoronhaLongeShort"
+        component={LinhasNoMapa11NoronhaLonge}
+        fps={LNM11_FPS}
+        durationInFrames={LNM11_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa11NoronhaLongeAmbienteShort"
+        component={LinhasNoMapa11NoronhaLongeAmbiente}
+        fps={LNM11A_FPS}
+        durationInFrames={LNM11A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa12MonteCaburaiNorteShort"
+        component={LinhasNoMapa12MonteCaburaiNorte}
+        fps={LNM12_FPS}
+        durationInFrames={LNM12_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa12MonteCaburaiNorteAmbienteShort"
+        component={LinhasNoMapa12MonteCaburaiNorteAmbiente}
+        fps={LNM12A_FPS}
+        durationInFrames={LNM12A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa13AlascaEuaShort"
+        component={LinhasNoMapa13AlascaEua}
+        fps={LNM13_FPS}
+        durationInFrames={LNM13_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa13AlascaEuaAmbienteShort"
+        component={LinhasNoMapa13AlascaEuaAmbiente}
+        fps={LNM13A_FPS}
+        durationInFrames={LNM13A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa14CanalPanamaShort"
+        component={LinhasNoMapa14CanalPanama}
+        fps={LNM14_FPS}
+        durationInFrames={LNM14_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa14CanalPanamaAmbienteShort"
+        component={LinhasNoMapa14CanalPanamaAmbiente}
+        fps={LNM14A_FPS}
+        durationInFrames={LNM14A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa15RussiaDoisContinentesShort"
+        component={LinhasNoMapa15RussiaDoisContinentes}
+        fps={LNM15_FPS}
+        durationInFrames={LNM15_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa15RussiaDoisContinentesAmbienteShort"
+        component={LinhasNoMapa15RussiaDoisContinentesAmbiente}
+        fps={LNM15A_FPS}
+        durationInFrames={LNM15A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa16EquadorNomeShort"
+        component={LinhasNoMapa16EquadorNome}
+        fps={LNM16_FPS}
+        durationInFrames={LNM16_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa16EquadorNomeAmbienteShort"
+        component={LinhasNoMapa16EquadorNomeAmbiente}
+        fps={LNM16A_FPS}
+        durationInFrames={LNM16A_FRAMES}
         width={1080}
         height={1920}
       />

@@ -1,0 +1,443 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Um corte no mapa mudou as rotas do mundo inteiro.\nAntes do Canal do Panamá, navios precisavam descer até o sul da América do Sul para trocar de oceano.\nEra uma viagem muito mais longa e perigosa.\nO Canal do Panamá criou um atalho entre o Atlântico e o Pacífico.\nEle foi aberto ao tráfego em mil novecentos e catorze.\nUm caminho artificial virou uma das passagens mais importantes do planeta.\nMenos distância, menos tempo, mais comércio.\nUm pequeno corte no mapa, um impacto gigante no mundo.",
+  "words": [
+    {
+      "text": "Um",
+      "offset": 0.103,
+      "duration": 0.184
+    },
+    {
+      "text": "corte",
+      "offset": 0.3,
+      "duration": 0.408
+    },
+    {
+      "text": "no",
+      "offset": 0.721,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 0.826,
+      "duration": 0.316
+    },
+    {
+      "text": "mudou",
+      "offset": 1.155,
+      "duration": 0.355
+    },
+    {
+      "text": "as",
+      "offset": 1.524,
+      "duration": 0.118
+    },
+    {
+      "text": "rotas",
+      "offset": 1.655,
+      "duration": 0.421
+    },
+    {
+      "text": "do",
+      "offset": 2.089,
+      "duration": 0.118
+    },
+    {
+      "text": "mundo",
+      "offset": 2.221,
+      "duration": 0.342
+    },
+    {
+      "text": "inteiro",
+      "offset": 2.576,
+      "duration": 0.461
+    },
+    {
+      "text": "Antes",
+      "offset": 3.947,
+      "duration": 0.395
+    },
+    {
+      "text": "do",
+      "offset": 4.355,
+      "duration": 0.132
+    },
+    {
+      "text": "Canal",
+      "offset": 4.5,
+      "duration": 0.368
+    },
+    {
+      "text": "do",
+      "offset": 4.882,
+      "duration": 0.105
+    },
+    {
+      "text": "Panamá",
+      "offset": 5.0,
+      "duration": 0.487
+    },
+    {
+      "text": "navios",
+      "offset": 5.789,
+      "duration": 0.421
+    },
+    {
+      "text": "precisavam",
+      "offset": 6.224,
+      "duration": 0.658
+    },
+    {
+      "text": "descer",
+      "offset": 6.895,
+      "duration": 0.342
+    },
+    {
+      "text": "até",
+      "offset": 7.25,
+      "duration": 0.25
+    },
+    {
+      "text": "o",
+      "offset": 7.513,
+      "duration": 0.066
+    },
+    {
+      "text": "sul",
+      "offset": 7.592,
+      "duration": 0.263
+    },
+    {
+      "text": "da",
+      "offset": 7.868,
+      "duration": 0.092
+    },
+    {
+      "text": "América",
+      "offset": 7.974,
+      "duration": 0.447
+    },
+    {
+      "text": "do",
+      "offset": 8.434,
+      "duration": 0.118
+    },
+    {
+      "text": "Sul",
+      "offset": 8.566,
+      "duration": 0.25
+    },
+    {
+      "text": "para",
+      "offset": 8.829,
+      "duration": 0.211
+    },
+    {
+      "text": "trocar",
+      "offset": 9.053,
+      "duration": 0.408
+    },
+    {
+      "text": "de",
+      "offset": 9.474,
+      "duration": 0.105
+    },
+    {
+      "text": "oceano",
+      "offset": 9.592,
+      "duration": 0.553
+    },
+    {
+      "text": "Era",
+      "offset": 11.053,
+      "duration": 0.211
+    },
+    {
+      "text": "uma",
+      "offset": 11.276,
+      "duration": 0.145
+    },
+    {
+      "text": "viagem",
+      "offset": 11.434,
+      "duration": 0.474
+    },
+    {
+      "text": "muito",
+      "offset": 11.921,
+      "duration": 0.382
+    },
+    {
+      "text": "mais",
+      "offset": 12.316,
+      "duration": 0.237
+    },
+    {
+      "text": "longa",
+      "offset": 12.566,
+      "duration": 0.421
+    },
+    {
+      "text": "e",
+      "offset": 13.0,
+      "duration": 0.039
+    },
+    {
+      "text": "perigosa",
+      "offset": 13.053,
+      "duration": 0.658
+    },
+    {
+      "text": "O",
+      "offset": 14.618,
+      "duration": 0.118
+    },
+    {
+      "text": "Canal",
+      "offset": 14.75,
+      "duration": 0.368
+    },
+    {
+      "text": "do",
+      "offset": 15.132,
+      "duration": 0.105
+    },
+    {
+      "text": "Panamá",
+      "offset": 15.25,
+      "duration": 0.355
+    },
+    {
+      "text": "criou",
+      "offset": 15.618,
+      "duration": 0.303
+    },
+    {
+      "text": "um",
+      "offset": 15.934,
+      "duration": 0.132
+    },
+    {
+      "text": "atalho",
+      "offset": 16.079,
+      "duration": 0.408
+    },
+    {
+      "text": "entre",
+      "offset": 16.5,
+      "duration": 0.184
+    },
+    {
+      "text": "o",
+      "offset": 16.697,
+      "duration": 0.039
+    },
+    {
+      "text": "Atlântico",
+      "offset": 16.75,
+      "duration": 0.697
+    },
+    {
+      "text": "e",
+      "offset": 17.461,
+      "duration": 0.066
+    },
+    {
+      "text": "o",
+      "offset": 17.539,
+      "duration": 0.053
+    },
+    {
+      "text": "Pacífico",
+      "offset": 17.605,
+      "duration": 0.724
+    },
+    {
+      "text": "Ele",
+      "offset": 19.237,
+      "duration": 0.197
+    },
+    {
+      "text": "foi",
+      "offset": 19.447,
+      "duration": 0.145
+    },
+    {
+      "text": "aberto",
+      "offset": 19.605,
+      "duration": 0.434
+    },
+    {
+      "text": "ao",
+      "offset": 20.053,
+      "duration": 0.105
+    },
+    {
+      "text": "tráfego",
+      "offset": 20.171,
+      "duration": 0.461
+    },
+    {
+      "text": "em",
+      "offset": 20.645,
+      "duration": 0.079
+    },
+    {
+      "text": "mil",
+      "offset": 20.737,
+      "duration": 0.158
+    },
+    {
+      "text": "novecentos",
+      "offset": 20.908,
+      "duration": 0.605
+    },
+    {
+      "text": "e",
+      "offset": 21.526,
+      "duration": 0.105
+    },
+    {
+      "text": "catorze",
+      "offset": 21.645,
+      "duration": 0.592
+    },
+    {
+      "text": "Um",
+      "offset": 23.145,
+      "duration": 0.158
+    },
+    {
+      "text": "caminho",
+      "offset": 23.316,
+      "duration": 0.421
+    },
+    {
+      "text": "artificial",
+      "offset": 23.75,
+      "duration": 0.684
+    },
+    {
+      "text": "virou",
+      "offset": 24.447,
+      "duration": 0.25
+    },
+    {
+      "text": "uma",
+      "offset": 24.711,
+      "duration": 0.132
+    },
+    {
+      "text": "das",
+      "offset": 24.855,
+      "duration": 0.171
+    },
+    {
+      "text": "passagens",
+      "offset": 25.039,
+      "duration": 0.618
+    },
+    {
+      "text": "mais",
+      "offset": 25.671,
+      "duration": 0.237
+    },
+    {
+      "text": "importantes",
+      "offset": 25.921,
+      "duration": 0.776
+    },
+    {
+      "text": "do",
+      "offset": 26.711,
+      "duration": 0.118
+    },
+    {
+      "text": "planeta",
+      "offset": 26.842,
+      "duration": 0.553
+    },
+    {
+      "text": "Menos",
+      "offset": 28.303,
+      "duration": 0.421
+    },
+    {
+      "text": "distância",
+      "offset": 28.737,
+      "duration": 0.632
+    },
+    {
+      "text": "menos",
+      "offset": 29.592,
+      "duration": 0.395
+    },
+    {
+      "text": "tempo",
+      "offset": 30.0,
+      "duration": 0.395
+    },
+    {
+      "text": "mais",
+      "offset": 30.618,
+      "duration": 0.289
+    },
+    {
+      "text": "comércio",
+      "offset": 30.921,
+      "duration": 0.605
+    },
+    {
+      "text": "Um",
+      "offset": 32.434,
+      "duration": 0.184
+    },
+    {
+      "text": "pequeno",
+      "offset": 32.632,
+      "duration": 0.461
+    },
+    {
+      "text": "corte",
+      "offset": 33.105,
+      "duration": 0.395
+    },
+    {
+      "text": "no",
+      "offset": 33.513,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 33.618,
+      "duration": 0.355
+    },
+    {
+      "text": "um",
+      "offset": 34.224,
+      "duration": 0.118
+    },
+    {
+      "text": "impacto",
+      "offset": 34.355,
+      "duration": 0.487
+    },
+    {
+      "text": "gigante",
+      "offset": 34.855,
+      "duration": 0.526
+    },
+    {
+      "text": "no",
+      "offset": 35.395,
+      "duration": 0.066
+    },
+    {
+      "text": "mundo",
+      "offset": 35.474,
+      "duration": 0.395
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Você sabia que tem um pedaço do Brasil lá no meio do Atlântico?\nFernando de Noronha fica a cerca de trezentos e cinquenta quilômetros da costa.\nNo mapa, ele parece um pontinho isolado, longe do continente.\nMas é território brasileiro, com natureza protegida e paisagens incríveis.\nEsse arquipélago vulcânico é formado por ilhas no meio do oceano.\nEstar tão longe muda tudo: acesso, logística e até a vida por lá.\nÉ Brasil, mas no meio do mar.\nUm pedacinho do país, bem longe no mapa.",
+  "words": [
+    {
+      "text": "Você",
+      "offset": 0.103,
+      "duration": 0.276
+    },
+    {
+      "text": "sabia",
+      "offset": 0.392,
+      "duration": 0.513
+    },
+    {
+      "text": "que",
+      "offset": 0.918,
+      "duration": 0.132
+    },
+    {
+      "text": "tem",
+      "offset": 1.063,
+      "duration": 0.132
+    },
+    {
+      "text": "um",
+      "offset": 1.208,
+      "duration": 0.092
+    },
+    {
+      "text": "pedaço",
+      "offset": 1.313,
+      "duration": 0.434
+    },
+    {
+      "text": "do",
+      "offset": 1.761,
+      "duration": 0.079
+    },
+    {
+      "text": "Brasil",
+      "offset": 1.853,
+      "duration": 0.447
+    },
+    {
+      "text": "lá",
+      "offset": 2.313,
+      "duration": 0.237
+    },
+    {
+      "text": "no",
+      "offset": 2.563,
+      "duration": 0.118
+    },
+    {
+      "text": "meio",
+      "offset": 2.695,
+      "duration": 0.303
+    },
+    {
+      "text": "do",
+      "offset": 3.011,
+      "duration": 0.132
+    },
+    {
+      "text": "Atlântico",
+      "offset": 3.155,
+      "duration": 0.671
+    },
+    {
+      "text": "Fernando",
+      "offset": 4.737,
+      "duration": 0.632
+    },
+    {
+      "text": "de",
+      "offset": 5.382,
+      "duration": 0.092
+    },
+    {
+      "text": "Noronha",
+      "offset": 5.487,
+      "duration": 0.408
+    },
+    {
+      "text": "fica",
+      "offset": 5.908,
+      "duration": 0.25
+    },
+    {
+      "text": "a",
+      "offset": 6.171,
+      "duration": 0.026
+    },
+    {
+      "text": "cerca",
+      "offset": 6.211,
+      "duration": 0.368
+    },
+    {
+      "text": "de",
+      "offset": 6.592,
+      "duration": 0.118
+    },
+    {
+      "text": "trezentos",
+      "offset": 6.724,
+      "duration": 0.553
+    },
+    {
+      "text": "e",
+      "offset": 7.289,
+      "duration": 0.118
+    },
+    {
+      "text": "cinquenta",
+      "offset": 7.421,
+      "duration": 0.487
+    },
+    {
+      "text": "quilômetros",
+      "offset": 7.921,
+      "duration": 0.605
+    },
+    {
+      "text": "da",
+      "offset": 8.539,
+      "duration": 0.145
+    },
+    {
+      "text": "costa",
+      "offset": 8.697,
+      "duration": 0.461
+    },
+    {
+      "text": "No",
+      "offset": 10.066,
+      "duration": 0.171
+    },
+    {
+      "text": "mapa",
+      "offset": 10.25,
+      "duration": 0.408
+    },
+    {
+      "text": "ele",
+      "offset": 10.921,
+      "duration": 0.132
+    },
+    {
+      "text": "parece",
+      "offset": 11.066,
+      "duration": 0.382
+    },
+    {
+      "text": "um",
+      "offset": 11.461,
+      "duration": 0.079
+    },
+    {
+      "text": "pontinho",
+      "offset": 11.553,
+      "duration": 0.421
+    },
+    {
+      "text": "isolado",
+      "offset": 11.987,
+      "duration": 0.539
+    },
+    {
+      "text": "longe",
+      "offset": 12.763,
+      "duration": 0.382
+    },
+    {
+      "text": "do",
+      "offset": 13.158,
+      "duration": 0.118
+    },
+    {
+      "text": "continente",
+      "offset": 13.289,
+      "duration": 0.697
+    },
+    {
+      "text": "Mas",
+      "offset": 14.895,
+      "duration": 0.197
+    },
+    {
+      "text": "é",
+      "offset": 15.105,
+      "duration": 0.145
+    },
+    {
+      "text": "território",
+      "offset": 15.263,
+      "duration": 0.526
+    },
+    {
+      "text": "brasileiro",
+      "offset": 15.803,
+      "duration": 0.618
+    },
+    {
+      "text": "com",
+      "offset": 16.697,
+      "duration": 0.132
+    },
+    {
+      "text": "natureza",
+      "offset": 16.842,
+      "duration": 0.539
+    },
+    {
+      "text": "protegida",
+      "offset": 17.395,
+      "duration": 0.618
+    },
+    {
+      "text": "e",
+      "offset": 18.026,
+      "duration": 0.039
+    },
+    {
+      "text": "paisagens",
+      "offset": 18.079,
+      "duration": 0.605
+    },
+    {
+      "text": "incríveis",
+      "offset": 18.697,
+      "duration": 0.803
+    },
+    {
+      "text": "Esse",
+      "offset": 20.408,
+      "duration": 0.276
+    },
+    {
+      "text": "arquipélago",
+      "offset": 20.697,
+      "duration": 0.632
+    },
+    {
+      "text": "vulcânico",
+      "offset": 21.342,
+      "duration": 0.618
+    },
+    {
+      "text": "é",
+      "offset": 21.974,
+      "duration": 0.053
+    },
+    {
+      "text": "formado",
+      "offset": 22.039,
+      "duration": 0.566
+    },
+    {
+      "text": "por",
+      "offset": 22.618,
+      "duration": 0.171
+    },
+    {
+      "text": "ilhas",
+      "offset": 22.803,
+      "duration": 0.329
+    },
+    {
+      "text": "no",
+      "offset": 23.145,
+      "duration": 0.092
+    },
+    {
+      "text": "meio",
+      "offset": 23.25,
+      "duration": 0.289
+    },
+    {
+      "text": "do",
+      "offset": 23.553,
+      "duration": 0.105
+    },
+    {
+      "text": "oceano",
+      "offset": 23.671,
+      "duration": 0.579
+    },
+    {
+      "text": "Estar",
+      "offset": 25.158,
+      "duration": 0.421
+    },
+    {
+      "text": "tão",
+      "offset": 25.592,
+      "duration": 0.25
+    },
+    {
+      "text": "longe",
+      "offset": 25.855,
+      "duration": 0.368
+    },
+    {
+      "text": "muda",
+      "offset": 26.237,
+      "duration": 0.316
+    },
+    {
+      "text": "tudo",
+      "offset": 26.566,
+      "duration": 0.368
+    },
+    {
+      "text": "acesso",
+      "offset": 27.197,
+      "duration": 0.658
+    },
+    {
+      "text": "logística",
+      "offset": 28.092,
+      "duration": 0.684
+    },
+    {
+      "text": "e",
+      "offset": 28.789,
+      "duration": 0.079
+    },
+    {
+      "text": "até",
+      "offset": 28.882,
+      "duration": 0.263
+    },
+    {
+      "text": "a",
+      "offset": 29.158,
+      "duration": 0.079
+    },
+    {
+      "text": "vida",
+      "offset": 29.25,
+      "duration": 0.303
+    },
+    {
+      "text": "por",
+      "offset": 29.566,
+      "duration": 0.184
+    },
+    {
+      "text": "lá",
+      "offset": 29.763,
+      "duration": 0.276
+    },
+    {
+      "text": "É",
+      "offset": 30.947,
+      "duration": 0.118
+    },
+    {
+      "text": "Brasil",
+      "offset": 31.079,
+      "duration": 0.553
+    },
+    {
+      "text": "mas",
+      "offset": 32.013,
+      "duration": 0.237
+    },
+    {
+      "text": "no",
+      "offset": 32.263,
+      "duration": 0.105
+    },
+    {
+      "text": "meio",
+      "offset": 32.382,
+      "duration": 0.25
+    },
+    {
+      "text": "do",
+      "offset": 32.645,
+      "duration": 0.118
+    },
+    {
+      "text": "mar.",
+      "offset": 32.776,
+      "duration": 0.25
+    },
+    {
+      "text": "Um",
+      "offset": 33.934,
+      "duration": 0.184
+    },
+    {
+      "text": "pedacinho",
+      "offset": 34.132,
+      "duration": 0.645
+    },
+    {
+      "text": "do",
+      "offset": 34.789,
+      "duration": 0.092
+    },
+    {
+      "text": "país",
+      "offset": 34.895,
+      "duration": 0.539
+    },
+    {
+      "text": "bem",
+      "offset": 35.671,
+      "duration": 0.329
+    },
+    {
+      "text": "longe",
+      "offset": 36.013,
+      "duration": 0.368
+    },
+    {
+      "text": "no",
+      "offset": 36.395,
+      "duration": 0.079
+    },
+    {
+      "text": "mapa",
+      "offset": 36.487,
+      "duration": 0.408
+    }
+  ]
+}

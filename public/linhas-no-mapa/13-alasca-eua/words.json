@@ -1,0 +1,483 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que o Alasca pertence aos Estados Unidos e não ao Canadá?\nOlha o mapa: o Alasca fica lá em cima, encostado no Canadá.\nMas em mil oitocentos e sessenta e sete, a Rússia vendeu o Alasca para os Estados Unidos.\nNa época, a Rússia achava difícil defender e manter aquele território distante.\nVender para os Estados Unidos também evitava fortalecer o Império Britânico na região.\nO negócio ficou conhecido como a compra do Alasca.\nResultado: uma fronteira que parece estranha, mas tem explicação histórica.\nNo mapa, parece fora de lugar. Na história, faz sentido.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.184
+    },
+    {
+      "text": "que",
+      "offset": 0.3,
+      "duration": 0.171
+    },
+    {
+      "text": "o",
+      "offset": 0.484,
+      "duration": 0.118
+    },
+    {
+      "text": "Alasca",
+      "offset": 0.616,
+      "duration": 0.447
+    },
+    {
+      "text": "pertence",
+      "offset": 1.076,
+      "duration": 0.566
+    },
+    {
+      "text": "aos",
+      "offset": 1.655,
+      "duration": 0.079
+    },
+    {
+      "text": "Estados",
+      "offset": 1.747,
+      "duration": 0.513
+    },
+    {
+      "text": "Unidos",
+      "offset": 2.274,
+      "duration": 0.434
+    },
+    {
+      "text": "e",
+      "offset": 2.721,
+      "duration": 0.092
+    },
+    {
+      "text": "não",
+      "offset": 2.826,
+      "duration": 0.211
+    },
+    {
+      "text": "ao",
+      "offset": 3.05,
+      "duration": 0.105
+    },
+    {
+      "text": "Canadá",
+      "offset": 3.168,
+      "duration": 0.487
+    },
+    {
+      "text": "Olha",
+      "offset": 4.566,
+      "duration": 0.316
+    },
+    {
+      "text": "o",
+      "offset": 4.895,
+      "duration": 0.026
+    },
+    {
+      "text": "mapa",
+      "offset": 4.934,
+      "duration": 0.395
+    },
+    {
+      "text": "o",
+      "offset": 5.618,
+      "duration": 0.105
+    },
+    {
+      "text": "Alasca",
+      "offset": 5.737,
+      "duration": 0.5
+    },
+    {
+      "text": "fica",
+      "offset": 6.25,
+      "duration": 0.263
+    },
+    {
+      "text": "lá",
+      "offset": 6.526,
+      "duration": 0.171
+    },
+    {
+      "text": "em",
+      "offset": 6.711,
+      "duration": 0.092
+    },
+    {
+      "text": "cima",
+      "offset": 6.816,
+      "duration": 0.447
+    },
+    {
+      "text": "encostado",
+      "offset": 7.539,
+      "duration": 0.645
+    },
+    {
+      "text": "no",
+      "offset": 8.197,
+      "duration": 0.105
+    },
+    {
+      "text": "Canadá",
+      "offset": 8.316,
+      "duration": 0.526
+    },
+    {
+      "text": "Mas",
+      "offset": 9.75,
+      "duration": 0.197
+    },
+    {
+      "text": "em",
+      "offset": 9.961,
+      "duration": 0.184
+    },
+    {
+      "text": "mil",
+      "offset": 10.158,
+      "duration": 0.171
+    },
+    {
+      "text": "oitocentos",
+      "offset": 10.342,
+      "duration": 0.658
+    },
+    {
+      "text": "e",
+      "offset": 11.013,
+      "duration": 0.118
+    },
+    {
+      "text": "sessenta",
+      "offset": 11.145,
+      "duration": 0.329
+    },
+    {
+      "text": "e",
+      "offset": 11.487,
+      "duration": 0.039
+    },
+    {
+      "text": "sete",
+      "offset": 11.539,
+      "duration": 0.447
+    },
+    {
+      "text": "a",
+      "offset": 12.224,
+      "duration": 0.092
+    },
+    {
+      "text": "Rússia",
+      "offset": 12.329,
+      "duration": 0.421
+    },
+    {
+      "text": "vendeu",
+      "offset": 12.763,
+      "duration": 0.368
+    },
+    {
+      "text": "o",
+      "offset": 13.145,
+      "duration": 0.066
+    },
+    {
+      "text": "Alasca",
+      "offset": 13.224,
+      "duration": 0.487
+    },
+    {
+      "text": "para",
+      "offset": 13.724,
+      "duration": 0.158
+    },
+    {
+      "text": "os",
+      "offset": 13.895,
+      "duration": 0.026
+    },
+    {
+      "text": "Estados",
+      "offset": 13.934,
+      "duration": 0.5
+    },
+    {
+      "text": "Unidos",
+      "offset": 14.447,
+      "duration": 0.605
+    },
+    {
+      "text": "Na",
+      "offset": 15.961,
+      "duration": 0.237
+    },
+    {
+      "text": "época",
+      "offset": 16.211,
+      "duration": 0.474
+    },
+    {
+      "text": "a",
+      "offset": 16.908,
+      "duration": 0.092
+    },
+    {
+      "text": "Rússia",
+      "offset": 17.013,
+      "duration": 0.355
+    },
+    {
+      "text": "achava",
+      "offset": 17.382,
+      "duration": 0.342
+    },
+    {
+      "text": "difícil",
+      "offset": 17.737,
+      "duration": 0.474
+    },
+    {
+      "text": "defender",
+      "offset": 18.224,
+      "duration": 0.5
+    },
+    {
+      "text": "e",
+      "offset": 18.737,
+      "duration": 0.053
+    },
+    {
+      "text": "manter",
+      "offset": 18.803,
+      "duration": 0.355
+    },
+    {
+      "text": "aquele",
+      "offset": 19.171,
+      "duration": 0.289
+    },
+    {
+      "text": "território",
+      "offset": 19.474,
+      "duration": 0.513
+    },
+    {
+      "text": "distante",
+      "offset": 20.0,
+      "duration": 0.645
+    },
+    {
+      "text": "Vender",
+      "offset": 21.553,
+      "duration": 0.513
+    },
+    {
+      "text": "para",
+      "offset": 22.079,
+      "duration": 0.211
+    },
+    {
+      "text": "os",
+      "offset": 22.303,
+      "duration": 0.026
+    },
+    {
+      "text": "Estados",
+      "offset": 22.342,
+      "duration": 0.487
+    },
+    {
+      "text": "Unidos",
+      "offset": 22.842,
+      "duration": 0.513
+    },
+    {
+      "text": "também",
+      "offset": 23.368,
+      "duration": 0.368
+    },
+    {
+      "text": "evitava",
+      "offset": 23.75,
+      "duration": 0.461
+    },
+    {
+      "text": "fortalecer",
+      "offset": 24.224,
+      "duration": 0.684
+    },
+    {
+      "text": "o",
+      "offset": 24.921,
+      "duration": 0.026
+    },
+    {
+      "text": "Império",
+      "offset": 24.961,
+      "duration": 0.382
+    },
+    {
+      "text": "Britânico",
+      "offset": 25.355,
+      "duration": 0.605
+    },
+    {
+      "text": "na",
+      "offset": 25.974,
+      "duration": 0.118
+    },
+    {
+      "text": "região",
+      "offset": 26.105,
+      "duration": 0.526
+    },
+    {
+      "text": "O",
+      "offset": 27.539,
+      "duration": 0.092
+    },
+    {
+      "text": "negócio",
+      "offset": 27.645,
+      "duration": 0.539
+    },
+    {
+      "text": "ficou",
+      "offset": 28.197,
+      "duration": 0.303
+    },
+    {
+      "text": "conhecido",
+      "offset": 28.513,
+      "duration": 0.605
+    },
+    {
+      "text": "como",
+      "offset": 29.132,
+      "duration": 0.211
+    },
+    {
+      "text": "a",
+      "offset": 29.355,
+      "duration": 0.053
+    },
+    {
+      "text": "compra",
+      "offset": 29.421,
+      "duration": 0.395
+    },
+    {
+      "text": "do",
+      "offset": 29.829,
+      "duration": 0.105
+    },
+    {
+      "text": "Alasca",
+      "offset": 29.947,
+      "duration": 0.553
+    },
+    {
+      "text": "Resultado",
+      "offset": 31.408,
+      "duration": 0.75
+    },
+    {
+      "text": "uma",
+      "offset": 32.408,
+      "duration": 0.211
+    },
+    {
+      "text": "fronteira",
+      "offset": 32.632,
+      "duration": 0.5
+    },
+    {
+      "text": "que",
+      "offset": 33.145,
+      "duration": 0.105
+    },
+    {
+      "text": "parece",
+      "offset": 33.263,
+      "duration": 0.368
+    },
+    {
+      "text": "estranha",
+      "offset": 33.645,
+      "duration": 0.5
+    },
+    {
+      "text": "mas",
+      "offset": 34.434,
+      "duration": 0.25
+    },
+    {
+      "text": "tem",
+      "offset": 34.697,
+      "duration": 0.197
+    },
+    {
+      "text": "explicação",
+      "offset": 34.908,
+      "duration": 0.605
+    },
+    {
+      "text": "histórica",
+      "offset": 35.526,
+      "duration": 0.579
+    },
+    {
+      "text": "No",
+      "offset": 37.013,
+      "duration": 0.171
+    },
+    {
+      "text": "mapa",
+      "offset": 37.197,
+      "duration": 0.368
+    },
+    {
+      "text": "parece",
+      "offset": 37.842,
+      "duration": 0.474
+    },
+    {
+      "text": "fora",
+      "offset": 38.329,
+      "duration": 0.329
+    },
+    {
+      "text": "de",
+      "offset": 38.671,
+      "duration": 0.079
+    },
+    {
+      "text": "lugar",
+      "offset": 38.763,
+      "duration": 0.395
+    },
+    {
+      "text": "Na",
+      "offset": 40.066,
+      "duration": 0.171
+    },
+    {
+      "text": "história",
+      "offset": 40.25,
+      "duration": 0.5
+    },
+    {
+      "text": "faz",
+      "offset": 40.974,
+      "duration": 0.303
+    },
+    {
+      "text": "sentido",
+      "offset": 41.289,
+      "duration": 0.605
+    }
+  ]
+}

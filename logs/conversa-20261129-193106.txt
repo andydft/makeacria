@@ -1,0 +1,18 @@
+﻿CONVERSA 20261129-193106 - Linhas no Mapa 09-16
+=================================
+Usuario pediu: "manda bala ai ja nos 8 conteudos entao" (4 BR + 4 mundo), dados verificados, sem "verificar dados" nos videos.
+
+Videos produzidos (ambiente):
+09 Brasil fronteiras (LNM09, 1203f) - Brasil faz fronteira com quase toda America do Sul, exceto Chile e Equador.
+10 Brasilia centro (LNM10, 1205f) - capital planejada/interior, inaugurada 1960.
+11 Noronha longe (LNM11, 1136f) - ~350 km da costa, arquipelago no Atlantico.
+12 Monte Caburai norte (LNM12, 1309f) - ponto mais ao norte, Roraima, ~5°16'N.
+13 Alasca EUA (LNM13, 1286f) - Russia vendeu aos EUA em 1867.
+14 Canal Panama (LNM14, 1106f) - atalho Atlantico-Pacifico, aberto 1914.
+15 Russia dois continentes (LNM15, 1153f) - Europa e Asia, Urais como referencia.
+16 Equador nome (LNM16, 1063f) - nome vem da linha do Equador.
+
+Pipeline: SVGs (D:\Projetos\svgs\09-16), narracao edge-tts pt-BR-AntonioNeural rate=-5% pitch=-2Hz, words.json/vtt, componentes base+Ambiente, Root.tsx registrado, render remotion out/*.mp4.
+Renders copiados para D:\Projetos\linhas-no-mapa\renders\ e Desktop.
+Nao colocar "verificar dados" em nenhum video. CTA variado nas copies.
+Temp: tmp_build_09_16.py/meta/log usados localmente (nao commitar).

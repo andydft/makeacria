@@ -1,0 +1,578 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Você sabia que o norte do Brasil chega muito mais perto do Caribe do que muita gente imagina?\nO ponto mais ao norte do país é o Monte Caburaí, em Roraima.\nEle fica perto da latitude cinco graus norte, lá em cima no mapa.\nIsso significa que o extremo norte brasileiro está mais perto de alguns pontos do Caribe do que de partes do sul do Brasil.\nO Brasil é tão grande que parece caber vários países dentro dele.\nDo norte ao sul, as distâncias mudam completamente a noção de escala.\nNão é só um país grande. É um país continental.\nNo mapa, o Brasil vai muito mais longe do que a maioria imagina.",
+  "words": [
+    {
+      "text": "Você",
+      "offset": 0.103,
+      "duration": 0.316
+    },
+    {
+      "text": "sabia",
+      "offset": 0.432,
+      "duration": 0.487
+    },
+    {
+      "text": "que",
+      "offset": 0.932,
+      "duration": 0.118
+    },
+    {
+      "text": "o",
+      "offset": 1.063,
+      "duration": 0.039
+    },
+    {
+      "text": "norte",
+      "offset": 1.116,
+      "duration": 0.368
+    },
+    {
+      "text": "do",
+      "offset": 1.497,
+      "duration": 0.079
+    },
+    {
+      "text": "Brasil",
+      "offset": 1.589,
+      "duration": 0.395
+    },
+    {
+      "text": "chega",
+      "offset": 1.997,
+      "duration": 0.289
+    },
+    {
+      "text": "muito",
+      "offset": 2.3,
+      "duration": 0.408
+    },
+    {
+      "text": "mais",
+      "offset": 2.721,
+      "duration": 0.224
+    },
+    {
+      "text": "perto",
+      "offset": 2.958,
+      "duration": 0.342
+    },
+    {
+      "text": "do",
+      "offset": 3.313,
+      "duration": 0.105
+    },
+    {
+      "text": "Caribe",
+      "offset": 3.432,
+      "duration": 0.434
+    },
+    {
+      "text": "do",
+      "offset": 3.879,
+      "duration": 0.105
+    },
+    {
+      "text": "que",
+      "offset": 3.997,
+      "duration": 0.132
+    },
+    {
+      "text": "muita",
+      "offset": 4.142,
+      "duration": 0.474
+    },
+    {
+      "text": "gente",
+      "offset": 4.629,
+      "duration": 0.237
+    },
+    {
+      "text": "imagina",
+      "offset": 4.879,
+      "duration": 0.539
+    },
+    {
+      "text": "O",
+      "offset": 6.329,
+      "duration": 0.132
+    },
+    {
+      "text": "ponto",
+      "offset": 6.474,
+      "duration": 0.355
+    },
+    {
+      "text": "mais",
+      "offset": 6.842,
+      "duration": 0.211
+    },
+    {
+      "text": "ao",
+      "offset": 7.066,
+      "duration": 0.171
+    },
+    {
+      "text": "norte",
+      "offset": 7.25,
+      "duration": 0.395
+    },
+    {
+      "text": "do",
+      "offset": 7.658,
+      "duration": 0.105
+    },
+    {
+      "text": "país",
+      "offset": 7.776,
+      "duration": 0.303
+    },
+    {
+      "text": "é",
+      "offset": 8.092,
+      "duration": 0.132
+    },
+    {
+      "text": "o",
+      "offset": 8.237,
+      "duration": 0.039
+    },
+    {
+      "text": "Monte",
+      "offset": 8.289,
+      "duration": 0.382
+    },
+    {
+      "text": "Caburaí",
+      "offset": 8.684,
+      "duration": 0.592
+    },
+    {
+      "text": "em",
+      "offset": 9.513,
+      "duration": 0.092
+    },
+    {
+      "text": "Roraima",
+      "offset": 9.618,
+      "duration": 0.579
+    },
+    {
+      "text": "Ele",
+      "offset": 11.105,
+      "duration": 0.224
+    },
+    {
+      "text": "fica",
+      "offset": 11.342,
+      "duration": 0.289
+    },
+    {
+      "text": "perto",
+      "offset": 11.645,
+      "duration": 0.342
+    },
+    {
+      "text": "da",
+      "offset": 12.0,
+      "duration": 0.079
+    },
+    {
+      "text": "latitude",
+      "offset": 12.092,
+      "duration": 0.605
+    },
+    {
+      "text": "cinco",
+      "offset": 12.711,
+      "duration": 0.395
+    },
+    {
+      "text": "graus",
+      "offset": 13.118,
+      "duration": 0.303
+    },
+    {
+      "text": "norte",
+      "offset": 13.434,
+      "duration": 0.395
+    },
+    {
+      "text": "lá",
+      "offset": 14.118,
+      "duration": 0.145
+    },
+    {
+      "text": "em",
+      "offset": 14.276,
+      "duration": 0.118
+    },
+    {
+      "text": "cima",
+      "offset": 14.408,
+      "duration": 0.368
+    },
+    {
+      "text": "no",
+      "offset": 14.789,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 14.895,
+      "duration": 0.368
+    },
+    {
+      "text": "Isso",
+      "offset": 16.171,
+      "duration": 0.303
+    },
+    {
+      "text": "significa",
+      "offset": 16.487,
+      "duration": 0.684
+    },
+    {
+      "text": "que",
+      "offset": 17.184,
+      "duration": 0.092
+    },
+    {
+      "text": "o",
+      "offset": 17.289,
+      "duration": 0.039
+    },
+    {
+      "text": "extremo",
+      "offset": 17.342,
+      "duration": 0.421
+    },
+    {
+      "text": "norte",
+      "offset": 17.776,
+      "duration": 0.368
+    },
+    {
+      "text": "brasileiro",
+      "offset": 18.158,
+      "duration": 0.526
+    },
+    {
+      "text": "está",
+      "offset": 18.697,
+      "duration": 0.184
+    },
+    {
+      "text": "mais",
+      "offset": 18.895,
+      "duration": 0.289
+    },
+    {
+      "text": "perto",
+      "offset": 19.197,
+      "duration": 0.382
+    },
+    {
+      "text": "de",
+      "offset": 19.592,
+      "duration": 0.053
+    },
+    {
+      "text": "alguns",
+      "offset": 19.658,
+      "duration": 0.355
+    },
+    {
+      "text": "pontos",
+      "offset": 20.026,
+      "duration": 0.447
+    },
+    {
+      "text": "do",
+      "offset": 20.487,
+      "duration": 0.105
+    },
+    {
+      "text": "Caribe",
+      "offset": 20.605,
+      "duration": 0.408
+    },
+    {
+      "text": "do",
+      "offset": 21.026,
+      "duration": 0.105
+    },
+    {
+      "text": "que",
+      "offset": 21.145,
+      "duration": 0.105
+    },
+    {
+      "text": "de",
+      "offset": 21.263,
+      "duration": 0.145
+    },
+    {
+      "text": "partes",
+      "offset": 21.421,
+      "duration": 0.434
+    },
+    {
+      "text": "do",
+      "offset": 21.868,
+      "duration": 0.132
+    },
+    {
+      "text": "sul",
+      "offset": 22.013,
+      "duration": 0.25
+    },
+    {
+      "text": "do",
+      "offset": 22.276,
+      "duration": 0.105
+    },
+    {
+      "text": "Brasil",
+      "offset": 22.395,
+      "duration": 0.474
+    },
+    {
+      "text": "O",
+      "offset": 23.776,
+      "duration": 0.092
+    },
+    {
+      "text": "Brasil",
+      "offset": 23.882,
+      "duration": 0.513
+    },
+    {
+      "text": "é",
+      "offset": 24.408,
+      "duration": 0.039
+    },
+    {
+      "text": "tão",
+      "offset": 24.461,
+      "duration": 0.211
+    },
+    {
+      "text": "grande",
+      "offset": 24.684,
+      "duration": 0.395
+    },
+    {
+      "text": "que",
+      "offset": 25.092,
+      "duration": 0.105
+    },
+    {
+      "text": "parece",
+      "offset": 25.211,
+      "duration": 0.382
+    },
+    {
+      "text": "caber",
+      "offset": 25.605,
+      "duration": 0.382
+    },
+    {
+      "text": "vários",
+      "offset": 26.0,
+      "duration": 0.382
+    },
+    {
+      "text": "países",
+      "offset": 26.395,
+      "duration": 0.5
+    },
+    {
+      "text": "dentro",
+      "offset": 26.908,
+      "duration": 0.355
+    },
+    {
+      "text": "dele",
+      "offset": 27.276,
+      "duration": 0.342
+    },
+    {
+      "text": "Do",
+      "offset": 28.526,
+      "duration": 0.197
+    },
+    {
+      "text": "norte",
+      "offset": 28.737,
+      "duration": 0.382
+    },
+    {
+      "text": "ao",
+      "offset": 29.132,
+      "duration": 0.079
+    },
+    {
+      "text": "sul",
+      "offset": 29.224,
+      "duration": 0.342
+    },
+    {
+      "text": "as",
+      "offset": 29.829,
+      "duration": 0.158
+    },
+    {
+      "text": "distâncias",
+      "offset": 30.0,
+      "duration": 0.645
+    },
+    {
+      "text": "mudam",
+      "offset": 30.658,
+      "duration": 0.382
+    },
+    {
+      "text": "completamente",
+      "offset": 31.053,
+      "duration": 0.803
+    },
+    {
+      "text": "a",
+      "offset": 31.868,
+      "duration": 0.026
+    },
+    {
+      "text": "noção",
+      "offset": 31.908,
+      "duration": 0.368
+    },
+    {
+      "text": "de",
+      "offset": 32.289,
+      "duration": 0.105
+    },
+    {
+      "text": "escala",
+      "offset": 32.408,
+      "duration": 0.487
+    },
+    {
+      "text": "Não",
+      "offset": 33.803,
+      "duration": 0.303
+    },
+    {
+      "text": "é",
+      "offset": 34.118,
+      "duration": 0.066
+    },
+    {
+      "text": "só",
+      "offset": 34.197,
+      "duration": 0.211
+    },
+    {
+      "text": "um",
+      "offset": 34.421,
+      "duration": 0.132
+    },
+    {
+      "text": "país",
+      "offset": 34.566,
+      "duration": 0.368
+    },
+    {
+      "text": "grande",
+      "offset": 34.947,
+      "duration": 0.5
+    },
+    {
+      "text": "É",
+      "offset": 36.355,
+      "duration": 0.118
+    },
+    {
+      "text": "um",
+      "offset": 36.487,
+      "duration": 0.118
+    },
+    {
+      "text": "país",
+      "offset": 36.618,
+      "duration": 0.355
+    },
+    {
+      "text": "continental",
+      "offset": 36.987,
+      "duration": 0.842
+    },
+    {
+      "text": "No",
+      "offset": 38.737,
+      "duration": 0.171
+    },
+    {
+      "text": "mapa",
+      "offset": 38.921,
+      "duration": 0.368
+    },
+    {
+      "text": "o",
+      "offset": 39.658,
+      "duration": 0.053
+    },
+    {
+      "text": "Brasil",
+      "offset": 39.724,
+      "duration": 0.447
+    },
+    {
+      "text": "vai",
+      "offset": 40.184,
+      "duration": 0.145
+    },
+    {
+      "text": "muito",
+      "offset": 40.342,
+      "duration": 0.408
+    },
+    {
+      "text": "mais",
+      "offset": 40.763,
+      "duration": 0.211
+    },
+    {
+      "text": "longe",
+      "offset": 40.987,
+      "duration": 0.382
+    },
+    {
+      "text": "do",
+      "offset": 41.382,
+      "duration": 0.118
+    },
+    {
+      "text": "que",
+      "offset": 41.513,
+      "duration": 0.105
+    },
+    {
+      "text": "a",
+      "offset": 41.632,
+      "duration": 0.026
+    },
+    {
+      "text": "maioria",
+      "offset": 41.671,
+      "duration": 0.382
+    },
+    {
+      "text": "imagina",
+      "offset": 42.066,
+      "duration": 0.579
+    }
+  ]
+}

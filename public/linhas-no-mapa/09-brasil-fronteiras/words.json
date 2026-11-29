@@ -1,0 +1,493 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "-5%",
+  "pitch": "-2Hz",
+  "text": "Por que o Brasil faz fronteira com quase todo mundo na América do Sul?\nOlha o mapa: o Brasil é enorme e ocupa uma grande parte do continente.\nPor isso, ele encosta em dez países vizinhos ao redor.\nMas tem duas exceções que não tocam no Brasil: Chile e Equador.\nOs dois ficam do outro lado da Cordilheira dos Andes, longe da fronteira brasileira.\nIsso mostra como tamanho e posição no mapa mudam as conexões de um país.\nQuase todo o continente é vizinho. Quase.\nNo mapa da América do Sul, o Brasil está cercado de vizinhos.",
+  "words": [
+    {
+      "text": "Por",
+      "offset": 0.103,
+      "duration": 0.211
+    },
+    {
+      "text": "que",
+      "offset": 0.326,
+      "duration": 0.171
+    },
+    {
+      "text": "o",
+      "offset": 0.511,
+      "duration": 0.053
+    },
+    {
+      "text": "Brasil",
+      "offset": 0.576,
+      "duration": 0.474
+    },
+    {
+      "text": "faz",
+      "offset": 1.063,
+      "duration": 0.211
+    },
+    {
+      "text": "fronteira",
+      "offset": 1.287,
+      "duration": 0.513
+    },
+    {
+      "text": "com",
+      "offset": 1.813,
+      "duration": 0.197
+    },
+    {
+      "text": "quase",
+      "offset": 2.024,
+      "duration": 0.461
+    },
+    {
+      "text": "todo",
+      "offset": 2.497,
+      "duration": 0.316
+    },
+    {
+      "text": "mundo",
+      "offset": 2.826,
+      "duration": 0.342
+    },
+    {
+      "text": "na",
+      "offset": 3.182,
+      "duration": 0.132
+    },
+    {
+      "text": "América",
+      "offset": 3.326,
+      "duration": 0.434
+    },
+    {
+      "text": "do",
+      "offset": 3.774,
+      "duration": 0.118
+    },
+    {
+      "text": "Sul",
+      "offset": 3.905,
+      "duration": 0.316
+    },
+    {
+      "text": "Olha",
+      "offset": 5.132,
+      "duration": 0.316
+    },
+    {
+      "text": "o",
+      "offset": 5.461,
+      "duration": 0.026
+    },
+    {
+      "text": "mapa",
+      "offset": 5.5,
+      "duration": 0.395
+    },
+    {
+      "text": "o",
+      "offset": 6.25,
+      "duration": 0.053
+    },
+    {
+      "text": "Brasil",
+      "offset": 6.316,
+      "duration": 0.526
+    },
+    {
+      "text": "é",
+      "offset": 6.855,
+      "duration": 0.079
+    },
+    {
+      "text": "enorme",
+      "offset": 6.947,
+      "duration": 0.461
+    },
+    {
+      "text": "e",
+      "offset": 7.421,
+      "duration": 0.066
+    },
+    {
+      "text": "ocupa",
+      "offset": 7.5,
+      "duration": 0.316
+    },
+    {
+      "text": "uma",
+      "offset": 7.829,
+      "duration": 0.158
+    },
+    {
+      "text": "grande",
+      "offset": 8.0,
+      "duration": 0.395
+    },
+    {
+      "text": "parte",
+      "offset": 8.408,
+      "duration": 0.355
+    },
+    {
+      "text": "do",
+      "offset": 8.776,
+      "duration": 0.118
+    },
+    {
+      "text": "continente",
+      "offset": 8.908,
+      "duration": 0.684
+    },
+    {
+      "text": "Por",
+      "offset": 10.5,
+      "duration": 0.171
+    },
+    {
+      "text": "isso",
+      "offset": 10.684,
+      "duration": 0.355
+    },
+    {
+      "text": "ele",
+      "offset": 11.276,
+      "duration": 0.118
+    },
+    {
+      "text": "encosta",
+      "offset": 11.408,
+      "duration": 0.474
+    },
+    {
+      "text": "em",
+      "offset": 11.895,
+      "duration": 0.066
+    },
+    {
+      "text": "dez",
+      "offset": 11.974,
+      "duration": 0.289
+    },
+    {
+      "text": "países",
+      "offset": 12.276,
+      "duration": 0.513
+    },
+    {
+      "text": "vizinhos",
+      "offset": 12.803,
+      "duration": 0.421
+    },
+    {
+      "text": "ao",
+      "offset": 13.237,
+      "duration": 0.145
+    },
+    {
+      "text": "redor",
+      "offset": 13.395,
+      "duration": 0.382
+    },
+    {
+      "text": "Mas",
+      "offset": 14.684,
+      "duration": 0.329
+    },
+    {
+      "text": "tem",
+      "offset": 15.026,
+      "duration": 0.211
+    },
+    {
+      "text": "duas",
+      "offset": 15.25,
+      "duration": 0.25
+    },
+    {
+      "text": "exceções",
+      "offset": 15.513,
+      "duration": 0.645
+    },
+    {
+      "text": "que",
+      "offset": 16.171,
+      "duration": 0.105
+    },
+    {
+      "text": "não",
+      "offset": 16.289,
+      "duration": 0.211
+    },
+    {
+      "text": "tocam",
+      "offset": 16.513,
+      "duration": 0.355
+    },
+    {
+      "text": "no",
+      "offset": 16.882,
+      "duration": 0.092
+    },
+    {
+      "text": "Brasil",
+      "offset": 16.987,
+      "duration": 0.461
+    },
+    {
+      "text": "Chile",
+      "offset": 17.684,
+      "duration": 0.342
+    },
+    {
+      "text": "e",
+      "offset": 18.039,
+      "duration": 0.039
+    },
+    {
+      "text": "Equador",
+      "offset": 18.092,
+      "duration": 0.5
+    },
+    {
+      "text": "Os",
+      "offset": 19.5,
+      "duration": 0.197
+    },
+    {
+      "text": "dois",
+      "offset": 19.711,
+      "duration": 0.329
+    },
+    {
+      "text": "ficam",
+      "offset": 20.053,
+      "duration": 0.342
+    },
+    {
+      "text": "do",
+      "offset": 20.408,
+      "duration": 0.158
+    },
+    {
+      "text": "outro",
+      "offset": 20.579,
+      "duration": 0.303
+    },
+    {
+      "text": "lado",
+      "offset": 20.895,
+      "duration": 0.316
+    },
+    {
+      "text": "da",
+      "offset": 21.224,
+      "duration": 0.105
+    },
+    {
+      "text": "Cordilheira",
+      "offset": 21.342,
+      "duration": 0.553
+    },
+    {
+      "text": "dos",
+      "offset": 21.908,
+      "duration": 0.132
+    },
+    {
+      "text": "Andes",
+      "offset": 22.053,
+      "duration": 0.539
+    },
+    {
+      "text": "longe",
+      "offset": 22.842,
+      "duration": 0.408
+    },
+    {
+      "text": "da",
+      "offset": 23.263,
+      "duration": 0.118
+    },
+    {
+      "text": "fronteira",
+      "offset": 23.395,
+      "duration": 0.474
+    },
+    {
+      "text": "brasileira",
+      "offset": 23.882,
+      "duration": 0.566
+    },
+    {
+      "text": "Isso",
+      "offset": 25.355,
+      "duration": 0.329
+    },
+    {
+      "text": "mostra",
+      "offset": 25.697,
+      "duration": 0.434
+    },
+    {
+      "text": "como",
+      "offset": 26.145,
+      "duration": 0.224
+    },
+    {
+      "text": "tamanho",
+      "offset": 26.382,
+      "duration": 0.513
+    },
+    {
+      "text": "e",
+      "offset": 26.908,
+      "duration": 0.039
+    },
+    {
+      "text": "posição",
+      "offset": 26.961,
+      "duration": 0.539
+    },
+    {
+      "text": "no",
+      "offset": 27.513,
+      "duration": 0.092
+    },
+    {
+      "text": "mapa",
+      "offset": 27.618,
+      "duration": 0.303
+    },
+    {
+      "text": "mudam",
+      "offset": 27.934,
+      "duration": 0.408
+    },
+    {
+      "text": "as",
+      "offset": 28.355,
+      "duration": 0.118
+    },
+    {
+      "text": "conexões",
+      "offset": 28.487,
+      "duration": 0.645
+    },
+    {
+      "text": "de",
+      "offset": 29.145,
+      "duration": 0.079
+    },
+    {
+      "text": "um",
+      "offset": 29.237,
+      "duration": 0.092
+    },
+    {
+      "text": "país",
+      "offset": 29.342,
+      "duration": 0.5
+    },
+    {
+      "text": "Quase",
+      "offset": 30.75,
+      "duration": 0.461
+    },
+    {
+      "text": "todo",
+      "offset": 31.224,
+      "duration": 0.276
+    },
+    {
+      "text": "o",
+      "offset": 31.513,
+      "duration": 0.026
+    },
+    {
+      "text": "continente",
+      "offset": 31.553,
+      "duration": 0.618
+    },
+    {
+      "text": "é",
+      "offset": 32.184,
+      "duration": 0.053
+    },
+    {
+      "text": "vizinho",
+      "offset": 32.25,
+      "duration": 0.526
+    },
+    {
+      "text": "Quase",
+      "offset": 33.684,
+      "duration": 0.526
+    },
+    {
+      "text": "No",
+      "offset": 35.118,
+      "duration": 0.184
+    },
+    {
+      "text": "mapa",
+      "offset": 35.316,
+      "duration": 0.342
+    },
+    {
+      "text": "da",
+      "offset": 35.671,
+      "duration": 0.079
+    },
+    {
+      "text": "América",
+      "offset": 35.763,
+      "duration": 0.421
+    },
+    {
+      "text": "do",
+      "offset": 36.197,
+      "duration": 0.105
+    },
+    {
+      "text": "Sul",
+      "offset": 36.316,
+      "duration": 0.329
+    },
+    {
+      "text": "o",
+      "offset": 36.974,
+      "duration": 0.079
+    },
+    {
+      "text": "Brasil",
+      "offset": 37.066,
+      "duration": 0.474
+    },
+    {
+      "text": "está",
+      "offset": 37.553,
+      "duration": 0.197
+    },
+    {
+      "text": "cercado",
+      "offset": 37.763,
+      "duration": 0.566
+    },
+    {
+      "text": "de",
+      "offset": 38.342,
+      "duration": 0.105
+    },
+    {
+      "text": "vizinhos",
+      "offset": 38.461,
+      "duration": 0.645
+    }
+  ]
+}
