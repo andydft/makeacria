@@ -1,0 +1,27 @@
+﻿LOG DE CONVERSA - OpenCode
+Data/hora inicio (aprox): 2026-11-29 (sessao atual)
+Workspace: C:\Users\Pichau\cartoon-short\jimi-broom-short
+Branch: master
+
+## Resumo
+1. Usuario disse "oi" e que a sessao anterior parou. Assistente verificou git status e achou WIP BrasilChuvaEnergia.
+2. Usuario pediu para procurar memoria persistente. Assistente leu D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt e logs/conversa-20261128-223633.txt.
+3. Usuario colou contexto da sessao anterior (Brasil Chuva/Energia feito, 4 videos Linhas no Mapa planejados, prompts Gemini prontos em D:\Projetos\linhas-no-mapa\prompts-gemini, Gemini sem creditos, pediu SVGs melhores).
+4. Usuario pediu para seguir o pipeline combinado com autonomia: criar SVGs, depois MP4 com narracao e legenda.
+5. Video 01 (Pais dentro de outro): criados 8 SVGs em D:\Projetos\svgs\pais_dentro_de_outro e public/linhas-no-mapa/01-pais-dentro-de-outro/scenes; narracao edge-tts pt-BR-AntonioNeural rate=-5% pitch=-2Hz (~49.4s); words.json/vtt; componente LinhasNoMapa01PaisDentroDeOutro.tsx; registrado no Root; render out/linhas-no-mapa-01-pais-dentro-de-outro.mp4 e copia Desktop. Commit a3a5d67 push.
+6. Usuario pediu "pode subir os dois" (incluindo BrasilChuvaEnergia WIP) - commit/push feito em a3a5d67.
+7. Video 02 (Fronteira linha reta): pipeline completo. Render out/linhas-no-mapa-02-fronteira-linha-reta.mp4, copia Desktop. Commit fa19490 push.
+8. Video 03 (Fuso horario Brasil): pipeline completo. Render out/linhas-no-mapa-03-fuso-horario-brasil.mp4, copia Desktop. Commit d8500df push.
+9. Video 04 (Rios fronteira): pipeline completo. Render out/linhas-no-mapa-04-rios-fronteira.mp4, copia Desktop. Commit af0ea78 push.
+
+## Artefatos principais
+- src/videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutro.tsx
+- src/videos/linhasNoMapa02FronteiraLinhaReta/LinhasNoMapa02FronteiraLinhaReta.tsx
+- src/videos/linhasNoMapa03FusoHorarioBrasil/LinhasNoMapa03FusoHorarioBrasil.tsx
+- src/videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteira.tsx
+- public/linhas-no-mapa/01..04-*/ (scenes, narracao.mp3, narracao.vtt, words.json, _gen.py)
+- Renders no Desktop: linhas-no-mapa-01..04-*.mp4
+
+## Pendencias
+- Revisar qualidade visual/timing/legendas dos 4 videos com o usuario.
+- Atualizar D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt com status Linhas no Mapa.
