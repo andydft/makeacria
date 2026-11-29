@@ -74,9 +74,13 @@ import { LpInTheEndRefrain, LP_ITE_FRAMES, LP_ITE_FPS } from "./videos/lpInTheEn
 import { GameplayFarmStory, GFS_FRAMES, GFS_FPS } from "./videos/gameplayFarmStory/GameplayFarmStory";
 import { BrasilChuvaEnergia, BCE_FPS, BCE_FRAMES } from "./videos/brasilChuvaEnergia/BrasilChuvaEnergia";
 import { LinhasNoMapa01PaisDentroDeOutro, LNM01_FPS, LNM01_FRAMES } from "./videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutro";
+import { LinhasNoMapa01PaisDentroDeOutroAmbiente, LNM01A_FPS, LNM01A_FRAMES } from "./videos/linhasNoMapa01PaisDentroDeOutro/LinhasNoMapa01PaisDentroDeOutroAmbiente";
 import { LinhasNoMapa02FronteiraLinhaReta, LNM02_FPS, LNM02_FRAMES } from "./videos/linhasNoMapa02FronteiraLinhaReta/LinhasNoMapa02FronteiraLinhaReta";
+import { LinhasNoMapa02FronteiraLinhaRetaAmbiente, LNM02A_FPS, LNM02A_FRAMES } from "./videos/linhasNoMapa02FronteiraLinhaReta/LinhasNoMapa02FronteiraLinhaRetaAmbiente";
 import { LinhasNoMapa03FusoHorarioBrasil, LNM03_FPS, LNM03_FRAMES } from "./videos/linhasNoMapa03FusoHorarioBrasil/LinhasNoMapa03FusoHorarioBrasil";
+import { LinhasNoMapa03FusoHorarioBrasilAmbiente, LNM03A_FPS, LNM03A_FRAMES } from "./videos/linhasNoMapa03FusoHorarioBrasil/LinhasNoMapa03FusoHorarioBrasilAmbiente";
 import { LinhasNoMapa04RiosFronteira, LNM04_FPS, LNM04_FRAMES } from "./videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteira";
+import { LinhasNoMapa04RiosFronteiraAmbiente, LNM04A_FPS, LNM04A_FRAMES } from "./videos/linhasNoMapa04RiosFronteira/LinhasNoMapa04RiosFronteiraAmbiente";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -186,10 +190,26 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="LinhasNoMapa01PaisDentroDeOutroAmbienteShort"
+        component={LinhasNoMapa01PaisDentroDeOutroAmbiente}
+        fps={LNM01A_FPS}
+        durationInFrames={LNM01A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="LinhasNoMapa02FronteiraLinhaRetaShort"
         component={LinhasNoMapa02FronteiraLinhaReta}
         fps={LNM02_FPS}
         durationInFrames={LNM02_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa02FronteiraLinhaRetaAmbienteShort"
+        component={LinhasNoMapa02FronteiraLinhaRetaAmbiente}
+        fps={LNM02A_FPS}
+        durationInFrames={LNM02A_FRAMES}
         width={1080}
         height={1920}
       />
@@ -202,10 +222,26 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="LinhasNoMapa03FusoHorarioBrasilAmbienteShort"
+        component={LinhasNoMapa03FusoHorarioBrasilAmbiente}
+        fps={LNM03A_FPS}
+        durationInFrames={LNM03A_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="LinhasNoMapa04RiosFronteiraShort"
         component={LinhasNoMapa04RiosFronteira}
         fps={LNM04_FPS}
         durationInFrames={LNM04_FRAMES}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LinhasNoMapa04RiosFronteiraAmbienteShort"
+        component={LinhasNoMapa04RiosFronteiraAmbiente}
+        fps={LNM04A_FPS}
+        durationInFrames={LNM04A_FRAMES}
         width={1080}
         height={1920}
       />
