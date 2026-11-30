@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="cantoWall" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E7C289" /><stop offset="65%" stop-color="#F7DCA2" /><stop offset="100%" stop-color="#FDE9B6" /></linearGradient>
+  </defs>
+  <g id="room-base">
+    <rect width="800" height="800" fill="url(#cantoWall)" />
+    <rect x="0" y="566" width="800" height="36" fill="#8C6239" stroke="#54381E" stroke-width="5" />
+    <rect x="0" y="602" width="800" height="198" fill="#C79658" />
+    <line x1="0" y1="602" x2="800" y2="602" stroke="#54381E" stroke-width="5" />
+  </g>
+  <g id="litter-mat">
+    <ellipse cx="400" cy="656" rx="255" ry="54" fill="#D9C3A3" stroke="#54381E" stroke-width="5" />
+    <ellipse cx="400" cy="654" rx="224" ry="40" fill="none" stroke="#B89B72" stroke-width="4" stroke-dasharray="10 8" />
+  </g>
+  <g id="litter-box">
+    <path d="M 225,525 L 575,525 L 592,585 L 208,585 Z" fill="#F2E2BA" stroke="#54381E" stroke-width="5.5" stroke-linejoin="round" />
+    <ellipse cx="400" cy="544" rx="162" ry="22" fill="#EBD29B" />
+    <path d="M 208,546 L 592,546 L 604,638 C 604,648 594,654 582,654 L 218,654 C 206,654 196,648 196,638 Z" fill="#6898B8" stroke="#54381E" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 208,546 L 592,546 L 596,572 L 204,572 Z" fill="#84B2D1" stroke="#54381E" stroke-width="4.5" />
+  </g>
+  <g id="litter-scoop">
+    <rect x="638" y="544" width="14" height="72" rx="7" fill="#E06D3B" stroke="#54381E" stroke-width="4.5" />
+    <path d="M 612,612 L 678,612 L 668,656 C 666,664 624,664 622,656 Z" fill="#F7C948" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+    <line x1="630" y1="628" x2="660" y2="628" stroke="#54381E" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="632" y1="640" x2="658" y2="640" stroke="#54381E" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><style>
+    .outline{stroke:#2B211B;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;}
+    .fur{fill:#FF9A3C;} .fur-dark{fill:#E07F2A;} .fur-light{fill:#FFD7A8;} .pink{fill:#FFB7A8;} .white{fill:#FFFFFF;} .eye{fill:#2B211B;} .nose{fill:#FF8FA3;}
+    .skin{fill:#FFD8B5;} .shirt{fill:#6AA9E9;} .hair{fill:#5B3A29;}
+  </style></defs>
+  <g id="scene">
+    <!-- human -->
+    <g id="human" transform="translate(30,40)">
+      <circle class="hair outline" cx="170" cy="120" r="58"/>
+      <circle class="skin outline" cx="170" cy="130" r="48"/>
+      <path class="hair" d="M122 120 C122 85, 218 85, 218 120 C205 108, 135 108, 122 120 Z"/>
+      <circle class="eye" cx="155" cy="132" r="5"/><circle class="eye" cx="185" cy="132" r="5"/>
+      <path d="M158 150 Q170 160 182 150" fill="none" stroke="#2B211B" stroke-width="5" stroke-linecap="round"/>
+      <path class="shirt outline" d="M120 175 C120 155, 220 155, 220 175 L235 290 C235 320, 105 320, 105 290 Z"/>
+      <path class="skin outline" d="M220 200 C260 210, 290 235, 310 255 C320 265, 305 285, 292 275 C275 260, 250 240, 218 230 Z"/>
+      <path class="skin outline" d="M120 200 C80 210, 55 235, 45 255 C38 265, 52 282, 65 272 C82 258, 100 242, 122 232 Z"/>
+    </g>
+    <!-- cat cuddling on chest -->
+    <g id="cat" transform="translate(150,150)">
+      <path class="fur outline" d="M70 210 C30 200, 20 170, 35 150 C45 138, 62 145, 60 160 C58 178, 72 195, 92 200 Z"/>
+      <ellipse class="fur outline" cx="140" cy="210" rx="75" ry="55"/>
+      <ellipse class="fur-light" cx="140" cy="220" rx="46" ry="36"/>
+      <path class="fur outline" d="M100 240 C90 240, 88 260, 95 272 C100 280, 125 280, 125 268 L125 242 Z"/>
+      <path class="fur outline" d="M155 240 C145 240, 143 260, 150 272 C155 280, 180 280, 180 268 L180 242 Z"/>
+      <g id="head">
+        <path class="fur outline" d="M85 145 L100 95 L130 125 Z"/><path class="pink" d="M95 138 L104 108 L122 128 Z"/>
+        <path class="fur outline" d="M175 145 L160 95 L130 125 Z"/><path class="pink" d="M165 138 L156 108 L138 128 Z"/>
+        <circle class="fur outline" cx="130" cy="160" r="58"/>
+        <path d="M108 158 Q120 148 132 158" fill="none" stroke="#2B211B" stroke-width="6" stroke-linecap="round"/>
+        <path d="M128 158 Q140 148 152 158" fill="none" stroke="#2B211B" stroke-width="6" stroke-linecap="round"/>
+        <ellipse class="fur-light" cx="130" cy="180" rx="28" ry="22"/>
+        <path class="nose outline" d="M130 174 L122 166 L138 166 Z"/>
+        <path d="M130 174 L130 184 M130 184 Q122 192 116 188 M130 184 Q138 192 144 188" fill="none" stroke="#2B211B" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g id="human_hand" class="skin outline">
+        <path d="M35 170 C15 175, 10 195, 25 205 C40 215, 70 205, 85 190 C95 180, 85 165, 70 168 Z"/>
+      </g>
+    </g>
+    <g id="fx" fill="#FF8FA3"><text x="360" y="170" font-size="42" font-family="Arial">❤</text><text x="390" y="210" font-size="30" font-family="Arial">❤</text></g>
+  </g>
+</svg>

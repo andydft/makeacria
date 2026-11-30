@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <g id="fx-motion-lines" fill="none" stroke="#54381E" stroke-width="6" stroke-linecap="round">
+    <path d="M 220,285 Q 340,255 460,285" />
+    <path d="M 260,330 Q 400,295 540,330" />
+    <path d="M 240,465 Q 380,505 520,465" />
+    <path d="M 290,510 Q 400,538 510,510" />
+    <circle cx="575" cy="295" r="7" fill="#F7C948" />
+    <circle cx="210" cy="490" r="7" fill="#7CC6FE" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <style>
+      .outline{stroke:#54381E;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;}
+      .skin{fill:#FFD8C2;} .skin-shadow{fill:#F2C2A5;}
+      .hair{fill:#6B4A2F;} .hair-dark{fill:#54381E;}
+      .blush{fill:#FFB3B3;} .eye{fill:#3B2A22;}
+      .shirt{fill:#7EC8C3;} .shirt-shadow{fill:#5FA8A3;}
+      .pants{fill:#7A86B6;} .white{fill:#FFFFFF;}
+    </style>
+  </defs>
+  <g id="owner_sit">
+    <!-- legs sitting -->
+    <g id="legs">
+      <path class="pants outline" d="M285 520 C260 560, 250 640, 270 690 C280 710, 340 710, 345 690 L360 560 Z"/>
+      <path class="pants outline" d="M430 520 C455 560, 470 640, 450 690 C440 710, 380 710, 375 690 L360 560 Z"/>
+      <path class="skin outline" d="M270 690 C265 705, 275 720, 300 720 L345 720 C355 715, 355 700, 345 690 Z"/>
+      <path class="skin outline" d="M450 690 C455 705, 445 720, 420 720 L375 720 C365 715, 365 700, 375 690 Z"/>
+    </g>
+    <!-- body -->
+    <g id="body">
+      <path class="shirt outline" d="M300 360 C260 370, 240 420, 245 500 C248 540, 290 560, 360 560 C430 560, 472 540, 475 500 C480 420, 460 370, 420 360 Z"/>
+      <path class="shirt-shadow" d="M420 370 C450 410, 455 470, 445 520 C440 545, 420 555, 400 555 C415 500, 418 430, 405 370 Z" opacity="0.25"/>
+      <!-- arms -->
+      <path class="shirt outline" d="M300 390 C250 410, 230 450, 240 480 C250 505, 290 500, 310 470 L320 430 Z"/>
+      <path class="shirt outline" d="M420 390 C470 410, 490 450, 480 480 C470 505, 430 500, 410 470 L400 430 Z"/>
+      <!-- hands on lap -->
+      <path class="skin outline" d="M240 480 C225 490, 225 515, 245 525 C265 535, 300 525, 310 505 C315 492, 305 478, 290 478 Z"/>
+      <path class="skin outline" d="M480 480 C495 490, 495 515, 475 525 C455 535, 420 525, 410 505 C405 492, 415 478, 430 478 Z"/>
+    </g>
+    <!-- neck -->
+    <path class="skin outline" d="M335 330 L335 365 C335 380, 385 380, 385 365 L385 330 Z"/>
+    <!-- head -->
+    <g id="head">
+      <g id="hair_back">
+        <ellipse class="hair outline" cx="360" cy="230" rx="105" ry="110"/>
+      </g>
+      <g id="face">
+        <ellipse class="skin outline" cx="360" cy="245" rx="82" ry="88"/>
+        <ellipse class="blush" cx="325" cy="270" rx="12" ry="8" opacity="0.55"/>
+        <ellipse class="blush" cx="395" cy="270" rx="12" ry="8" opacity="0.55"/>
+        <!-- eyes cute -->
+        <g id="eyes">
+          <ellipse class="eye" cx="335" cy="240" rx="8" ry="10"/>
+          <ellipse class="eye" cx="385" cy="240" rx="8" ry="10"/>
+          <circle cx="332" cy="236" r="3.2" fill="#FFFFFF"/>
+          <circle cx="382" cy="236" r="3.2" fill="#FFFFFF"/>
+        </g>
+        <!-- eyebrows -->
+        <path d="M322 222 Q335 214 348 222" fill="none" stroke="#54381E" stroke-width="4" stroke-linecap="round"/>
+        <path d="M372 222 Q385 214 398 222" fill="none" stroke="#54381E" stroke-width="4" stroke-linecap="round"/>
+        <!-- nose & smile -->
+        <path d="M358 255 Q360 262 364 255" fill="none" stroke="#C48A7A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M342 278 Q360 292 378 278" fill="none" stroke="#54381E" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- hair front -->
+      <g id="hair_front">
+        <path class="hair outline" d="M275 235 C275 170, 445 170, 445 235 C430 210, 395 195, 360 195 C325 195, 290 210, 275 235 Z"/>
+        <path class="hair outline" d="M445 220 C465 225, 475 245, 470 270 C460 255, 450 240, 440 230 Z"/>
+        <circle class="hair-dark" cx="448" cy="210" r="14" opacity="0.15"/>
+      </g>
+    </g>
+  </g>
+</svg>

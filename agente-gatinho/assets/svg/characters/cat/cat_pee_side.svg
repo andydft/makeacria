@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="catFur" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F59B3E"/><stop offset="65%" stop-color="#E87D28"/><stop offset="100%" stop-color="#CF6319"/></linearGradient>
+  </defs>
+  <g id="cat_pee">
+    <!-- tail up -->
+    <g id="tail_up">
+      <path d="M250,470 C210,420 200,360 220,310 C230,290 250,295 248,315 C245,350 255,400 285,440 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M228,350 C236,345 244,346 248,354" fill="none" stroke="#B85614" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- back legs squatting -->
+    <g id="leg_back_far"><path d="M285,540 L270,610 C268 624,298 624,302 610 L315 545 Z" fill="#D4681C" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><ellipse cx="285" cy="614" rx="20" ry="10" fill="#FDE3B8" stroke="#54381E" stroke-width="5"/></g>
+    <g id="leg_back_near"><path d="M335,545 L330,610 C328 624,358 624,362 610 L365 540 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><ellipse cx="346" cy="614" rx="20" ry="10" fill="#FDE3B8" stroke="#54381E" stroke-width="5"/></g>
+    <!-- body squatting -->
+    <g id="body"><path d="M360,455 C295,460 245,500 245,545 C245,585 285,605 355,605 C435,605 490,575 495,525 C500,485 455,455 410,452 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><path d="M430,475 C462,495 472,535 455,565 C445,580 420,590 402,590 C418,550 422,505 410,475 Z" fill="#FDE3B8"/></g>
+    <!-- front legs standing -->
+    <g id="leg_front_far"><path d="M430,530 L425,610 C423 624,453 624,457 610 L460 535 Z" fill="#D4681C" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><ellipse cx="440" cy="614" rx="20" ry="10" fill="#FDE3B8" stroke="#54381E" stroke-width="5"/></g>
+    <g id="leg_front_near"><path d="M465,525 L470,610 C472 624,502 624,500 610 L492 530 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><ellipse cx="486" cy="614" rx="20" ry="10" fill="#FDE3B8" stroke="#54381E" stroke-width="5"/></g>
+    <g id="collar"><path d="M395,460 Q438,455 470,438" fill="none" stroke="#E04F33" stroke-width="15" stroke-linecap="round"/><circle cx="473" cy="450" r="11" fill="#F7C948" stroke="#54381E" stroke-width="4"/></g>
+    <!-- head slightly forward -->
+    <g id="head">
+      <path d="M425,362 L438,322 C441,315 451,316 455,323 L473,362 Z" fill="#C9641B" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M390,405 C388,360 422,336 466,339 C505,342 534,365 538,397 C542,426 521,449 484,455 C453,460 418,465 402,449 C392,439 390,420 390,405 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M482,400 C505,394 539,396 542,417 C545,435 525,450 496,452 C475,453 465,439 469,421 C471,409 475,403 482,400 Z" fill="#FDE3B8" stroke="#54381E" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M536,400 C544,398 548,404 543,409 C539,413 533,408 536,400 Z" fill="#E87A8A" stroke="#54381E" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M470,382 Q482,367 494,381" fill="none" stroke="#FFFDF7" stroke-width="7" stroke-linecap="round"/>
+      <g stroke="#54381E" stroke-width="4" stroke-linecap="round"><line x1="520" y1="420" x2="558" y2="416"/><line x1="520" y1="428" x2="558" y2="432"/></g>
+      <path d="M398,368 L405,324 C407,316 417,316 422,323 L445,364 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/><path d="M407,360 L411,334 L431,360 Z" fill="#F29B9B"/>
+    </g>
+    <!-- pee puddle (tasteful/simple) -->
+    <g id="pee_fx">
+      <ellipse cx="345" cy="632" rx="28" ry="8" fill="#F7D65C" opacity="0.75" stroke="#D4B94A" stroke-width="3"/>
+      <path d="M345,605 C342,614 340,622 345,628" fill="none" stroke="#F7D65C" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="salaWall" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E7C289" /><stop offset="65%" stop-color="#F7DCA2" /><stop offset="100%" stop-color="#FDE9B6" /></linearGradient>
+    <linearGradient id="sofaSalaGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#E69567" /><stop offset="100%" stop-color="#C97349" /></linearGradient>
+    <linearGradient id="windowSky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFF4CC" /><stop offset="100%" stop-color="#F7D68B" /></linearGradient>
+  </defs>
+  <g id="room-base">
+    <rect width="800" height="800" fill="url(#salaWall)" />
+    <rect x="0" y="566" width="800" height="36" fill="#8C6239" stroke="#54381E" stroke-width="5" />
+    <rect x="0" y="602" width="800" height="198" fill="#C79658" />
+    <line x1="0" y1="602" x2="800" y2="602" stroke="#54381E" stroke-width="5" />
+  </g>
+  <g id="wall-painting">
+    <rect x="112" y="95" width="142" height="155" rx="12" fill="#9C6A36" stroke="#54381E" stroke-width="5" />
+    <rect x="126" y="109" width="114" height="127" rx="6" fill="#FFF7E2" stroke="#54381E" stroke-width="3.5" />
+    <ellipse cx="183" cy="184" rx="20" ry="15" fill="#F08C34" />
+    <circle cx="160" cy="162" r="7.5" fill="#F08C34" /><circle cx="176" cy="154" r="7.5" fill="#F08C34" /><circle cx="192" cy="154" r="7.5" fill="#F08C34" /><circle cx="207" cy="162" r="7.5" fill="#F08C34" />
+  </g>
+  <g id="window-curtain">
+    <rect x="525" y="92" width="215" height="235" rx="16" fill="url(#windowSky)" stroke="#54381E" stroke-width="6" />
+    <line x1="632" y1="92" x2="632" y2="327" stroke="#54381E" stroke-width="5" />
+    <line x1="525" y1="210" x2="740" y2="210" stroke="#54381E" stroke-width="5" />
+    <rect x="502" y="74" width="260" height="10" rx="5" fill="#7A4E28" stroke="#54381E" stroke-width="4" />
+    <path d="M 508,84 C 538,84 558,175 554,335 L 505,335 Z" fill="#F29B9B" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 756,84 C 726,84 706,175 710,335 L 759,335 Z" fill="#F29B9B" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+  </g>
+  <g id="rug"><ellipse cx="385" cy="672" rx="285" ry="62" fill="#B5382A" stroke="#54381E" stroke-width="5" /><ellipse cx="385" cy="670" rx="252" ry="46" fill="none" stroke="#E06D3B" stroke-width="5" /></g>
+  <g id="floor-lamp">
+    <ellipse cx="118" cy="614" rx="34" ry="10" fill="#7A4E28" stroke="#54381E" stroke-width="4.5" />
+    <rect x="113" y="340" width="10" height="274" fill="#8C6239" stroke="#54381E" stroke-width="4.5" />
+    <polygon points="74,342 162,342 146,278 90,278" fill="#F7C948" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+  </g>
+  <g id="sofa">
+    <rect x="175" y="345" width="380" height="195" rx="38" fill="url(#sofaSalaGrad)" stroke="#54381E" stroke-width="6" />
+    <rect x="188" y="488" width="354" height="58" rx="20" fill="#F0A578" stroke="#54381E" stroke-width="6" />
+    <rect x="175" y="532" width="380" height="62" rx="18" fill="url(#sofaSalaGrad)" stroke="#54381E" stroke-width="6" />
+    <rect x="155" y="438" width="62" height="142" rx="28" fill="#E69567" stroke="#54381E" stroke-width="6" />
+    <rect x="513" y="438" width="62" height="142" rx="28" fill="#E69567" stroke="#54381E" stroke-width="6" />
+    <rect x="202" y="594" width="22" height="26" rx="5" fill="#7A4E28" stroke="#54381E" stroke-width="5" />
+    <rect x="506" y="594" width="22" height="26" rx="5" fill="#7A4E28" stroke="#54381E" stroke-width="5" />
+  </g>
+  <g id="side-table">
+    <rect x="598" y="476" width="118" height="22" rx="8" fill="#B58246" stroke="#54381E" stroke-width="5" />
+    <rect x="606" y="498" width="102" height="36" fill="#9C6A36" stroke="#54381E" stroke-width="5" />
+    <rect x="614" y="534" width="14" height="86" rx="5" fill="#7A4E28" stroke="#54381E" stroke-width="4.5" />
+    <rect x="686" y="534" width="14" height="86" rx="5" fill="#7A4E28" stroke="#54381E" stroke-width="4.5" />
+    <polygon points="638,476 676,476 670,446 644,446" fill="#E06D3B" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round" />
+    <circle cx="657" cy="432" r="18" fill="#5E9E5A" stroke="#54381E" stroke-width="4.5" />
+  </g>
+  <g id="floor-plant">
+    <polygon points="48,620 112,620 102,554 58,554" fill="#C97349" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 80,554 C 52,518 32,482 46,456 C 64,474 74,510 80,554 Z" fill="#5E9E5A" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 80,554 C 78,504 82,456 96,436 C 106,462 96,506 80,554 Z" fill="#72B56C" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 80,554 C 106,518 130,486 120,460 C 100,478 88,512 80,554 Z" fill="#5E9E5A" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round" />
+  </g>
+</svg>

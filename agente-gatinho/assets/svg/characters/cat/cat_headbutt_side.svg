@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="catFur" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F59B3E"/><stop offset="65%" stop-color="#E87D28"/><stop offset="100%" stop-color="#CF6319"/></linearGradient>
+    <linearGradient id="catShade" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D4681C"/><stop offset="100%" stop-color="#B35010"/></linearGradient>
+  </defs>
+  <g id="cat_headbutt">
+    <g id="tail"><path d="M258,582 C202,590 132,584 106,564 C92,552 104,532 126,540 C154,550 206,554 260,548 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <path d="M436,592 L486,592 C502,592 508,614 490,618 L436,618 Z" fill="#C9641B" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M368,305 C295,320 240,415 244,525 C247,595 300,618 395,618 C482,618 514,572 504,482 C495,398 470,340 432,305 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M445,365 C482,422 496,505 476,568 C466,598 440,610 418,610 C434,542 438,445 425,365 Z" fill="#FDE3B8"/>
+    <path d="M282,502 C234,514 218,570 256,606 C288,632 362,630 394,614 C412,605 404,585 380,585 L348,585 C368,552 352,512 308,504 Z" fill="url(#catShade)" stroke="#54381E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M424,462 C424,444 452,444 454,462 L458,592 C476,594 486,616 464,620 L424,620 C416,620 414,606 416,592 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+    <g id="collar"><path d="M366,316 Q418,308 462,284" fill="none" stroke="#E04F33" stroke-width="17" stroke-linecap="round"/><circle cx="464" cy="305" r="13" fill="#F7C948" stroke="#54381E" stroke-width="4.5"/></g>
+    <!-- owner hand -->
+    <g id="owner_hand">
+      <path d="M610,250 C640,245 660,260 655,280 C650,300 625,305 605,295 L560,275 C545,268 548,250 565,248 Z" fill="#FFD8B5" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M640,252 C650,240 665,245 662,258" fill="none" stroke="#54381E" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- head pushing into hand -->
+    <g id="head" transform="translate(30,20) rotate(15 460 230)">
+      <path d="M414,158 L434,110 C438,102 448,104 452,112 L472,156 Z" fill="#C9641B" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M364,224 C362,168 402,140 456,144 C502,148 538,176 544,214 C550,250 524,280 480,286 C442,292 400,298 378,278 C365,266 364,244 364,224 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M472,216 C500,208 544,210 548,236 C552,258 528,278 492,280 C466,282 454,264 458,242 C460,228 464,220 472,216 Z" fill="#FDE3B8" stroke="#54381E" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M538,220 C547,218 552,225 546,231 C541,236 534,230 538,220 Z" fill="#E87A8A" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M462,200 Q476,186 490,200" fill="none" stroke="#FFFDF7" stroke-width="8" stroke-linecap="round"/>
+      <path d="M508,272 C511,286 525,286 526,273 Z" fill="#F28B9C" stroke="#54381E" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M378,164 L388,110 C390,101 402,101 408,109 L436,156 Z" fill="url(#catFur)" stroke="#54381E" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M389,154 L395,121 L419,151 Z" fill="#F29B9B"/>
+    </g>
+    <g id="fx" fill="#FF8FA3" font-family="Arial"><text x="560" y="210" font-size="34">❤</text></g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+﻿Conversa 20261129-220806 - Agente do Gatinho
+
+Resumo:
+- Biblioteca SVG expandida: poses da vovó, cenários (sala/quarto/cozinha/canto areia), props e FX.
+- Vídeos 002-004 gerados; depois narrações refeitas com voz masculina pt-BR-AntonioNeural e português revisado.
+- Vídeos 005-008 gerados com cenários variados, mais props/poses/FX/movimento.
+- Vídeos 009-012 gerados na mesma pegada.
+- publicacao.txt (legenda+hashtags) salvo para 001-012.
+- Removido [VERIFICAR DADO] dos arquivos de vídeo; regra atualizada no prompt/memória.
+- Backup básico criado em D:\Projetos\backup_agente\agente-gatinho_20261129-220750.
+
+Pendências:
+- Revisar vídeos 009-012 visualmente e ajustar ritmo/movimento se necessário.
+- Vídeo 001 v4 ainda aguarda revisão final do usuário.
+- Retry visão Groq DgDdC3Nt2L5 quando cota resetar.

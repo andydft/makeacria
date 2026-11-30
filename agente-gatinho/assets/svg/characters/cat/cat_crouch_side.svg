@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><style>
+    .outline{stroke:#2B211B;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;}
+    .fur{fill:#FF9A3C;} .fur-dark{fill:#E07F2A;} .fur-light{fill:#FFD7A8;} .pink{fill:#FFB7A8;} .white{fill:#FFFFFF;} .eye{fill:#2B211B;} .nose{fill:#FF8FA3;}
+  </style></defs>
+  <g id="cat_crouch" transform="translate(0,30)">
+    <g id="tail"><path class="fur outline" d="M120 340 C60 350, 35 385, 55 410 C65 422, 82 415, 78 398 C72 375, 90 355, 130 348 Z"/></g>
+    <g id="body_low"><ellipse class="fur outline" cx="250" cy="350" rx="130" ry="58"/><ellipse class="fur-light" cx="265" cy="360" rx="80" ry="36"/></g>
+    <g id="legs_tucked">
+      <path class="fur outline" d="M170 380 C160 380,155 400,165 415 C175 425,210 425,210 410 L210 385 Z"/>
+      <path class="fur outline" d="M220 385 C210 385,205 402,215 415 C225 425,255 425,255 410 L255 388 Z"/>
+      <path class="fur outline" d="M300 385 C290 385,285 402,295 415 C305 425,335 425,335 410 L335 388 Z"/>
+      <path class="fur outline" d="M345 380 C335 380,330 400,340 415 C350 425,385 425,385 410 L385 385 Z"/>
+    </g>
+    <g id="head_group" transform="translate(30,40)">
+      <path class="fur outline" d="M330 270 L345 210 L375 255 Z"/><path class="pink" d="M340 262 L350 225 L368 256 Z"/>
+      <path class="fur outline" d="M365 270 L390 215 L410 262 Z"/><path class="pink" d="M375 264 L392 230 L403 262 Z"/>
+      <ellipse class="fur outline" cx="372" cy="292" rx="68" ry="60"/>
+      <ellipse class="fur-light" cx="395" cy="308" rx="32" ry="24"/>
+      <ellipse class="white outline" cx="398" cy="282" rx="13" ry="14"/><ellipse class="eye" cx="402" cy="284" rx="7" ry="9"/><circle cx="399" cy="280" r="3" fill="#fff"/>
+      <path class="nose outline" d="M430 300 L418 293 L430 287 Z"/>
+      <path d="M418 296 Q410 303 404 300" fill="none" stroke="#2B211B" stroke-width="5" stroke-linecap="round"/>
+      <g stroke="#2B211B" stroke-width="5" stroke-linecap="round"><line x1="430" y1="298" x2="455" y2="294"/><line x1="430" y1="304" x2="456" y2="306"/></g>
+    </g>
+  </g>
+</svg>

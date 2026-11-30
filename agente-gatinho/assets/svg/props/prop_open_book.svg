@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <g id="open-book">
+    <ellipse cx="400" cy="548" rx="225" ry="24" fill="#54381E" opacity="0.2" />
+    <path d="M 175,320 Q 288,305 400,335 Q 512,305 625,320 L 625,522 Q 512,505 400,536 Q 288,505 175,522 Z" fill="#9A8AC4" stroke="#54381E" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 192,312 Q 296,298 400,328 Q 504,298 608,312 L 608,506 Q 504,492 400,524 Q 296,492 192,506 Z" fill="#FFFDF7" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+    <line x1="400" y1="328" x2="400" y2="524" stroke="#54381E" stroke-width="4.5" />
+    <line x1="226" y1="362" x2="366" y2="352" stroke="#C79658" stroke-width="5" stroke-linecap="round" />
+    <line x1="226" y1="392" x2="366" y2="382" stroke="#C79658" stroke-width="5" stroke-linecap="round" />
+    <line x1="226" y1="422" x2="348" y2="412" stroke="#C79658" stroke-width="5" stroke-linecap="round" />
+    <rect x="434" y="352" width="138" height="92" rx="10" fill="#FFF3D6" stroke="#54381E" stroke-width="4" />
+    <circle cx="503" cy="398" r="24" fill="#F08C34" stroke="#54381E" stroke-width="3.5" />
+  </g>
+</svg>

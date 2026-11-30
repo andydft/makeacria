@@ -1,0 +1,17 @@
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_01.png'
+duration 5.5
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_02.png'
+duration 6.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_03.png'
+duration 7.5
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_04.png'
+duration 7.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_05.png'
+duration 8.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_06.png'
+duration 7.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_07.png'
+duration 7.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_08.png'
+duration 8.0
+file 'D:/Projetos/agente-gatinho/videos/001_amassa_paozinho_v2/assets/scene_08.png'

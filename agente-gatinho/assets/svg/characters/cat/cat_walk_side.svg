@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><style>
+    .outline{stroke:#2B211B;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;}
+    .fur{fill:#FF9A3C;} .fur-dark{fill:#E07F2A;} .fur-light{fill:#FFD7A8;} .pink{fill:#FFB7A8;} .white{fill:#FFFFFF;} .eye{fill:#2B211B;} .nose{fill:#FF8FA3;}
+  </style></defs>
+  <g id="cat_walk" transform="translate(0,20)">
+    <g id="tail"><path class="fur outline" d="M120 300 C60 290, 40 250, 60 220 C70 205, 90 210, 88 228 C84 252, 98 278, 135 288 Z"/></g>
+    <g id="leg_back_far"><path class="fur outline" d="M170 330 L160 410 C158 425,190 425,194 410 L205 335 Z"/><ellipse class="fur-light outline" cx="177" cy="414" rx="22" ry="11"/></g>
+    <g id="leg_back_near"><path class="fur outline" d="M215 335 L235 410 C238 425,270 425,266 410 L250 330 Z"/><ellipse class="fur-light outline" cx="251" cy="414" rx="22" ry="11"/></g>
+    <g id="body"><ellipse class="fur outline" cx="230" cy="310" rx="115" ry="75"/><ellipse class="fur-light" cx="245" cy="325" rx="70" ry="48"/></g>
+    <g id="leg_front_far"><path class="fur outline" d="M290 325 L285 410 C283 425,315 425,318 410 L325 330 Z"/><ellipse class="fur-light outline" cx="301" cy="414" rx="22" ry="11"/></g>
+    <g id="leg_front_near"><path class="fur outline" d="M330 320 L350 405 C353 420,385 420,380 405 L360 315 Z"/><ellipse class="fur-light outline" cx="365" cy="409" rx="22" ry="11"/></g>
+    <g id="head_group" transform="translate(20,-10)">
+      <g id="ear_far"><path class="fur outline" d="M330 210 L350 130 L385 190 Z"/><path class="pink" d="M342 200 L355 150 L375 192 Z"/></g>
+      <g id="ear_near"><path class="fur outline" d="M360 210 L390 135 L418 198 Z"/><path class="pink" d="M372 202 L392 155 L408 198 Z"/></g>
+      <circle class="fur outline" cx="365" cy="235" r="72"/>
+      <ellipse class="fur-light" cx="392" cy="255" rx="34" ry="28"/>
+      <g id="eye"><ellipse class="white outline" cx="392" cy="225" rx="14" ry="16"/><ellipse class="eye" cx="396" cy="228" rx="7" ry="10"/><circle cx="393" cy="223" r="3" fill="#fff"/></g>
+      <path class="nose outline" d="M430 246 L418 238 L430 232 Z"/>
+      <path d="M418 242 Q408 250 402 246" fill="none" stroke="#2B211B" stroke-width="6" stroke-linecap="round"/>
+      <g id="whiskers" stroke="#2B211B" stroke-width="5" stroke-linecap="round">
+        <line x1="430" y1="244" x2="458" y2="238"/><line x1="430" y1="250" x2="460" y2="250"/><line x1="428" y1="256" x2="458" y2="262"/>
+      </g>
+    </g>
+  </g>
+</svg>

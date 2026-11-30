@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3D6"/><stop offset="100%" stop-color="#F3D9A8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C89A5B"/><stop offset="100%" stop-color="#A8743A"/>
+    </linearGradient>
+  </defs>
+  <g id="bg">
+    <rect x="0" y="0" width="1080" height="1920" fill="url(#wall)"/>
+    <rect x="0" y="1320" width="1080" height="600" fill="url(#floor)"/>
+    <rect x="0" y="1295" width="1080" height="35" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+    <line x1="0" y1="1320" x2="1080" y2="1320" stroke="#54381E" stroke-width="6"/>
+  </g>
+  <g id="scene">
+    <!-- window -->
+    <g id="window" transform="translate(700,180)">
+      <rect x="0" y="0" width="280" height="420" rx="18" fill="#DFF3FF" stroke="#54381E" stroke-width="8"/>
+      <line x1="140" y1="0" x2="140" y2="420" stroke="#54381E" stroke-width="8"/>
+      <line x1="0" y1="210" x2="280" y2="210" stroke="#54381E" stroke-width="8"/>
+      <rect x="-30" y="-20" width="340" height="40" rx="12" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+      <path d="M-20 20 C20 120,20 300,-20 420 L40 420 C70 300,70 120,40 20 Z" fill="#F7A8A1" stroke="#54381E" stroke-width="6" opacity="0.95"/>
+      <path d="M300 20 C260 120,260 300,300 420 L240 420 C210 300,210 120,240 20 Z" fill="#F7A8A1" stroke="#54381E" stroke-width="6" opacity="0.95"/>
+    </g>
+    <!-- picture -->
+    <g id="frame" transform="translate(120,220)">
+      <rect x="0" y="0" width="220" height="160" rx="10" fill="#FFF8EE" stroke="#54381E" stroke-width="8"/>
+      <circle cx="70" cy="70" r="28" fill="#FFD36E"/>
+      <path d="M20 140 L90 85 L140 120 L170 95 L200 140 Z" fill="#8CCB7A" stroke="#54381E" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <!-- lamp -->
+    <g id="lamp" transform="translate(900,900)">
+      <path d="M40 0 L120 0 L150 120 L10 120 Z" fill="#FFDFA3" stroke="#54381E" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="74" y="120" width="12" height="260" fill="#8B5E34" stroke="#54381E" stroke-width="5"/>
+      <ellipse cx="80" cy="390" rx="55" ry="18" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+    </g>
+    <!-- rug -->
+    <g id="rug">
+      <ellipse cx="540" cy="1560" rx="420" ry="120" fill="#E07A5F" stroke="#54381E" stroke-width="8"/>
+      <ellipse cx="540" cy="1560" rx="350" ry="85" fill="none" stroke="#F2CC8F" stroke-width="8"/>
+    </g>
+    <!-- sofa -->
+    <g id="sofa" transform="translate(110,980)">
+      <rect x="0" y="120" width="860" height="260" rx="60" fill="#7AAE8A" stroke="#54381E" stroke-width="10"/>
+      <rect x="40" y="0" width="780" height="180" rx="50" fill="#8FC2A0" stroke="#54381E" stroke-width="10"/>
+      <rect x="60" y="30" width="220" height="140" rx="35" fill="#A3D1B2" stroke="#54381E" stroke-width="8"/>
+      <rect x="320" y="30" width="220" height="140" rx="35" fill="#A3D1B2" stroke="#54381E" stroke-width="8"/>
+      <rect x="580" y="30" width="220" height="140" rx="35" fill="#A3D1B2" stroke="#54381E" stroke-width="8"/>
+      <rect x="-20" y="170" width="70" height="190" rx="30" fill="#6C9E7D" stroke="#54381E" stroke-width="10"/>
+      <rect x="810" y="170" width="70" height="190" rx="30" fill="#6C9E7D" stroke="#54381E" stroke-width="10"/>
+      <rect x="80" y="360" width="40" height="70" rx="10" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+      <rect x="740" y="360" width="40" height="70" rx="10" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+    </g>
+    <!-- side table -->
+    <g id="table" transform="translate(60,1120)">
+      <ellipse cx="80" cy="30" rx="90" ry="28" fill="#C89A5B" stroke="#54381E" stroke-width="8"/>
+      <rect x="70" y="30" width="20" height="210" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+      <ellipse cx="80" cy="250" rx="60" ry="18" fill="#8B5E34" stroke="#54381E" stroke-width="6"/>
+    </g>
+    <!-- plant -->
+    <g id="plant" transform="translate(70,980)">
+      <path d="M40 70 C20 20,60 0,70 30 C80 0,120 20,100 70 Z" fill="#6CC070" stroke="#54381E" stroke-width="6"/>
+      <path d="M55 85 C35 45,75 25,85 55 C95 25,135 45,115 85 Z" fill="#4FAE5A" stroke="#54381E" stroke-width="6"/>
+      <path d="M45 120 L95 120 L110 170 L30 170 Z" fill="#D97B66" stroke="#54381E" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

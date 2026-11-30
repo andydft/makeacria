@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <g id="fx-sparkles">
+    <path d="M 400,210 C 414,315 445,346 550,360 C 445,374 414,405 400,510 C 386,405 355,374 250,360 C 355,346 386,315 400,210 Z" fill="#F7C948" stroke="#54381E" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 565,205 C 572,248 586,262 629,269 C 586,276 572,290 565,333 C 558,290 544,276 501,269 C 544,262 558,248 565,205 Z" fill="#FFF3D6" stroke="#54381E" stroke-width="5" stroke-linejoin="round" />
+    <circle cx="245" cy="255" r="12" fill="#F7C948" stroke="#54381E" stroke-width="4.5" />
+    <circle cx="545" cy="515" r="10" fill="#7CC6FE" stroke="#54381E" stroke-width="4.5" />
+  </g>
+</svg>

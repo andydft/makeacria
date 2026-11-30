@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .outline { stroke:#2B211B; stroke-width:10; stroke-linecap:round; stroke-linejoin:round; }
+      .fur { fill:#FFB45C; }
+      .fur-dark { fill:#E8923A; }
+      .inner-ear { fill:#FFB7A8; }
+      .white { fill:#FFF7EF; }
+      .nose { fill:#FF8FA3; }
+      .eye { fill:#2B211B; }
+    </style>
+  </defs>
+  <g id="bg">
+    <circle cx="256" cy="270" r="210" fill="#FFF1DD" stroke="#2B211B" stroke-width="10"/>
+  </g>
+  <g id="scene">
+    <!-- ears -->
+    <path class="fur outline" d="M128 190 L170 70 L230 150 Z"/>
+    <path class="fur outline" d="M384 190 L342 70 L282 150 Z"/>
+    <path class="inner-ear" d="M150 175 L175 95 L214 150 Z"/>
+    <path class="inner-ear" d="M362 175 L337 95 L298 150 Z"/>
+    <!-- head -->
+    <ellipse class="fur outline" cx="256" cy="250" rx="150" ry="135"/>
+    <!-- cheeks -->
+    <ellipse class="fur-dark" cx="170" cy="275" rx="34" ry="24" opacity="0.35"/>
+    <ellipse class="fur-dark" cx="342" cy="275" rx="34" ry="24" opacity="0.35"/>
+    <!-- eyes -->
+    <ellipse class="eye" cx="210" cy="235" rx="12" ry="16"/>
+    <ellipse class="eye" cx="302" cy="235" rx="12" ry="16"/>
+    <circle cx="205" cy="229" r="4" fill="#FFFFFF"/>
+    <circle cx="297" cy="229" r="4" fill="#FFFFFF"/>
+    <!-- nose/mouth -->
+    <path class="nose outline" d="M256 272 L240 258 L272 258 Z"/>
+    <path d="M256 272 L256 292" stroke="#2B211B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M256 292 Q236 312 220 300" fill="none" stroke="#2B211B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M256 292 Q276 312 292 300" fill="none" stroke="#2B211B" stroke-width="8" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g stroke="#2B211B" stroke-width="7" stroke-linecap="round">
+      <line x1="120" y1="250" x2="175" y2="260"/>
+      <line x1="118" y1="275" x2="175" y2="275"/>
+      <line x1="122" y1="300" x2="175" y2="290"/>
+      <line x1="392" y1="250" x2="337" y2="260"/>
+      <line x1="394" y1="275" x2="337" y2="275"/>
+      <line x1="390" y1="300" x2="337" y2="290"/>
+    </g>
+    <!-- body -->
+    <path class="fur outline" d="M150 360 C150 300, 362 300, 362 360 L362 430 C362 470, 150 470, 150 430 Z"/>
+    <path class="white" d="M205 365 C205 330, 307 330, 307 365 L307 440 C307 455, 205 455, 205 440 Z"/>
+    <!-- paws -->
+    <g class="white outline">
+      <ellipse cx="205" cy="430" rx="28" ry="22"/>
+      <ellipse cx="307" cy="430" rx="28" ry="22"/>
+    </g>
+  </g>
+</svg>
