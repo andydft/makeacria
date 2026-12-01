@@ -1,0 +1,24 @@
+﻿CONVERSA 20261201-200312 (resumo factual)
+
+PEDIDOS/ACOES:
+- Usuario pediu continuar Video 02: trocar imagens placeholder por imagens alinhadas a historia. Baixei 10 imagens Pexels via CDN (Invoke-WebRequest) e rerenderizei RevengeDrama02Formatura15Anos; copiei para D:\Projetos\roteiros-revenge-drama\renders e Desktop. Render ~102MB.
+- Usuario pediu copy/hashtags Video 02; criado D:\Projetos\roteiros-revenge-drama\postagens\COPY_HASHTAGS_REVENGEDRAMA02_FORMATURA_15ANOS.txt.
+- Usuario pediu memoria dedicada do canal Revenge Drama BR; criado D:\memoria\AGENTE-REVENGE-DRAMA-BR-MEMORIA.txt e referencia adicionada em D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt.
+- Usuario enviou roteiro 03 "Casa Imperial / Marta" (Universo Santa Cecilia, 3a pessoa, 10 cenas). Pipeline executado: roteiro salvo, narracao.txt, edge-tts pt-BR-FranciscaNeural -5%/-1Hz, voice.mp3/voice.vtt, captions.json/captions.ts, 10 imagens Pexels iniciais, composicao RevengeDrama03 (RD03_FPS=30,23520 frames,~784s), Root.tsx registrado, still teste OK, copy/hashtags criado.
+- Usuario pediu videos em vez de fotos (paisagens/drone/estrada). Componente atualizado para OffthreadVideo muted + Loop. 10 clipes Pexels baixados e otimizados com ffmpeg. Render com multiplos videos travou/lento (delayRender timeout/sem progresso claro). Solucao: gerado bg.mp4 unico por ffmpeg (374MB) e composicao simplificada para 1 OffthreadVideo + overlays/legendas.
+- Render final iniciado mas sem evidencia concreta de progresso (log 0 bytes, sem frames stitch/pre-encode, sem mp4 parcial); usuario pediu pausar para usar PC.
+
+ESTADO FINAL:
+- Video 02: renderizado e copiado; git pendente no momento do commit desta sessao.
+- Video 03: pronto para render (bg.mp4, audio, captions, composicao, Root registrado). Render pausado.
+- Comando retomar Video 03: npx remotion render src/index.ts RevengeDrama03CasaImperialMarta out/RevengeDrama03_CasaImperialMarta.mp4 --overwrite --timeout=120000 --concurrency=2
+
+ARQUIVOS IMPORTANTES:
+- D:\memoria\AGENTE-REVENGE-DRAMA-BR-MEMORIA.txt
+- D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt
+- D:\Projetos\roteiros-revenge-drama\roteiro-03-casa-imperial-marta.md
+- D:\Projetos\roteiros-revenge-drama\postagens\COPY_HASHTAGS_REVENGEDRAMA03_CASA_IMPERIAL_MARTA.txt
+
+PENDENCIAS:
+- Retomar render Video 03, copiar para D:\Projetos\roteiros-revenge-drama\renders e Desktop.
+- Commit/push somente arquivos relacionados RD02/RD03/Root.tsx/log; nao commitar arquivos sujos nao relacionados.

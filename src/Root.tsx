@@ -106,6 +106,8 @@ import { LinhasNoMapa15RussiaDoisContinentesAmbiente, LNM15A_FPS, LNM15A_FRAMES 
 import { LinhasNoMapa16EquadorNome, LNM16_FPS, LNM16_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNome";
 import { LinhasNoMapa16EquadorNomeAmbiente, LNM16A_FPS, LNM16A_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNomeAmbiente";
 import { RevengeDrama01, RD01_FPS, RD01_FRAMES } from "./videos/revengeDrama01/RevengeDrama01";
+import { RevengeDrama02, RD02_FPS, RD02_FRAMES } from "./videos/revengeDrama02/RevengeDrama02";
+import { RevengeDrama03, RD03_FPS, RD03_FRAMES } from "./videos/revengeDrama03/RevengeDrama03";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -848,6 +850,22 @@ export const RemotionRoot: React.FC = () => {
         component={RevengeDrama01}
         fps={RD01_FPS}
         durationInFrames={RD01_FRAMES}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="RevengeDrama02Formatura15Anos"
+        component={RevengeDrama02}
+        fps={RD02_FPS}
+        durationInFrames={RD02_FRAMES}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="RevengeDrama03CasaImperialMarta"
+        component={RevengeDrama03}
+        fps={RD03_FPS}
+        durationInFrames={RD03_FRAMES}
         width={1920}
         height={1080}
       />
