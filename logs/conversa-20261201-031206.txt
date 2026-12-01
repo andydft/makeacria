@@ -1,0 +1,16 @@
+﻿## 2026-12-01 03:12 - Revenge Drama piloto (Cirurgia/Resort)
+
+### Pedido
+- Usuario pediu para renderizar o piloto revenge drama BR (estilo imagem+texto+narração+legenda) e depois publicar no GitHub.
+
+### Feito
+- Baixadas 12 imagens Pexels para public/revenge-drama/01-cirurgia-resort/images/ (1 falhou por timeout, substituída).
+- Gerado captions.json a partir de oice.vtt (102 legendas mescladas).
+- Criada composição Remotion 16:9: src/videos/revengeDrama01/RevengeDrama01.tsx + captions.ts.
+- Registrada RevengeDrama01CirurgiaResort em src/Root.tsx (1920x1080, 30fps, 13020 frames).
+- Still de teste OK: out/revenge-drama-01-test.png.
+- Render final: D:\Projetos\roteiros-revenge-drama\renders\RevengeDrama01_CirurgiaResort.mp4 (~134MB), copiado para Desktop.
+
+### Observações
+- Sem API externa necessária; assets locais + edge-tts + Pexels downloads diretos.
+- Não commitados arquivos não relacionados no working tree.

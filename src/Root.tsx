@@ -105,6 +105,7 @@ import { LinhasNoMapa15RussiaDoisContinentes, LNM15_FPS, LNM15_FRAMES } from "./
 import { LinhasNoMapa15RussiaDoisContinentesAmbiente, LNM15A_FPS, LNM15A_FRAMES } from "./videos/linhasNoMapa15RussiaDoisContinentes/LinhasNoMapa15RussiaDoisContinentesAmbiente";
 import { LinhasNoMapa16EquadorNome, LNM16_FPS, LNM16_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNome";
 import { LinhasNoMapa16EquadorNomeAmbiente, LNM16A_FPS, LNM16A_FRAMES } from "./videos/linhasNoMapa16EquadorNome/LinhasNoMapa16EquadorNomeAmbiente";
+import { RevengeDrama01, RD01_FPS, RD01_FRAMES } from "./videos/revengeDrama01/RevengeDrama01";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -841,6 +842,14 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={BRIDGE_FRAMES}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="RevengeDrama01CirurgiaResort"
+        component={RevengeDrama01}
+        fps={RD01_FPS}
+        durationInFrames={RD01_FRAMES}
+        width={1920}
+        height={1080}
       />
       <Composition
         id="Scene"
