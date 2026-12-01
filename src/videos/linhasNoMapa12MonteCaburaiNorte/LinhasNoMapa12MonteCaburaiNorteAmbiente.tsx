@@ -14,8 +14,8 @@ const SvgScene: React.FC<{ src: string }> = ({ src }) => {
   const [handle] = useState(() => delayRender(`svg-${src}`));
   useEffect(() => { fetch(src).then(r=>r.text()).then(t=>{setSvg(t);continueRender(handle);}).catch(e=>{console.error(e);continueRender(handle);}); }, [src, handle]);
   if (!svg) return <AbsoluteFill style={{ backgroundColor: "#0F172A" }} />;
-  const t = frame / fps;
-  const patched = svg.replace("</svg>", `<style>svg, svg * {{ animation-play-state: paused !important; animation-delay: -${t}s !important; }}</style></svg>`);
+  const t = frame / fps + 1;
+  const patched = svg.replace("</svg>", `<style>svg, svg * { animation-play-state: paused !important; animation-delay: -${t}s !important; }</style></svg>`);
   return <AbsoluteFill style={{ backgroundColor: "#0F172A" }}><div style={{ width: 1080, height: 1920 }} dangerouslySetInnerHTML={{ __html: patched }} /></AbsoluteFill>;
 };
 type Word = { text: string; offset: number; duration: number };

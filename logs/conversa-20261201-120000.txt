@@ -1,0 +1,55 @@
+CONVERSA 20261201-120000 (horario aproximado) - Agente 1 / Linhas no Mapa
+====================================================
+
+## Contexto
+- Usuario pediu para "falar com agente 1" e retomar projeto pela pasta D:\Projetos.
+- Agente leu: D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt, D:\Projetos\COMO_INICIAR_AGENTE_1_OPENCODE.txt, D:\Projetos\AGENTS.md, D:\Projetos\MEMORIA.md, log mais recente em logs/conversa-20261129-193106.txt.
+- Git (lido via .git): branch master @ 20804ea49f3e753c540bc9fef8a51e56857d2686. git status nao executado por falta de shell nesta sessao.
+
+## Acoes realizadas
+1. **Organizacao Desktop - Linhas no Mapa**
+   - Identificados 20 arquivos `linhas-no-mapa-*.mp4` no Desktop.
+   - Criado script `C:\Users\Pichau\Desktop\ORGANIZAR_LINHAS_NO_MAPA.bat`.
+   - Usuario executou; arquivos movidos para `C:\Users\Pichau\Desktop\Linhas no Mapa\`.
+
+2. **Copys de postagem**
+   - Criado `D:\Projetos\linhas-no-mapa\postagens\COPYS_POSTAGEM_LINHAS_NO_MAPA.txt` (01-16, CTAs variados).
+   - Criado `D:\Projetos\linhas-no-mapa\postagens\COPYS_POSTAGEM_LINHAS_NO_MAPA_SEGUIR_PAGINA.txt` (01-16, CTA seguir pagina).
+   - Usuario informou que ja postou 01-06; criado arquivo faltantes 07-16 com CTA seguir pagina:
+     - `D:\Projetos\linhas-no-mapa\postagens\COPYS_POSTAGEM_LINHAS_NO_MAPA_07-16_SEGUIR_PAGINA.txt`
+     - `C:\Users\Pichau\Desktop\Linhas no Mapa\COPYS_POSTAGEM_07-16_SEGUIR_PAGINA.txt`
+
+3. **Correcao pisca-pisca video 09 (Brasil fronteiras)**
+   - Causa: animacoes CSS de entrada pausadas em `t=0` (frame local 0) ficavam em opacidade 0, gerando flash escuro a cada corte.
+   - Fix: `const t = frame / fps + 1;` e normalizacao das chaves duplas `{{}}` para `{}` no style injetado.
+   - Arquivos alterados:
+     - `src/videos/linhasNoMapa09BrasilFronteiras/LinhasNoMapa09BrasilFronteiras.tsx`
+     - `src/videos/linhasNoMapa09BrasilFronteiras/LinhasNoMapa09BrasilFronteirasAmbiente.tsx`
+
+4. **Correcao em lote videos 10-16 (mesmo problema)**
+   - Aplicado mesmo fix em base + Ambiente (14 arquivos):
+     - linhasNoMapa10BrasiliaCentro
+     - linhasNoMapa11NoronhaLonge
+     - linhasNoMapa12MonteCaburaiNorte
+     - linhasNoMapa13AlascaEua
+     - linhasNoMapa14CanalPanama
+     - linhasNoMapa15RussiaDoisContinentes
+     - linhasNoMapa16EquadorNome
+
+5. **Scripts de render criados (execucao manual, pois sessao sem shell)**
+   - `D:\Projetos\linhas-no-mapa\postagens\RENDERIZAR_LNM09.bat`
+   - `C:\Users\Pichau\Desktop\Linhas no Mapa\RENDERIZAR_LNM09.bat`
+   - `D:\Projetos\linhas-no-mapa\postagens\RENDERIZAR_LNM_10-16_LOTE.bat`
+   - `C:\Users\Pichau\Desktop\Linhas no Mapa\RENDERIZAR_LNM_10-16_LOTE.bat`
+
+## Limitacao desta sessao
+- Sem acesso a shell/comandos (npx remotion render, ffmpeg, git commit/push). Tentativa de automation shell falhou: `EUNKNOWN: unknown error, lstat 'E:\Program Files\Git\cmd\pwsh.exe'`.
+- Por isso, renders nao foram executados pelo agente; scripts .bat foram criados para execucao pelo usuario.
+
+## Pendencias
+- Renderizar LNM 09 Ambiente corrigido (script pronto).
+- Renderizar LNM 10-16 Ambiente corrigidos em lote (script pronto).
+- Verificar se 01-08 tambem apresentam pisca-pisca (mesmo padrao de animacao pode existir; checar).
+- Testar acesso a ffmpeg/shell na proxima sessao.
+- Commit/push das alteracoes de codigo e log (nao feito por falta de shell).
+- Atualizar D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt se necessario (feito nesta sessao).

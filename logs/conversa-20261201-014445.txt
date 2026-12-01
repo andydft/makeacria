@@ -1,0 +1,31 @@
+﻿CONVERSA 20261201-014445 - Agente 1 / Linhas no Mapa
+=========================================
+
+## Contexto
+- Usuario pediu: testar shell (Get-Location; SHELL_OK), ffmpeg -version, npx remotion --version; depois retomar projeto Linhas no Mapa.
+- Leitura inicial: D:\memoria\LEIA_NO_INICIO_DA_CONVERSA.txt, log mais recente logs/conversa-20261201-120000.txt, git status/log no repo.
+
+## Verificacoes de ambiente
+- Shell OK: Get-Location retornou C:\Windows\system32; Write-Output SHELL_OK.
+- ffmpeg: version 9.1-full_build-www.gyan.dev (2026) presente.
+- npx remotion --version: falhou em C:\Windows\system32 (npm ENOENT executavel); funcionou no repo C:\Users\Pichau\cartoon-short\jimi-broom-short -> @remotion/cli 4.0.545.
+
+## Estado git inicial
+- Branch master, up to date com origin/master (20804ea).
+- Modificados antes da sessao: agente-gatinho/MEMORIA.md e 16 arquivos LNM 09-16 base+Ambiente (fix pisca-pisca).
+- Untracked: __pycache__/, agente-gatinho assets/videos 013-015, logs/conversa-20261201-120000.txt, tmp_09_16_*.
+
+## Acoes realizadas
+1. Renderizado LNM 09 Ambiente corrigido:
+   - npx remotion render LinhasNoMapa09BrasilFronteirasAmbienteShort out/linhas-no-mapa-09-brasil-fronteiras-ambiente.mp4
+   - Copiado para D:\Projetos\linhas-no-mapa\renders\ e C:\Users\Pichau\Desktop\Linhas no Mapa\
+2. Renderizados LNM 10-16 Ambiente corrigidos (lote sequencial, mesmo comando/copia por item):
+   - 10 Brasilia Centro, 11 Noronha Longe, 12 Monte Caburai Norte, 13 Alasca EUA, 14 Canal Panama, 15 Russia Dois Continentes, 16 Equador Nome.
+   - Todos renderizados com sucesso e copiados para D:\Projetos\linhas-no-mapa\renders\ e C:\Users\Pichau\Desktop\Linhas no Mapa\.
+3. Commit/push das correcoes 09-16 + logs de conversa.
+
+## Pendencias
+- Revisar renders 09-16 Ambiente com usuario (timing/legendas/qualidade visual).
+- Verificar se 01-08 tambem apresentam pisca-pisca (mesmo padrao de animacao).
+- Decidir commit dos untracked agente-gatinho/videos 013-015 e assets SVG (deixados fora deste commit).
+- Limpar tmp_09_16_*, __pycache__ se desejado.
