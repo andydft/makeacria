@@ -389,11 +389,11 @@ def arm_point(p, upper, hand):
 
 
 def arm_thumbs(p, upper, hand):
-    return (limb("M 70 -14 C 98 34, 104 62, 96 74", p[upper], 24)
-            + limb("M 96 74 C 92 52, 90 30, 90 16", p[upper], 24)
-            + hand_shape(90, 4, p[hand], 50, 46)
-            + '<path class="outline" d="M 82 -14 L 82 -34 C 82 -46, 100 -46, 100 -34 L 100 -14 Z" '
-              'fill="%s"/>' % p[hand])
+    return (limb("M 70 -16 C 104 6, 132 28, 140 34", p[upper], 25)
+            + limb("M 140 34 C 148 12, 148 -10, 146 -22", p[upper], 25)
+            + '<path class="outline" d="M 132 -50 L 132 -92 C 132 -106, 158 -106, 158 -92 L 158 -50 Z" '
+              'fill="%s"/>' % p[hand]
+            + hand_shape(144, -32, p[hand], 60, 56))
 
 
 def arms_crossed(p, upper, hand):
