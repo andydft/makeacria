@@ -35,7 +35,7 @@
 
 > Character sheet de **um único personagem masculino**, grade **2x1 com 2 poses completas**, mesmo personagem, mesmo rosto e mesma roupa em todas as poses, mesma escala.
 >
-> **Personagem:** homem adulto. Pele `{tom}`. Cabelo castanho curto penteado para trás. Jaqueta de couro `{#hex}` **lisa, sem nenhum texto, logo ou emblema nas costas**. Camiseta `{#hex}` aparecendo na frente. Calça jeans `{#hex}`. Botas `{#hex}` de cano médio.
+> **Personagem:** homem adulto, **mesmo universo visual do Terry** (mesmo formato de rosto, mesmas proporções de corpo, mesma linguagem de roupa), porém como uma versão anterior dele. Pele `{tom}`. Cabelo castanho curto penteado para trás (**sem boné**). Jaqueta de couro `{#hex}` **com mangas** e **lisa, sem nenhum texto, logo ou emblema nas costas**. Camiseta `{#hex}` aparecendo na frente. Calça jeans `{#hex}`. Botas `{#hex}` de cano médio. **Sem luvas.**
 >
 > **Poses:**
 > 1. **Socando uma parede de tijolos** com o punho direito, corpo em **3/4**, expressão determinada, impacto simples (sem efeitos exagerados). A parede aparece só como bloco de tijolos atrás do punho.
@@ -46,7 +46,7 @@
 > **Composição:** fundo magenta puro `#FF00FF`; personagem inteiro, corpo todo visível, centralizado em cada célula; margem de 8%; sem sobreposição; **sem nenhum texto, letra, número ou logo escrito**.
 
 ### Negative prompt
-> realista, fotorrealista, 3D render, textura de pele, fundo cinza, fundo branco, cenário completo, sombra no chão, degradê, brilho, texto, letras, números, logotipo escrito, marca d'água, assinatura, membros extras, mãos deformadas, dedos a mais, poses cortadas, personagem diferente entre células, roupa diferente entre células, jaqueta com escrita nas costas
+> realista, fotorrealista, 3D render, textura de pele, fundo cinza, fundo branco, cenário completo, sombra no chão, degradê, brilho, texto, letras, números, logotipo escrito, marca d'água, assinatura, membros extras, mãos deformadas, dedos a mais, poses cortadas, personagem diferente entre células, roupa diferente entre células, jaqueta com escrita nas costas, boné, cabelo loiro espetado, colete sem mangas, tênis
 
 ---
 
@@ -54,7 +54,10 @@
 
 - **Aspect ratio:** 1:1
 - **Resolução:** máxima (≥1024)
-- **Anexar junto:** `chester-original-v1.png`
+- **Anexar junto:** `chester-original-v1.png` (estilo) **+ `sheet_terry.png` (referência cruzada de rosto/proporções)**
+- **Instrução extra:** "mesmo formato de rosto, mesmas proporções e mesma linguagem de roupa do Terry de referência; mas sem boné, cabelo castanho penteado, jaqueta de couro com mangas, botas e sem luvas"
+
+> ⚠️ Gerar o **Terry primeiro**. O sheet do Terry é a referência deste aqui.
 
 ---
 
