@@ -1,83 +1,80 @@
-# SCRIPT — Terry Bogard × Street Fighter 1
+﻿# SCRIPT - Terry Bogard x Street Fighter 1
 
-> **Slug:** `terry-bogard-sf1` · **Projeto:** Junior (curiosidades de games) · **Formato:** 1080x1920 (9:16), 30fps · **Duração alvo:** ~50s
-> **Criado:** 2026-12-07 · **Base:** `D:\projetos\junior\roteiro-01-terry-bogard-sf1.md`
+> **Slug:** `terry-bogard-sf1` | **Projeto:** Junior (curiosidades de games) | **Formato:** 1080x1920 (9:16), 30fps | **Duracao final:** 53.6s (1608 frames)
+> **Criado:** 2026-12-07 | **Atualizado:** 2026-12-08 | **Base:** `D:\projetos\junior\roteiro-01-terry-bogard-sf1.md`
 
 ---
 
 ## 1. Checklist do projeto (aplicado)
 
-- [x] **Sentido/fundamento:** ligação real via Takashi Nishiyama + Hiroshi Matsumoto (conceito criado na Capcom para o SF1 → implementado na SNK em Fatal Fury)
+- [x] **Sentido/fundamento:** ligacao real via Takashi Nishiyama + Hiroshi Matsumoto (conceito criado na Capcom para o SF1 1987 -> implementado na SNK em Fatal Fury 1991)
 - [x] **Hook:** pergunta provocativa nos 2 primeiros segundos
-- [x] **Início/meio/fim:** contexto SNK → contexto Capcom → imagem-chave → virada → comparação → fechamento
-- [x] **Complemento:** timeline 1987→1991, split screen, nomes, datas, jogos
-- [x] **Autenticidade:** nuance ("inspiração visual apontada pelos criadores"), sem afirmar como cânone literal
-- [x] **Duração alvo:** ~50s
-- [x] **CTA variado:** pergunta final + convite ao comentário
+- [x] **Inicio/meio/fim:** contexto SNK -> contexto Capcom -> imagem-chave -> virada -> comparacao -> fechamento
+- [x] **Complemento:** timeline 1987->1991, split screen, nomes, datas, jogos
+- [x] **Autenticidade:** nuance ("inspiracao visual apontada pelos criadores"), sem afirmar como canone literal
+- [x] **Duracao alvo:** ~50s (final 52.2s de voz + respiro = 53.6s)
+- [x] **CTA variado:** pergunta final + convite ao comentario
 
 ---
 
-## 2. Roteiro completo (tempo / narração / texto na tela / direção visual)
+## 2. Roteiro final (tempo / narracao / texto na tela / cena)
 
-| Tempo | Narração | Texto na tela | Direção visual |
+| Janela | Narracao | Texto na tela | Cena / direcao visual |
 |---|---|---|---|
-| 0:00–0:02 | "E se o Terry Bogard tivesse aparecido no Street Fighter... antes mesmo do Fatal Fury existir?" | TERRY BOGARD NO STREET FIGHTER? | Close forte no Terry (estilo chibi) + glitch/corte rápido para o SF1. Zoom punch de entrada. |
-| 0:02–0:07 | "Em 1991, a SNK lançou Fatal Fury: King of Fighters. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard em South Town." | 1991 · FATAL FURY · TERRY BOGARD · GEESE HOWARD | Capa/estilo de Fatal Fury, mapa simples de South Town, Terry em destaque com a jaqueta. |
-| 0:07–0:13 | "Mas pra entender essa história, a gente precisa voltar pra 1987, quando a Capcom lançou o primeiro Street Fighter." | 1987 · STREET FIGHTER · CAPCOM | Timeline voltando no tempo. Logo SF1, fliperama, atmosfera anos 80. |
-| 0:13–0:19 | "Na abertura do jogo, aparece um cara misterioso socando uma parede de tijolos. Ele vira de costas... e a jaqueta mostra o nome: Street Fighter." | O CARA MISTERIOSO DA ABERTURA | Recorte da cena: soco nos tijolos, giro de costas, jaqueta com "Street Fighter". Setas destacando detalhes. |
-| 0:19–0:25 | "Esse personagem nunca entrou no jogo. Mas o criador por trás dele, Takashi Nishiyama, saiu da Capcom e foi para a SNK." | TAKASHI NISHIYAMA · CAPCOM → SNK | Nome estilizado + linha de viagem Capcom → SNK. |
-| 0:25–0:33 | "Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia do lutador da abertura acabou servindo de inspiração visual para criar o Terry Bogard." | A IDEIA VIROU TERRY | **Split screen:** homem do SF1 × Terry (Fatal Fury). Setas em jaqueta, cabelo, silhueta. Nota pequena: "inspiração visual apontada pelos criadores". |
-| 0:33–0:40 | "Olha a conexão: o mesmo criador ajudou a dar origem a dois ícones dos jogos de luta." | RYU / TERRY · MESMO CRIADOR | Timeline final: SF1 1987 → Fatal Fury 1991. Ryu de um lado, Terry do outro. |
-| 0:40–0:47 | "Então não dá pra dizer que Terry nasceu em Street Fighter... mas dá pra dizer que os dois são praticamente irmãos de criação." | IRMÃOS DE CRIAÇÃO | Tela final com os dois frente a frente, selo "Takashi Nishiyama". |
-| 0:47–0:50 | "E você: já tinha percebido essa semelhança?" | COMENTA AÍ | CTA na tela + logo/canal. Fim limpo, sem corte abrupto. |
+| 0.00-4.30 | "E se o Terry Bogard tivesse aparecido no Street Fighter... antes do Fatal Fury existir?" | TERRY BOGARD / NO STREET FIGHTER? / ? | `Hook.tsx` - Terry em pose de luta, interrogacao gigante, burst/speedlines, selo do canal. |
+| 4.30-13.35 | "Em 1991, a SNK lancou Fatal Fury. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard." | 1991 / FATAL FURY / SNK / GEESE HOWARD = ALVO | `SouthTown.tsx` - skyline South Town, Terry apontando, alvo no Geese. |
+| 13.35-19.54 | "Mas pra entender, precisamos voltar pra 1987, quando a Capcom lancou o primeiro Street Fighter." | 1987 (rewind) / STREET FIGHTER / CAPCOM / O PRIMEIRO STREET FIGHTER | `Arcade.tsx` - fliperama, rewind 1991->1987, gabinete SF1. |
+| 19.54-27.17 | "Na abertura, um cara misterioso soca uma parede de tijolos. Ele vira de costas... e a jaqueta mostra: Street Fighter." | O CARA MISTERIOSO DA ABERTURA / O NOME NA JAQUETA | `BrickWall.tsx` - soco na parede (impacto ~21.14s), virada de costas (~23.16s), destaque na jaqueta. |
+| 27.17-34.24 | "Esse personagem nunca entrou no jogo. Mas seu criador, Takashi Nishiyama, saiu da Capcom e foi pra SNK." | NAO JOGAVEL / TAKASHI NISHIYAMA / CRIADOR DO PRIMEIRO STREET FIGHTER / CAPCOM -> SNK | `Nishiyama.tsx` - personagem descartado (X) + reveal do nome + rota Capcom->SNK. |
+| 34.24-40.90 | "Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia virou inspiracao visual pro Terry Bogard." | AGORA NA SNK / FATAL FURY / A IDEIA VIROU TERRY / JAQUETA / CABELO / MESMA SILHUETA | `Idea.tsx` - SNK/Fatal Fury + Terry, depois split misterioso SF1 x Terry. |
+| 40.90-45.76 | "Olha a conexao: o mesmo criador ajudou a criar dois icones dos jogos de luta." | DOIS ICONES, UM CRIADOR / 1987 RYU / 1991 TERRY / MESMO CRIADOR | `Timeline.tsx` - timeline 1987->1991, cards Ryu/Terry, selo Nishiyama. |
+| 45.76-49.89 | "Entao Terry nao nasceu em Street Fighter... mas os dois sao irmaos de criacao." | != / IRMAOS DE CRIACAO / TAKASHI NISHIYAMA | `Brothers.tsx` - Ryu x Terry frente a frente, virada para "irmaos de criacao". |
+| 49.89-53.60 | "E voce: ja tinha percebido essa semelhanca?" | E VOCE? / COMENTA AI! / VOCE JA TINHA PERCEBIDO ESSA SEMELHANCA? | `Cta.tsx` - Terry CTA, card de comentario, assinatura do canal. |
 
 ---
 
-## 3. Narração contínua (texto limpo para TTS)
+## 3. Narracao final (TTS)
 
-> "E se o Terry Bogard tivesse aparecido no Street Fighter... antes mesmo do Fatal Fury existir?
+- **Voz:** `pt-BR-AntonioNeural` (edge-tts)
+- **Rate:** `+20%`
+- **Duracao:** 52.167s
+- **Palavras:** 137
+- **Arquivo:** `public/terry-bogard-sf1/voice.mp3`
+- **Word timestamps:** `public/terry-bogard-sf1/words.json`
+
+Texto limpo:
+
+> "E se o Terry Bogard tivesse aparecido no Street Fighter... antes do Fatal Fury existir?
 >
-> Em 1991, a SNK lançou Fatal Fury: King of Fighters. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard em South Town.
+> Em 1991, a SNK lancou Fatal Fury. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard.
 >
-> Mas pra entender essa história, a gente precisa voltar pra 1987, quando a Capcom lançou o primeiro Street Fighter.
+> Mas pra entender, precisamos voltar pra 1987, quando a Capcom lancou o primeiro Street Fighter.
 >
-> Na abertura do jogo, aparece um cara misterioso socando uma parede de tijolos. Ele vira de costas... e a jaqueta mostra o nome: Street Fighter.
+> Na abertura, um cara misterioso soca uma parede de tijolos. Ele vira de costas... e a jaqueta mostra: Street Fighter.
 >
-> Esse personagem nunca entrou no jogo. Mas o criador por trás dele, Takashi Nishiyama, saiu da Capcom e foi para a SNK.
+> Esse personagem nunca entrou no jogo. Mas seu criador, Takashi Nishiyama, saiu da Capcom e foi pra SNK.
 >
-> Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia do lutador da abertura acabou servindo de inspiração visual para criar o Terry Bogard.
+> Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia virou inspiracao visual pro Terry Bogard.
 >
-> Olha a conexão: o mesmo criador ajudou a dar origem a dois ícones dos jogos de luta.
+> Olha a conexao: o mesmo criador ajudou a criar dois icones dos jogos de luta.
 >
-> Então não dá pra dizer que Terry nasceu em Street Fighter... mas dá pra dizer que os dois são praticamente irmãos de criação.
+> Entao Terry nao nasceu em Street Fighter... mas os dois sao irmaos de criacao.
 >
-> E você: já tinha percebido essa semelhança?"
+> E voce: ja tinha percebido essa semelhanca?"
 
 ---
 
 ## 4. Checagem factual
 
-- **Fato central:** o design de Terry Bogard originou-se de um conceito criado por **Takashi Nishiyama e Hiroshi Matsumoto** na época do **Street Fighter (1987)**: um homem caucasiano de jaqueta de couro que soca uma parede de tijolos na abertura. O conceito foi descartado em favor de Ryu (karateca de dougi) e, após a ida de Nishiyama para a SNK, foi implementado como Terry em **Fatal Fury: King of Fighters (1991)**.
-- **Fontes:** entrevista de Takashi Nishiyama e Hiroshi Matsumoto no livro *Art of Street Fighter* (citada por Automaton, EventHubs e Wikipedia); verbetes "Terry Bogard" e "Fatal Fury: King of Fighters".
-- **Nuance obrigatória na tela/áudio:** dizer "inspiração visual apontada pelos criadores" — não afirmar "Terry é literalmente o cara do SF1", pois o personagem da abertura não é jogável e sua identidade é discutida (há quem o associe ao NPC "Joe").
-- **Sem material protegido:** usar arte própria no estilo (chibi/estilizado), sem sprites, artes oficiais, logos ou trilhas da Capcom/SNK.
+- **Fato central:** o design de Terry Bogard originou-se de um conceito criado por **Takashi Nishiyama e Hiroshi Matsumoto** na epoca do **Street Fighter (1987)**: um homem caucasiano de jaqueta que soca uma parede de tijolos na abertura. O conceito foi descartado em favor de Ryu e, apos a ida de Nishiyama para a SNK, foi implementado como Terry em **Fatal Fury: King of Fighters (1991)**.
+- **Nuance obrigatoria:** "inspiracao visual apontada pelos criadores" - nao afirmar canone literal.
+- **Sem material protegido:** arte propria (SVG flat/chibi), sem sprites/artes oficiais/logos/trilhas da Capcom/SNK.
 
 ---
 
-## 5. Assets necessários (para a Etapa 3)
+## 5. Producao / entrega
 
-- Terry chibi (pose herói, jaqueta vermelha, boné)
-- Ryu chibi (gi branco, faixa)
-- "Homem misterioso" do SF1 (estilo, sem cópia) — socando tijolos / de costas
-- Cenários: fliperama anos 80, South Town simplificado, palco/timeline
-- Componentes: timeline 1987→1991, split screen, selo/badge "Takashi Nishiyama", CTA final
-- FX: glitch, zoom punch, setas, partículas
-
----
-
-## 6. Notas de produção
-
-- **Tom:** curioso, direto, sem enrolação; energia de "você sabia?" sem soar aula.
-- **Ritmo:** cortes a cada 3–7s, sincronizados com `words.json`.
-- **Fechamento:** pergunta final + tela limpa (sem corte seco).
-- **CTA:** variar o pedido (comentar/curtir/seguir) em futuros episódios.
+- **Composicao:** `src/videos/terryBogardSf1/TerryBogardSf1.tsx` (`TerryBogardSf1`, 1080x1920, 30fps, 1608 frames)
+- **Render:** `out/terry-bogard-sf1.mp4` (53.61s, h264+aac, ~33.9 MB)
+- **Audio:** voz (`voice.mp3`) + bed synthwave/8-bit original (`music.wav`) + SFX originais (`sfx_*.wav`)
+- **Personagens:** SVGs gerados por script Python (`scripts/gen_junior_chars.py`) + PNGs transparentes 3x (`scripts/render_char_pngs.py`)

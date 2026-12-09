@@ -108,6 +108,7 @@ import { LinhasNoMapa16EquadorNomeAmbiente, LNM16A_FPS, LNM16A_FRAMES } from "./
 import { RevengeDrama01, RD01_FPS, RD01_FRAMES } from "./videos/revengeDrama01/RevengeDrama01";
 import { RevengeDrama02, RD02_FPS, RD02_FRAMES } from "./videos/revengeDrama02/RevengeDrama02";
 import { RevengeDrama03, RD03_FPS, RD03_FRAMES } from "./videos/revengeDrama03/RevengeDrama03";
+import { TerryBogardSf1, TERRY_SF1_FPS, TERRY_SF1_FRAMES } from "./videos/terryBogardSf1/TerryBogardSf1";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -868,6 +869,14 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={RD03_FRAMES}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="TerryBogardSf1"
+        component={TerryBogardSf1}
+        fps={TERRY_SF1_FPS}
+        durationInFrames={TERRY_SF1_FRAMES}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="Scene"

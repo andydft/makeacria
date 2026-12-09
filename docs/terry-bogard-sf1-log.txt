@@ -1,0 +1,72 @@
+﻿LOG - Terry Bogard x Street Fighter 1 (Junior / curiosidades de games)
+Data: 2026-12-08
+Repo: https://github.com/andydft/makeacria.git (master)
+Projeto: D:\projetos\cartoon-short\jimi-broom-short
+
+RESUMO
+- Short vertical (9:16, 1080x1920, 30fps, 53.6s) sobre a ligacao visual entre o homem misterioso da abertura do Street Fighter 1 (1987) e Terry Bogard (Fatal Fury, 1991), ambos ligados a Takashi Nishiyama.
+- Entrega final: out/terry-bogard-sf1.mp4 (53.61s, h264+aac, ~33.9 MB).
+
+BASE FACTUAL (travada)
+- O conceito visual (homem caucasiano de jaqueta socando parede de tijolos na abertura do SF1) foi criado por Takashi Nishiyama e Hiroshi Matsumoto no periodo Capcom/SF1.
+- O conceito foi descartado em favor de Ryu e depois reaproveitado/serviu de inspiracao visual para Terry Bogard em Fatal Fury (SNK, 1991), apos Nishiyama ir para a SNK.
+- Nuance usada: "inspiracao visual apontada pelos criadores" (sem afirmar canone literal / sem afirmar que e o mesmo personagem jogavel).
+
+O QUE FOI FEITO
+1) Personagens (SVG flat, estilo Chester V1)
+   - Gerador parametrico: scripts/gen_junior_chars.py
+   - 12 poses: terry_neutral/point/crossed/surprised/cta/fight, ryu_neutral/guard/crossed/surprised, misterioso_soco/costas
+   - PNGs transparentes 3x: scripts/render_char_pngs.py -> public/terry-bogard-sf1/raw/*.png
+   - Decisao: Gemini aposentado para personagem (truncou Ryu / errou design); usar SVG proprio.
+
+2) Narracao
+   - Script TTS: scripts/_make_voice_terry_bogard_sf1.py
+   - Voz: pt-BR-AntonioNeural (edge-tts), rate +20%
+   - Saida: public/terry-bogard-sf1/voice.mp3 (52.167s) + words.json (137 palavras, 9 segmentos)
+
+3) Cenas/composicao (Remotion, 2D SVG/DOM)
+   - Tema: src/videos/terryBogardSf1/theme.tsx
+   - Cenas: Hook, SouthTown, Arcade, BrickWall, Nishiyama, Idea, Timeline, Brothers, Cta
+   - Mestre: src/videos/terryBogardSf1/TerryBogardSf1.tsx
+   - Registro: src/Root.tsx (TerryBogardSf1, 1080x1920, 30fps, 1608 frames)
+
+4) Audio original (sem material protegido)
+   - Gerador: scripts/_make_audio_terry_bogard_sf1.py (numpy, sintetizado)
+   - Musica: public/terry-bogard-sf1/music.wav (synthwave/8-bit, 53.6s)
+   - SFX: sfx_whoosh/impact/coin/rewind/pop/ding.wav
+
+5) QA/render
+   - Stills: npx remotion still TerryBogardSf1 ... --frame=...
+   - Render: npx remotion render TerryBogardSf1 out/terry-bogard-sf1.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=192k
+
+AJUSTES IMPORTANTES
+- Hook frame 0 ajustado para mostrar titulo completo (evitar frame vazio no primeiro frame).
+- BrickWall: soco/virada sincronizados com a narracao (impacto ~21.14s, virada ~23.16s).
+- Idea: Terry aparece mais cedo na fase SNK para evitar vazio.
+- Timeline/Arcade/Nishiyama/Brothers: ajustes de escala/posicao para legibilidade.
+- paintOrder removido de style inline (Arcade) para evitar risco TS.
+
+ARQUIVOS PRINCIPAIS
+- scripts/SCRIPT-terry-bogard-sf1.md
+- scripts/ASSETS_INDEX-terry-bogard-sf1.md
+- scripts/gen_junior_chars.py
+- scripts/render_char_pngs.py
+- scripts/_make_voice_terry_bogard_sf1.py
+- scripts/_make_audio_terry_bogard_sf1.py
+- public/terry-bogard-sf1/(voice.mp3, words.json, music.wav, sfx_*.wav, raw/*.png, raw/svg/*.svg)
+- src/videos/terryBogardSf1/*
+- src/Root.tsx
+- out/terry-bogard-sf1.mp4 (artefato local)
+
+PENDENCIAS / OBS
+- Confirmar revisao visual final no player (modelo nao inspeciona imagens inline).
+- Nao commitar arquivos sujos nao relacionados do repo.
+
+COPY / LEGENDA (sugestao)
+Voce sabia que o Terry Bogard quase "estreou" em Street Fighter?
+Na abertura do primeiro Street Fighter (1987), aparece um cara misterioso socando uma parede. O conceito foi criado por Takashi Nishiyama e Hiroshi Matsumoto, mas acabou descartado.
+Anos depois, na SNK, essa ideia virou inspiracao visual para o Terry em Fatal Fury (1991).
+Nao da pra dizer que e o mesmo personagem... mas da pra chamar de irmaos de criacao.
+
+HASHTAGS
+#TerryBogard #StreetFighter #FatalFury #SNK #Capcom #JogosDeLuta #CuriosidadesDeGames #Fliperama #RetroGames #FightingGames #TakashiNishiyama #KingOfFighters

@@ -1,0 +1,741 @@
+{
+  "language": "pt-BR",
+  "duration": 52.167,
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+20%",
+  "text": "E se o Terry Bogard tivesse aparecido no Street Fighter... antes do Fatal Fury existir? Em 1991, a SNK lançou Fatal Fury. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard. Mas pra entender, precisamos voltar pra 1987, quando a Capcom lançou o primeiro Street Fighter. Na abertura, um cara misterioso soca uma parede de tijolos. Ele vira de costas... e a jaqueta mostra: Street Fighter. Esse personagem nunca entrou no jogo. Mas seu criador, Takashi Nishiyama, saiu da Capcom e foi pra SNK. Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia virou inspiração visual pro Terry Bogard. Olha a conexão: o mesmo criador ajudou a criar dois ícones dos jogos de luta. Então Terry não nasceu em Street Fighter... mas os dois são irmãos de criação. E você: já tinha percebido essa semelhança?",
+  "segments": [
+    {
+      "start": 0.092,
+      "end": 4.144,
+      "text": "E se o Terry Bogard tivesse aparecido no Street Fighter... antes do Fatal Fury existir?"
+    },
+    {
+      "start": 4.854,
+      "end": 13.344,
+      "text": "Em 1991, a SNK lançou Fatal Fury. Ali nascia Terry Bogard, o lutador que queria derrubar Geese Howard."
+    },
+    {
+      "start": 13.354,
+      "end": 19.531,
+      "text": "Mas pra entender, precisamos voltar pra 1987, quando a Capcom lançou o primeiro Street Fighter."
+    },
+    {
+      "start": 19.542,
+      "end": 27.156,
+      "text": "Na abertura, um cara misterioso soca uma parede de tijolos. Ele vira de costas... e a jaqueta mostra: Street Fighter."
+    },
+    {
+      "start": 27.167,
+      "end": 34.229,
+      "text": "Esse personagem nunca entrou no jogo. Mas seu criador, Takashi Nishiyama, saiu da Capcom e foi pra SNK."
+    },
+    {
+      "start": 34.24,
+      "end": 40.885,
+      "text": "Na SNK, Nishiyama trabalhou em Fatal Fury. E aquela ideia virou inspiração visual pro Terry Bogard."
+    },
+    {
+      "start": 40.896,
+      "end": 45.75,
+      "text": "Olha a conexão: o mesmo criador ajudou a criar dois ícones dos jogos de luta."
+    },
+    {
+      "start": 45.76,
+      "end": 49.885,
+      "text": "Então Terry não nasceu em Street Fighter... mas os dois são irmãos de criação."
+    },
+    {
+      "start": 49.896,
+      "end": 52.167,
+      "text": "E você: já tinha percebido essa semelhança?"
+    }
+  ],
+  "words": [
+    {
+      "text": "E",
+      "start": 0.092,
+      "end": 0.196
+    },
+    {
+      "text": "se",
+      "start": 0.206,
+      "end": 0.3
+    },
+    {
+      "text": "o",
+      "start": 0.31,
+      "end": 0.362
+    },
+    {
+      "text": "Terry",
+      "start": 0.373,
+      "end": 0.581
+    },
+    {
+      "text": "Bogard",
+      "start": 0.592,
+      "end": 0.946
+    },
+    {
+      "text": "tivesse",
+      "start": 0.956,
+      "end": 1.269
+    },
+    {
+      "text": "aparecido",
+      "start": 1.279,
+      "end": 1.779
+    },
+    {
+      "text": "no",
+      "start": 1.79,
+      "end": 1.842
+    },
+    {
+      "text": "Street",
+      "start": 1.852,
+      "end": 2.112
+    },
+    {
+      "text": "Fighter",
+      "start": 2.123,
+      "end": 2.498
+    },
+    {
+      "text": "antes",
+      "start": 2.821,
+      "end": 3.081
+    },
+    {
+      "text": "do",
+      "start": 3.092,
+      "end": 3.175
+    },
+    {
+      "text": "Fatal",
+      "start": 3.185,
+      "end": 3.508
+    },
+    {
+      "text": "Fury",
+      "start": 3.519,
+      "end": 3.769
+    },
+    {
+      "text": "existir",
+      "start": 3.779,
+      "end": 4.144
+    },
+    {
+      "text": "Em 1991",
+      "start": 4.854,
+      "end": 6.167
+    },
+    {
+      "text": "a",
+      "start": 6.396,
+      "end": 6.469
+    },
+    {
+      "text": "SNK",
+      "start": 6.479,
+      "end": 7.104
+    },
+    {
+      "text": "lançou",
+      "start": 7.115,
+      "end": 7.469
+    },
+    {
+      "text": "Fatal",
+      "start": 7.479,
+      "end": 7.823
+    },
+    {
+      "text": "Fury",
+      "start": 7.833,
+      "end": 8.208
+    },
+    {
+      "text": "Ali",
+      "start": 8.927,
+      "end": 9.146
+    },
+    {
+      "text": "nascia",
+      "start": 9.156,
+      "end": 9.5
+    },
+    {
+      "text": "Terry",
+      "start": 9.51,
+      "end": 9.698
+    },
+    {
+      "text": "Bogard",
+      "start": 9.708,
+      "end": 10.094
+    },
+    {
+      "text": "o",
+      "start": 10.302,
+      "end": 10.344
+    },
+    {
+      "text": "lutador",
+      "start": 10.354,
+      "end": 10.771
+    },
+    {
+      "text": "que",
+      "start": 10.781,
+      "end": 10.875
+    },
+    {
+      "text": "queria",
+      "start": 10.885,
+      "end": 11.146
+    },
+    {
+      "text": "derrubar",
+      "start": 11.156,
+      "end": 11.531
+    },
+    {
+      "text": "Geese",
+      "start": 11.542,
+      "end": 11.927
+    },
+    {
+      "text": "Howard",
+      "start": 11.938,
+      "end": 12.354
+    },
+    {
+      "text": "Mas",
+      "start": 13.073,
+      "end": 13.344
+    },
+    {
+      "text": "pra",
+      "start": 13.354,
+      "end": 13.458
+    },
+    {
+      "text": "entender",
+      "start": 13.469,
+      "end": 13.896
+    },
+    {
+      "text": "precisamos",
+      "start": 14.083,
+      "end": 14.604
+    },
+    {
+      "text": "voltar",
+      "start": 14.615,
+      "end": 15.0
+    },
+    {
+      "text": "pra",
+      "start": 15.01,
+      "end": 15.156
+    },
+    {
+      "text": "1987",
+      "start": 15.167,
+      "end": 16.531
+    },
+    {
+      "text": "quando",
+      "start": 16.792,
+      "end": 16.969
+    },
+    {
+      "text": "a",
+      "start": 16.979,
+      "end": 17.01
+    },
+    {
+      "text": "Capcom",
+      "start": 17.021,
+      "end": 17.385
+    },
+    {
+      "text": "lançou",
+      "start": 17.396,
+      "end": 17.698
+    },
+    {
+      "text": "o",
+      "start": 17.708,
+      "end": 17.74
+    },
+    {
+      "text": "primeiro",
+      "start": 17.75,
+      "end": 18.042
+    },
+    {
+      "text": "Street",
+      "start": 18.052,
+      "end": 18.312
+    },
+    {
+      "text": "Fighter",
+      "start": 18.323,
+      "end": 18.698
+    },
+    {
+      "text": "Na",
+      "start": 19.417,
+      "end": 19.531
+    },
+    {
+      "text": "abertura",
+      "start": 19.542,
+      "end": 20.01
+    },
+    {
+      "text": "um",
+      "start": 20.271,
+      "end": 20.396
+    },
+    {
+      "text": "cara",
+      "start": 20.406,
+      "end": 20.594
+    },
+    {
+      "text": "misterioso",
+      "start": 20.604,
+      "end": 21.135
+    },
+    {
+      "text": "soca",
+      "start": 21.146,
+      "end": 21.448
+    },
+    {
+      "text": "uma",
+      "start": 21.458,
+      "end": 21.573
+    },
+    {
+      "text": "parede",
+      "start": 21.583,
+      "end": 21.927
+    },
+    {
+      "text": "de",
+      "start": 21.938,
+      "end": 22.01
+    },
+    {
+      "text": "tijolos",
+      "start": 22.021,
+      "end": 22.552
+    },
+    {
+      "text": "Ele",
+      "start": 23.271,
+      "end": 23.479
+    },
+    {
+      "text": "vira",
+      "start": 23.49,
+      "end": 23.698
+    },
+    {
+      "text": "de",
+      "start": 23.708,
+      "end": 23.802
+    },
+    {
+      "text": "costas",
+      "start": 23.812,
+      "end": 24.25
+    },
+    {
+      "text": "e",
+      "start": 24.479,
+      "end": 24.542
+    },
+    {
+      "text": "a",
+      "start": 24.552,
+      "end": 24.604
+    },
+    {
+      "text": "jaqueta",
+      "start": 24.615,
+      "end": 24.979
+    },
+    {
+      "text": "mostra",
+      "start": 24.99,
+      "end": 25.385
+    },
+    {
+      "text": "Street",
+      "start": 25.583,
+      "end": 25.833
+    },
+    {
+      "text": "Fighter",
+      "start": 25.844,
+      "end": 26.208
+    },
+    {
+      "text": "Esse",
+      "start": 26.927,
+      "end": 27.156
+    },
+    {
+      "text": "personagem",
+      "start": 27.167,
+      "end": 27.698
+    },
+    {
+      "text": "nunca",
+      "start": 27.708,
+      "end": 27.979
+    },
+    {
+      "text": "entrou",
+      "start": 27.99,
+      "end": 28.219
+    },
+    {
+      "text": "no",
+      "start": 28.229,
+      "end": 28.323
+    },
+    {
+      "text": "jogo",
+      "start": 28.333,
+      "end": 28.656
+    },
+    {
+      "text": "Mas",
+      "start": 29.375,
+      "end": 29.625
+    },
+    {
+      "text": "seu",
+      "start": 29.635,
+      "end": 29.76
+    },
+    {
+      "text": "criador",
+      "start": 29.771,
+      "end": 30.187
+    },
+    {
+      "text": "Takashi",
+      "start": 30.438,
+      "end": 30.823
+    },
+    {
+      "text": "Nishiyama",
+      "start": 30.833,
+      "end": 31.292
+    },
+    {
+      "text": "saiu",
+      "start": 31.458,
+      "end": 31.719
+    },
+    {
+      "text": "da",
+      "start": 31.729,
+      "end": 31.823
+    },
+    {
+      "text": "Capcom",
+      "start": 31.833,
+      "end": 32.229
+    },
+    {
+      "text": "e",
+      "start": 32.24,
+      "end": 32.302
+    },
+    {
+      "text": "foi",
+      "start": 32.312,
+      "end": 32.458
+    },
+    {
+      "text": "pra",
+      "start": 32.469,
+      "end": 32.615
+    },
+    {
+      "text": "SNK",
+      "start": 32.625,
+      "end": 33.354
+    },
+    {
+      "text": "Na",
+      "start": 34.073,
+      "end": 34.229
+    },
+    {
+      "text": "SNK",
+      "start": 34.24,
+      "end": 34.917
+    },
+    {
+      "text": "Nishiyama",
+      "start": 35.115,
+      "end": 35.562
+    },
+    {
+      "text": "trabalhou",
+      "start": 35.573,
+      "end": 35.948
+    },
+    {
+      "text": "em",
+      "start": 35.958,
+      "end": 36.01
+    },
+    {
+      "text": "Fatal",
+      "start": 36.021,
+      "end": 36.375
+    },
+    {
+      "text": "Fury",
+      "start": 36.385,
+      "end": 36.74
+    },
+    {
+      "text": "E",
+      "start": 37.458,
+      "end": 37.562
+    },
+    {
+      "text": "aquela",
+      "start": 37.573,
+      "end": 37.823
+    },
+    {
+      "text": "ideia",
+      "start": 37.833,
+      "end": 38.115
+    },
+    {
+      "text": "virou",
+      "start": 38.125,
+      "end": 38.323
+    },
+    {
+      "text": "inspiração",
+      "start": 38.333,
+      "end": 38.812
+    },
+    {
+      "text": "visual",
+      "start": 38.823,
+      "end": 39.167
+    },
+    {
+      "text": "pro",
+      "start": 39.177,
+      "end": 39.312
+    },
+    {
+      "text": "Terry",
+      "start": 39.323,
+      "end": 39.573
+    },
+    {
+      "text": "Bogard",
+      "start": 39.583,
+      "end": 39.979
+    },
+    {
+      "text": "Olha",
+      "start": 40.698,
+      "end": 40.885
+    },
+    {
+      "text": "a",
+      "start": 40.896,
+      "end": 40.917
+    },
+    {
+      "text": "conexão",
+      "start": 40.927,
+      "end": 41.458
+    },
+    {
+      "text": "o",
+      "start": 41.76,
+      "end": 41.823
+    },
+    {
+      "text": "mesmo",
+      "start": 41.833,
+      "end": 42.146
+    },
+    {
+      "text": "criador",
+      "start": 42.156,
+      "end": 42.49
+    },
+    {
+      "text": "ajudou",
+      "start": 42.5,
+      "end": 42.781
+    },
+    {
+      "text": "a",
+      "start": 42.792,
+      "end": 42.844
+    },
+    {
+      "text": "criar",
+      "start": 42.854,
+      "end": 43.146
+    },
+    {
+      "text": "dois",
+      "start": 43.156,
+      "end": 43.385
+    },
+    {
+      "text": "ícones",
+      "start": 43.396,
+      "end": 43.76
+    },
+    {
+      "text": "dos",
+      "start": 43.771,
+      "end": 43.917
+    },
+    {
+      "text": "jogos",
+      "start": 43.927,
+      "end": 44.24
+    },
+    {
+      "text": "de",
+      "start": 44.25,
+      "end": 44.323
+    },
+    {
+      "text": "luta",
+      "start": 44.333,
+      "end": 44.625
+    },
+    {
+      "text": "Então",
+      "start": 45.344,
+      "end": 45.75
+    },
+    {
+      "text": "Terry",
+      "start": 45.76,
+      "end": 46.052
+    },
+    {
+      "text": "não",
+      "start": 46.062,
+      "end": 46.167
+    },
+    {
+      "text": "nasceu",
+      "start": 46.177,
+      "end": 46.49
+    },
+    {
+      "text": "em",
+      "start": 46.5,
+      "end": 46.562
+    },
+    {
+      "text": "Street",
+      "start": 46.573,
+      "end": 46.854
+    },
+    {
+      "text": "Fighter",
+      "start": 46.865,
+      "end": 47.229
+    },
+    {
+      "text": "mas",
+      "start": 47.458,
+      "end": 47.573
+    },
+    {
+      "text": "os",
+      "start": 47.583,
+      "end": 47.76
+    },
+    {
+      "text": "dois",
+      "start": 47.771,
+      "end": 48.031
+    },
+    {
+      "text": "são",
+      "start": 48.042,
+      "end": 48.177
+    },
+    {
+      "text": "irmãos",
+      "start": 48.188,
+      "end": 48.49
+    },
+    {
+      "text": "de",
+      "start": 48.5,
+      "end": 48.594
+    },
+    {
+      "text": "criação",
+      "start": 48.604,
+      "end": 49.073
+    },
+    {
+      "text": "E",
+      "start": 49.792,
+      "end": 49.885
+    },
+    {
+      "text": "você",
+      "start": 49.896,
+      "end": 50.271
+    },
+    {
+      "text": "já",
+      "start": 50.521,
+      "end": 50.656
+    },
+    {
+      "text": "tinha",
+      "start": 50.667,
+      "end": 50.927
+    },
+    {
+      "text": "percebido",
+      "start": 50.938,
+      "end": 51.396
+    },
+    {
+      "text": "essa",
+      "start": 51.406,
+      "end": 51.562
+    },
+    {
+      "text": "semelhança",
+      "start": 51.573,
+      "end": 52.167
+    }
+  ]
+}
